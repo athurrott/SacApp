@@ -1,0 +1,16 @@
+{
+  "packs": [
+    {
+      "id": "tal_sacrifices_white",
+      "title": "Mikhail Tal — White Sacrifices",
+      "description": "Find Tal's Sacrificial Blows & Multi-Move Combos",
+      "file": "./packs/tal_sacrifices_white.json"
+    },
+    {
+      "id": "tal_sacrifices_black",
+      "title": "Mikhail Tal — Black Sacrifices",
+      "description": "Find Tal's Sacrificial Blows & Multi-Move Combos",
+      "file": "./packs/tal_sacrifices_black.json"
+    }
+  ]
+}

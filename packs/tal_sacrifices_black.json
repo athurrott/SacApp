@@ -1,0 +1,5615 @@
+{
+  "id": "tal_sacrifices_black",
+  "title": "Mikhail Tal — Black Sacrifices",
+  "description": "Find Tal's Sacrificial Blows & Multi-Move Combos",
+  "puzzles": [
+    {
+      "id": "g5_p39",
+      "event": "LAT-ch",
+      "site": "LAT",
+      "year": "1953",
+      "round": "",
+      "eco": "E61",
+      "result": "0-1",
+      "white": "Solmanis, Zigfrids",
+      "black": "Tal, Mihail",
+      "fen": "r3kr2/pp2p2Q/3p2p1/2pPnb2/2P2P2/2N1q3/P3B1PP/2R2R1K b q - 2 20",
+      "prevFen": "r3kr2/pp2p2Q/3p2p1/2pPnb2/2P2P2/2N1q3/P3B1PP/2R2RK1 w q - 1 20",
+      "setupMove": [
+        "g1",
+        "h1"
+      ],
+      "setupMoveSan": "Kh1",
+      "turn": "b",
+      "moves": [
+        "O-O-O",
+        "Qh4",
+        "Nd3",
+        "Bxd3",
+        "Bxd3"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.71 -> +1.71 | Engine top choice: O-O-O",
+      "comments": [
+        "Eval: +1.71 -> +1.71 | Engine top choice: O-O-O"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.71 -> +1.71 | Engine top choice: O-O-O"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "1. Solmanis, Zigfrids — Tal, Mihail (1953)"
+    },
+    {
+      "id": "g11_p35",
+      "event": "LAT-ch",
+      "site": "LAT",
+      "year": "1954",
+      "round": "",
+      "eco": "E92",
+      "result": "0-1",
+      "white": "Niebult",
+      "black": "Tal, Mihail",
+      "fen": "r1bq1rk1/1pp3bp/3p4/p1NPpn2/2P2p2/2N2PP1/PP4BP/R1BQ1R1K b - - 0 18",
+      "prevFen": "r1bq1rk1/1pp3bp/3p4/p1nPpn2/2P2p2/2NN1PP1/PP4BP/R1BQ1R1K w - - 3 18",
+      "setupMove": [
+        "d3",
+        "c5"
+      ],
+      "setupMoveSan": "Nxc5",
+      "turn": "b",
+      "moves": [
+        "Nxg3+",
+        "hxg3",
+        "fxg3",
+        "Kg1",
+        "Qh4"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +3.91 -> +3.91 | Engine top choice: Nxg3+",
+      "comments": [
+        "Eval: +3.91 -> +3.91 | Engine top choice: Nxg3+"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.91 -> +3.91 | Engine top choice: Nxg3+"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "2. Niebult — Tal, Mihail (1954)"
+    },
+    {
+      "id": "g12_p71",
+      "event": "LAT-ch",
+      "site": "LAT",
+      "year": "1954",
+      "round": "",
+      "eco": "D41",
+      "result": "0-1",
+      "white": "Darznieks, Artur",
+      "black": "Tal, Mihail",
+      "fen": "7r/1b3kp1/p7/1p1p1p1q/2nNrP2/3QP1P1/PP2R1K1/3B2R1 b - - 16 36",
+      "prevFen": "7r/1b3kp1/p7/1p1p1p1q/2nNrP2/3QP1P1/PP2R1K1/3BR3 w - - 15 36",
+      "setupMove": [
+        "e1",
+        "g1"
+      ],
+      "setupMoveSan": "Rg1",
+      "turn": "b",
+      "moves": [
+        "Nxb2"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.40 -> +1.40 | Engine top choice: Nxb2",
+      "comments": [
+        "Eval: +1.40 -> +1.40 | Engine top choice: Nxb2"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.40 -> +1.40 | Engine top choice: Nxb2"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "3. Darznieks, Artur — Tal, Mihail (1954)"
+    },
+    {
+      "id": "g15_p51",
+      "event": "URS-chTJ",
+      "site": "Leningrad",
+      "year": "1954",
+      "round": "",
+      "eco": "B59",
+      "result": "0-1",
+      "white": "Vinokurov, Andrei",
+      "black": "Tal, Mihail",
+      "fen": "2r2rk1/1p3ppp/3Q4/p1nPp3/P5B1/8/1q4PP/3R1R1K b - - 1 26",
+      "prevFen": "2r2rk1/1p3ppp/3Q4/p1nPp3/P7/8/1q2B1PP/3R1R1K w - - 0 26",
+      "setupMove": [
+        "e2",
+        "g4"
+      ],
+      "setupMoveSan": "Bg4",
+      "turn": "b",
+      "moves": [
+        "Ne4"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +2.79 -> +2.79 | Engine top choice: Ne4",
+      "comments": [
+        "Eval: +2.79 -> +2.79 | Engine top choice: Ne4"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.79 -> +2.79 | Engine top choice: Ne4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "4. Vinokurov, Andrei — Tal, Mihail (1954)"
+    },
+    {
+      "id": "g18_p35",
+      "event": "Riga-ch",
+      "site": "Riga",
+      "year": "1954",
+      "round": "",
+      "eco": "C41",
+      "result": "0-1",
+      "white": "Akmentin",
+      "black": "Tal, Mihail",
+      "fen": "r2q1rk1/pp3p2/2n5/3b3Q/2p2B2/2P5/P1P2PPP/R4RK1 b - - 0 18",
+      "prevFen": "r2q1rk1/pp3p2/2n5/3b3Q/2p2B2/2b5/PPP2PPP/R4RK1 w - - 2 18",
+      "setupMove": [
+        "b2",
+        "c3"
+      ],
+      "setupMoveSan": "bxc3",
+      "turn": "b",
+      "moves": [
+        "Qf6",
+        "Rad1",
+        "Be4"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "2": [
+          {
+            "san": "Be6",
+            "eval": "+2.68"
+          }
+        ]
+      },
+      "comment": "Eval: +2.69 -> +2.69 | Engine top choice: Qf6",
+      "comments": [
+        "Eval: +2.69 -> +2.69 | Engine top choice: Qf6"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.69 -> +2.69 | Engine top choice: Qf6"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "5. Akmentin — Tal, Mihail (1954)"
+    },
+    {
+      "id": "g19_p59",
+      "event": "Riga m",
+      "site": "Riga",
+      "year": "1954",
+      "round": "Round 8",
+      "eco": "E01",
+      "result": "0-1",
+      "white": "Saigin, Vladimir",
+      "black": "Tal, Mihail",
+      "fen": "3r2k1/6pp/1p1q1p2/p4bN1/2P5/PPQp2P1/1B4KP/5R2 b - - 0 30",
+      "prevFen": "3r2k1/6pp/1p1q1p2/p4bN1/2P5/PPQp2P1/1B4rP/5R1K w - - 0 30",
+      "setupMove": [
+        "h1",
+        "g2"
+      ],
+      "setupMoveSan": "Kxg2",
+      "turn": "b",
+      "moves": [
+        "d2",
+        "Rd1",
+        "Bg4",
+        "Nf3",
+        "Qd3"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Qc6+",
+            "eval": "+4.11"
+          }
+        ]
+      },
+      "comment": "Eval: +4.87 -> +4.87 | Engine top choice: d2",
+      "comments": [
+        "Eval: +4.87 -> +4.87 | Engine top choice: d2"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.87 -> +4.87 | Engine top choice: d2"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "6. Saigin, Vladimir — Tal, Mihail (1954)"
+    },
+    {
+      "id": "g21_p35",
+      "event": "URS-ch sf",
+      "site": "Riga",
+      "year": "1955",
+      "round": "",
+      "eco": "E65",
+      "result": "0-1",
+      "white": "Bannik, Anatoly",
+      "black": "Tal, Mihail",
+      "fen": "2r2rk1/pp2Qp1p/3p2p1/7n/2P5/1PN3Pq/P3PP2/2R2RK1 b - - 0 18",
+      "prevFen": "2r2rk1/pp2pp1p/3p2p1/6Qn/2P5/1PN3Pq/P3PP2/2R2RK1 w - - 0 18",
+      "setupMove": [
+        "g5",
+        "e7"
+      ],
+      "setupMoveSan": "Qxe7",
+      "turn": "b",
+      "moves": [
+        "Nxg3",
+        "fxg3",
+        "Qxg3+"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.68 -> +1.68 | Engine top choice: Nxg3",
+      "comments": [
+        "Eval: +1.68 -> +1.68 | Engine top choice: Nxg3"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.68 -> +1.68 | Engine top choice: Nxg3"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "7. Bannik, Anatoly — Tal, Mihail (1955)"
+    },
+    {
+      "id": "g25_p47",
+      "event": "URS-ch sf",
+      "site": "Riga",
+      "year": "1955",
+      "round": "",
+      "eco": "C06",
+      "result": "0-1",
+      "white": "Rovner, Dmitry Osipovich",
+      "black": "Tal, Mihail",
+      "fen": "4B1k1/pp1b2p1/1q2p2p/3p4/3n3B/2N1bP1P/PP3PKn/R2Q4 b - - 0 24",
+      "prevFen": "4r1k1/pp1b2p1/1q2p1Bp/3p4/3n3B/2N1bP1P/PP3PKn/R2Q4 w - - 0 24",
+      "setupMove": [
+        "g6",
+        "e8"
+      ],
+      "setupMoveSan": "Bxe8",
+      "turn": "b",
+      "moves": [
+        "Nhxf3",
+        "Bxd7",
+        "Nxh4+",
+        "Kf1",
+        "Qxb2"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0,
+        4
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Bxe8",
+            "eval": "+3.53"
+          }
+        ]
+      },
+      "comment": "Eval: +3.53 -> +3.52 | Engine top choice: Bxe8 • Eval: +5.62 -> +5.62 | Engine top choice: Qxb2",
+      "comments": [
+        "Eval: +3.53 -> +3.52 | Engine top choice: Bxe8",
+        "Eval: +5.62 -> +5.62 | Engine top choice: Qxb2"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.53 -> +3.52 | Engine top choice: Bxe8",
+        "4": "Eval: +5.62 -> +5.62 | Engine top choice: Qxb2"
+      },
+      "sourcePuzzlesCount": 2,
+      "title": "8. Rovner, Dmitry Osipovich — Tal, Mihail (1955) [2-Part Combo]"
+    },
+    {
+      "id": "g27_p35",
+      "event": "URS-ch sf",
+      "site": "Vilnius",
+      "year": "1955",
+      "round": "",
+      "eco": "A32",
+      "result": "0-1",
+      "white": "Zhdanov",
+      "black": "Tal, Mihail",
+      "fen": "rq2r1k1/5ppp/p1p2n2/3p4/1P6/P1N1PQ2/3B1PPb/R4R1K b - - 1 18",
+      "prevFen": "rq2r1k1/5ppp/p1p2n2/3p4/1P6/P1N1PQ2/3B1PPb/R4RK1 w - - 0 18",
+      "setupMove": [
+        "g1",
+        "h1"
+      ],
+      "setupMoveSan": "Kh1",
+      "turn": "b",
+      "moves": [
+        "Re5",
+        "g3",
+        "Rh5",
+        "Qxh5",
+        "Nxh5"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Be5",
+            "eval": "+2.94"
+          },
+          {
+            "san": "Bd6",
+            "eval": "+2.58"
+          },
+          {
+            "san": "Bc7",
+            "eval": "+2.46"
+          }
+        ]
+      },
+      "comment": "Eval: +3.51 -> +3.51 | Engine top choice: Re5",
+      "comments": [
+        "Eval: +3.51 -> +3.51 | Engine top choice: Re5"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.51 -> +3.51 | Engine top choice: Re5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "9. Zhdanov — Tal, Mihail (1955)"
+    },
+    {
+      "id": "g30_p99",
+      "event": "URS-ch sf",
+      "site": "Vilnius",
+      "year": "1955",
+      "round": "",
+      "eco": "B22",
+      "result": "0-1",
+      "white": "Gipslis, Aivars",
+      "black": "Tal, Mihail",
+      "fen": "1Q6/8/8/2P2k2/8/1P2pP1p/4p2K/1r6 b - - 0 50",
+      "prevFen": "8/1P6/8/2P2k2/8/1P2pP1p/4p2K/1r6 w - - 0 50",
+      "setupMove": [
+        "b7",
+        "b8"
+      ],
+      "setupMoveSan": "b8=Q",
+      "turn": "b",
+      "moves": [
+        "Rh1+",
+        "Kxh1",
+        "e1=Q+"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +4.24 -> +4.24 | Engine top choice: Rh1+",
+      "comments": [
+        "Eval: +4.24 -> +4.24 | Engine top choice: Rh1+"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.24 -> +4.24 | Engine top choice: Rh1+"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "10. Gipslis, Aivars — Tal, Mihail (1955)"
+    },
+    {
+      "id": "g34_p25",
+      "event": "WchT U26",
+      "site": "Upsala",
+      "year": "1956",
+      "round": "",
+      "eco": "E86",
+      "result": "0-1",
+      "white": "Szukszta, Janusz",
+      "black": "Tal, Mihail",
+      "fen": "r1bqr1k1/pp3pbp/2P2np1/8/3N4/1QN1BP2/PP3KPP/R4B1R b - - 2 13",
+      "prevFen": "r1bqr1k1/pp3pbp/2P2np1/8/3N4/1QN1BP2/PP4PP/R3KB1R w KQ - 1 13",
+      "setupMove": [
+        "e1",
+        "f2"
+      ],
+      "setupMoveSan": "Kf2",
+      "turn": "b",
+      "moves": [
+        "Rxe3",
+        "Rd1",
+        "Ng4+",
+        "fxg4",
+        "Bxd4",
+        "Rxd4",
+        "Qxd4"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0,
+        2
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.11 -> +1.11 | Engine top choice: Rxe3 • Eval: +5.20 -> +5.20 | Engine top choice: Ng4+",
+      "comments": [
+        "Eval: +1.11 -> +1.11 | Engine top choice: Rxe3",
+        "Eval: +5.20 -> +5.20 | Engine top choice: Ng4+"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.11 -> +1.11 | Engine top choice: Rxe3",
+        "2": "Eval: +5.20 -> +5.20 | Engine top choice: Ng4+"
+      },
+      "sourcePuzzlesCount": 2,
+      "title": "11. Szukszta, Janusz — Tal, Mihail (1956) [2-Part Combo]"
+    },
+    {
+      "id": "g35_p33",
+      "event": "URS-ch24",
+      "site": "Moscow",
+      "year": "1957",
+      "round": "Round 1",
+      "eco": "A78",
+      "result": "0-1",
+      "white": "Gurgenidze, Bukhuti",
+      "black": "Tal, Mihail",
+      "fen": "r1b1r1k1/p1n2p1p/1p1p2p1/2pP4/P2bP2q/7P/1PQNB1P1/R1BNRK2 b - - 4 17",
+      "prevFen": "r1b1r1k1/p1n2p1p/1p1p2p1/2pP4/P2bP2q/2N4P/1PQNB1P1/R1B1RK2 w - - 3 17",
+      "setupMove": [
+        "c3",
+        "d1"
+      ],
+      "setupMoveSan": "Nd1",
+      "turn": "b",
+      "moves": [
+        "Qxh3"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.94 -> +1.94 | Engine top choice: Qxh3",
+      "comments": [
+        "Eval: +1.94 -> +1.94 | Engine top choice: Qxh3"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.94 -> +1.94 | Engine top choice: Qxh3"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "12. Gurgenidze, Bukhuti — Tal, Mihail (1957)"
+    },
+    {
+      "id": "g39_p77",
+      "event": "URS-ch24",
+      "site": "Moscow",
+      "year": "1957",
+      "round": "Round 16",
+      "eco": "B14",
+      "result": "0-1",
+      "white": "Keres, Paul",
+      "black": "Tal, Mihail",
+      "fen": "8/1p6/2b1p2B/4Pp1p/8/5Pk1/6P1/6K1 b - - 1 39",
+      "prevFen": "8/1p4B1/2b1p3/4Pp1p/8/5Pk1/6P1/6K1 w - - 0 39",
+      "setupMove": [
+        "g7",
+        "h6"
+      ],
+      "setupMoveSan": "Bh6",
+      "turn": "b",
+      "moves": [
+        "Bxf3"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "f4",
+            "eval": "+4.64"
+          },
+          {
+            "san": "b5",
+            "eval": "+4.13"
+          },
+          {
+            "san": "Bd5",
+            "eval": "+3.55"
+          }
+        ]
+      },
+      "comment": "Eval: +4.64 -> +4.60 | Engine top choice: f4",
+      "comments": [
+        "Eval: +4.64 -> +4.60 | Engine top choice: f4"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.64 -> +4.60 | Engine top choice: f4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "13. Keres, Paul — Tal, Mihail (1957)"
+    },
+    {
+      "id": "g40_p105",
+      "event": "WchT U26",
+      "site": "Reykjavik",
+      "year": "1957",
+      "round": "",
+      "eco": "A20",
+      "result": "0-1",
+      "white": "Benko, Pal C",
+      "black": "Tal, Mihail",
+      "fen": "8/5kpp/8/6P1/p3K3/P1p1B3/r3b3/4R3 b - - 2 53",
+      "prevFen": "8/5kpp/8/6P1/p4K2/P1p1B3/r3b3/4R3 w - - 1 53",
+      "setupMove": [
+        "f4",
+        "e4"
+      ],
+      "setupMoveSan": "Ke4",
+      "turn": "b",
+      "moves": [
+        "c2",
+        "Bc1",
+        "Ra1"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0,
+        2
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Bh5",
+            "eval": "+3.64"
+          },
+          {
+            "san": "Bg4",
+            "eval": "+3.23"
+          }
+        ],
+        "2": [
+          {
+            "san": "Bg4",
+            "eval": "+3.88"
+          },
+          {
+            "san": "Ba6",
+            "eval": "+3.85"
+          },
+          {
+            "san": "Bd1",
+            "eval": "+3.72"
+          }
+        ]
+      },
+      "comment": "Eval: +4.37 -> +4.37 | Engine top choice: c2 • Eval: +4.35 -> +4.35 | Engine top choice: Ra1",
+      "comments": [
+        "Eval: +4.37 -> +4.37 | Engine top choice: c2",
+        "Eval: +4.35 -> +4.35 | Engine top choice: Ra1"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.37 -> +4.37 | Engine top choice: c2",
+        "2": "Eval: +4.35 -> +4.35 | Engine top choice: Ra1"
+      },
+      "sourcePuzzlesCount": 2,
+      "title": "14. Benko, Pal C — Tal, Mihail (1957) [2-Part Combo]"
+    },
+    {
+      "id": "g42_p61",
+      "event": "WchT U26",
+      "site": "Reykjavik",
+      "year": "1957",
+      "round": "",
+      "eco": "A70",
+      "result": "0-1",
+      "white": "Mititelu, Gheorghe",
+      "black": "Tal, Mihail",
+      "fen": "1r2r1k1/5pbp/p2p1np1/q2n1P2/P1pBP1P1/1p3Q1P/1P6/1B1NRR1K b - - 0 31",
+      "prevFen": "1r2r1k1/5pbp/p2p1np1/q2n4/P1pBPPP1/1p3Q1P/1P6/1B1NRR1K w - - 0 31",
+      "setupMove": [
+        "f4",
+        "f5"
+      ],
+      "setupMoveSan": "f5",
+      "turn": "b",
+      "moves": [
+        "g5",
+        "h4",
+        "h6",
+        "hxg5",
+        "hxg5"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0,
+        2
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.19 -> +1.19 | Engine top choice: g5 • Eval: +0.87 -> +0.87 | Engine top choice: h6",
+      "comments": [
+        "Eval: +1.19 -> +1.19 | Engine top choice: g5",
+        "Eval: +0.87 -> +0.87 | Engine top choice: h6"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.19 -> +1.19 | Engine top choice: g5",
+        "2": "Eval: +0.87 -> +0.87 | Engine top choice: h6"
+      },
+      "sourcePuzzlesCount": 2,
+      "title": "15. Mititelu, Gheorghe — Tal, Mihail (1957) [2-Part Combo]"
+    },
+    {
+      "id": "g42_p95",
+      "event": "WchT U26",
+      "site": "Reykjavik",
+      "year": "1957",
+      "round": "",
+      "eco": "A70",
+      "result": "0-1",
+      "white": "Mititelu, Gheorghe",
+      "black": "Tal, Mihail",
+      "fen": "1r1r4/8/p6k/4PPpN/P7/1pP5/5n1K/1B3R2 b - - 6 48",
+      "prevFen": "1r1r4/8/p6k/4PPpN/P7/1pP5/5n1K/1B5R w - - 5 48",
+      "setupMove": [
+        "h1",
+        "f1"
+      ],
+      "setupMoveSan": "Rf1",
+      "turn": "b",
+      "moves": [
+        "Rd1"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Ng4+",
+            "eval": "+4.21"
+          },
+          {
+            "san": "Kxh5",
+            "eval": "+3.92"
+          },
+          {
+            "san": "Rd2",
+            "eval": "+3.49"
+          }
+        ]
+      },
+      "comment": "Eval: +4.21 -> +3.91 | Engine top choice: Ng4+",
+      "comments": [
+        "Eval: +4.21 -> +3.91 | Engine top choice: Ng4+"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.21 -> +3.91 | Engine top choice: Ng4+"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "16. Mititelu, Gheorghe — Tal, Mihail (1957)"
+    },
+    {
+      "id": "g43_p43",
+      "event": "EU-chT",
+      "site": "Vienna",
+      "year": "1957",
+      "round": "Round 5",
+      "eco": "B70",
+      "result": "0-1",
+      "white": "Teschner, Rudolf",
+      "black": "Tal, Mihail",
+      "fen": "2r1r1k1/p3ppbp/3p2p1/3P2B1/1pP5/3bR1PP/PP3PB1/2R3K1 b - - 3 22",
+      "prevFen": "2r1r1k1/p3ppbp/3p2p1/3P2B1/1pP5/3b2PP/PP3PB1/2R1R1K1 w - - 2 22",
+      "setupMove": [
+        "e1",
+        "e3"
+      ],
+      "setupMoveSan": "Re3",
+      "turn": "b",
+      "moves": [
+        "Bxb2",
+        "Rxd3",
+        "Bxc1",
+        "Bxc1",
+        "Rxc4"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.35 -> +1.35 | Engine top choice: Bxb2",
+      "comments": [
+        "Eval: +1.35 -> +1.35 | Engine top choice: Bxb2"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.35 -> +1.35 | Engine top choice: Bxb2"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "17. Teschner, Rudolf — Tal, Mihail (1957)"
+    },
+    {
+      "id": "g44_p65",
+      "event": "LAT-ch",
+      "site": "Latvia",
+      "year": "1958",
+      "round": "",
+      "eco": "E69",
+      "result": "0-1",
+      "white": "Klasup, Karlis",
+      "black": "Tal, Mihail",
+      "fen": "6k1/5p2/4b1pb/1p2N2n/1P2P3/P5PP/2r3BK/1N2R3 b - - 4 33",
+      "prevFen": "6k1/5p2/4b1pb/1p2N2n/1P2P3/P5PP/2r3B1/1N2R1K1 w - - 3 33",
+      "setupMove": [
+        "g1",
+        "h2"
+      ],
+      "setupMoveSan": "Kh2",
+      "turn": "b",
+      "moves": [
+        "Nf4",
+        "Rg1",
+        "Nxh3"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +2.63 -> +2.63 | Engine top choice: Nf4",
+      "comments": [
+        "Eval: +2.63 -> +2.63 | Engine top choice: Nf4"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.63 -> +2.63 | Engine top choice: Nf4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "18. Klasup, Karlis — Tal, Mihail (1958)"
+    },
+    {
+      "id": "g47_p25",
+      "event": "LAT-ch",
+      "site": "Latvia",
+      "year": "1958",
+      "round": "",
+      "eco": "B87",
+      "result": "0-1",
+      "white": "Kliavinsh, Janis",
+      "black": "Tal, Mihail",
+      "fen": "r2q1rk1/1b1nb1pp/p2pNn2/1p6/4PP2/P1N1B3/1PP3PP/R2Q1RK1 b - - 0 13",
+      "prevFen": "r2q1rk1/1b1nb1pp/p2ppn2/1p6/3NPP2/P1N1B3/1PP3PP/R2Q1RK1 w - - 0 13",
+      "setupMove": [
+        "d4",
+        "e6"
+      ],
+      "setupMoveSan": "Nxe6",
+      "turn": "b",
+      "moves": [
+        "Qe8",
+        "Qd4",
+        "Rc8",
+        "Rae1",
+        "Rc4",
+        "Qa7",
+        "Qc8",
+        "Nxf8",
+        "Bxf8"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0,
+        4,
+        6
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Qc8",
+            "eval": "+2.21"
+          },
+          {
+            "san": "Qb8",
+            "eval": "+1.92"
+          }
+        ],
+        "2": [
+          {
+            "san": "Nc5",
+            "eval": "+3.13"
+          },
+          {
+            "san": "Rf7",
+            "eval": "+2.88"
+          },
+          {
+            "san": "Rb8",
+            "eval": "+1.91"
+          }
+        ],
+        "4": [
+          {
+            "san": "Rf7",
+            "eval": "+3.23"
+          },
+          {
+            "san": "Nc5",
+            "eval": "+2.40"
+          },
+          {
+            "san": "h6",
+            "eval": "+2.06"
+          }
+        ],
+        "8": [
+          {
+            "san": "Kxf8",
+            "eval": "+3.88"
+          }
+        ]
+      },
+      "comment": "Eval: +2.21 -> +1.83 | Engine top choice: Qc8 • Eval: +3.23 -> +2.87 | Engine top choice: Rf7 • Eval: +5.14 -> +5.14 | Engine top choice: Qc8",
+      "comments": [
+        "Eval: +2.21 -> +1.83 | Engine top choice: Qc8",
+        "Eval: +3.23 -> +2.87 | Engine top choice: Rf7",
+        "Eval: +5.14 -> +5.14 | Engine top choice: Qc8"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.21 -> +1.83 | Engine top choice: Qc8",
+        "4": "Eval: +3.23 -> +2.87 | Engine top choice: Rf7",
+        "6": "Eval: +5.14 -> +5.14 | Engine top choice: Qc8"
+      },
+      "sourcePuzzlesCount": 3,
+      "title": "19. Kliavinsh, Janis — Tal, Mihail (1958) [3-Part Combo]"
+    },
+    {
+      "id": "g48_p47",
+      "event": "Munich olm prel",
+      "site": "Munich",
+      "year": "1958",
+      "round": "Round 2",
+      "eco": "A34",
+      "result": "0-1",
+      "white": "Beni, Alfred",
+      "black": "Tal, Mihail",
+      "fen": "r4rk1/1b2bppp/1q2p3/1B1nP3/3p1P2/P7/1P2Q1PP/R1BN1R1K b - - 2 24",
+      "prevFen": "r4rk1/1b2bppp/1q2p3/1B1nP3/3p1P2/P7/1P2Q1PP/R1BN1RK1 w - - 1 24",
+      "setupMove": [
+        "g1",
+        "h1"
+      ],
+      "setupMoveSan": "Kh1",
+      "turn": "b",
+      "moves": [
+        "Nb4"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "f5",
+            "eval": "+0.72"
+          },
+          {
+            "san": "f6",
+            "eval": "+0.69"
+          },
+          {
+            "san": "h6",
+            "eval": "+0.40"
+          }
+        ]
+      },
+      "comment": "Eval: +1.00 -> +1.00 | Engine top choice: Nb4",
+      "comments": [
+        "Eval: +1.00 -> +1.00 | Engine top choice: Nb4"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.00 -> +1.00 | Engine top choice: Nb4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "20. Beni, Alfred — Tal, Mihail (1958)"
+    },
+    {
+      "id": "g49_p45",
+      "event": "Munich olm prel",
+      "site": "Munich",
+      "year": "1958",
+      "round": "Round 4",
+      "eco": "A22",
+      "result": "0-1",
+      "white": "Laco, Giuseppe",
+      "black": "Tal, Mihail",
+      "fen": "r7/ppp3kp/3p2p1/6N1/2Pp2bP/3P1r2/PP6/1K1R2R1 b - - 1 23",
+      "prevFen": "r7/ppp3kp/3p2p1/6N1/2Pp2bP/3P1r2/PP6/1K1R3R w - - 0 23",
+      "setupMove": [
+        "h1",
+        "g1"
+      ],
+      "setupMoveSan": "Rhg1",
+      "turn": "b",
+      "moves": [
+        "Rg3",
+        "Rxg3",
+        "Bxd1"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Rf4",
+            "eval": "+1.63"
+          }
+        ]
+      },
+      "comment": "Eval: +1.63 -> +1.48 | Engine top choice: Rf4",
+      "comments": [
+        "Eval: +1.63 -> +1.48 | Engine top choice: Rf4"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.63 -> +1.48 | Engine top choice: Rf4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "21. Laco, Giuseppe — Tal, Mihail (1958)"
+    },
+    {
+      "id": "g53_p41",
+      "event": "Munich olm fin-A",
+      "site": "Munich",
+      "year": "1958",
+      "round": "Round 10",
+      "eco": "B94",
+      "result": "0-1",
+      "white": "Lokvenc, Josef",
+      "black": "Tal, Mihail",
+      "fen": "1kr2b1r/1b3ppp/pq1p1n2/2nP4/1p1B4/1B2NP2/PPPQR1PP/1K2R3 b - - 12 21",
+      "prevFen": "1kr2b1r/1b3ppp/pq1p1n2/2nP1N2/1p1B4/1B3P2/PPPQR1PP/1K2R3 w - - 11 21",
+      "setupMove": [
+        "f5",
+        "e3"
+      ],
+      "setupMoveSan": "Ne3",
+      "turn": "b",
+      "moves": [
+        "Nxb3",
+        "axb3",
+        "Qb5",
+        "Nc4",
+        "Nxd5"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "a5",
+            "eval": "+2.19"
+          },
+          {
+            "san": "h5",
+            "eval": "+2.15"
+          },
+          {
+            "san": "Rg8",
+            "eval": "+1.83"
+          }
+        ]
+      },
+      "comment": "Eval: +2.19 -> +2.04 | Engine top choice: a5",
+      "comments": [
+        "Eval: +2.19 -> +2.04 | Engine top choice: a5"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.19 -> +2.04 | Engine top choice: a5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "22. Lokvenc, Josef — Tal, Mihail (1958)"
+    },
+    {
+      "id": "g54_p25",
+      "event": "Munich olm fin-A",
+      "site": "Munich",
+      "year": "1958",
+      "round": "Round 11",
+      "eco": "B20",
+      "result": "0-1",
+      "white": "Walther, Edgar",
+      "black": "Tal, Mihail",
+      "fen": "r1bq1rk1/pp3pbp/6p1/2pNp3/P1N1Q3/RnP5/1P3PPP/2B1KB1R b K - 2 13",
+      "prevFen": "r1bq1rk1/pp3pbp/6p1/2pNp3/P1N1Q3/1nP5/1P3PPP/R1B1KB1R w KQ - 1 13",
+      "setupMove": [
+        "a1",
+        "a3"
+      ],
+      "setupMoveSan": "Ra3",
+      "turn": "b",
+      "moves": [
+        "Bf5",
+        "Qe3",
+        "Nxc1"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +2.41 -> +2.41 | Engine top choice: Bf5",
+      "comments": [
+        "Eval: +2.41 -> +2.41 | Engine top choice: Bf5"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.41 -> +2.41 | Engine top choice: Bf5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "23. Walther, Edgar — Tal, Mihail (1958)"
+    },
+    {
+      "id": "g54_p31",
+      "event": "Munich olm fin-A",
+      "site": "Munich",
+      "year": "1958",
+      "round": "Round 11",
+      "eco": "B20",
+      "result": "0-1",
+      "white": "Walther, Edgar",
+      "black": "Tal, Mihail",
+      "fen": "r2qr1k1/pp3pbp/6p1/3Npb2/P1N5/R1P1Q3/1P3PPP/2n1KB1R b K - 2 16",
+      "prevFen": "r2qr1k1/pp3pbp/6p1/2QNpb2/P1N5/R1P5/1P3PPP/2n1KB1R w K - 1 16",
+      "setupMove": [
+        "c5",
+        "e3"
+      ],
+      "setupMoveSan": "Qe3",
+      "turn": "b",
+      "moves": [
+        "Bf8",
+        "Nb4",
+        "a5"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0,
+        2
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Nd3+",
+            "eval": "+3.11"
+          },
+          {
+            "san": "Qxd5",
+            "eval": "+2.70"
+          }
+        ]
+      },
+      "comment": "Eval: +3.26 -> +3.26 | Engine top choice: Bf8 • Eval: +3.26 -> +3.26 | Engine top choice: a5",
+      "comments": [
+        "Eval: +3.26 -> +3.26 | Engine top choice: Bf8",
+        "Eval: +3.26 -> +3.26 | Engine top choice: a5"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.26 -> +3.26 | Engine top choice: Bf8",
+        "2": "Eval: +3.26 -> +3.26 | Engine top choice: a5"
+      },
+      "sourcePuzzlesCount": 2,
+      "title": "24. Walther, Edgar — Tal, Mihail (1958) [2-Part Combo]"
+    },
+    {
+      "id": "g54_p47",
+      "event": "Munich olm fin-A",
+      "site": "Munich",
+      "year": "1958",
+      "round": "Round 11",
+      "eco": "B20",
+      "result": "0-1",
+      "white": "Walther, Edgar",
+      "black": "Tal, Mihail",
+      "fen": "4r1k1/1p3p1p/6p1/4pb2/rq4P1/2R2P2/1P2B2P/2Q1K2R b K - 0 24",
+      "prevFen": "4r1k1/1p3p1p/6p1/4pb2/rq6/2R2P2/1P2B1PP/2Q1K2R w K - 1 24",
+      "setupMove": [
+        "g2",
+        "g4"
+      ],
+      "setupMoveSan": "g4",
+      "turn": "b",
+      "moves": [
+        "e4"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Be6",
+            "eval": "+4.00"
+          },
+          {
+            "san": "Bd7",
+            "eval": "+3.84"
+          },
+          {
+            "san": "Rea8",
+            "eval": "+3.18"
+          }
+        ]
+      },
+      "comment": "Eval: +4.00 -> +3.92 | Engine top choice: Be6",
+      "comments": [
+        "Eval: +4.00 -> +3.92 | Engine top choice: Be6"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.00 -> +3.92 | Engine top choice: Be6"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "25. Walther, Edgar — Tal, Mihail (1958)"
+    },
+    {
+      "id": "g57_p61",
+      "event": "URS-ch25",
+      "site": "Riga",
+      "year": "1958",
+      "round": "",
+      "eco": "A76",
+      "result": "0-1",
+      "white": "Averbakh, Yuri L",
+      "black": "Tal, Mihail",
+      "fen": "3r2k1/p4p2/1p3qp1/2p5/P5Bp/1P4P1/4Qb1P/5R1K b - - 1 31",
+      "prevFen": "3r2k1/p4p2/1p3qp1/2p5/P5Bp/1P4P1/5b1P/3Q1R1K w - - 0 31",
+      "setupMove": [
+        "d1",
+        "e2"
+      ],
+      "setupMoveSan": "Qe2",
+      "turn": "b",
+      "moves": [
+        "Rd2"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +4.86 -> +4.86 | Engine top choice: Rd2",
+      "comments": [
+        "Eval: +4.86 -> +4.86 | Engine top choice: Rd2"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.86 -> +4.86 | Engine top choice: Rd2"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "26. Averbakh, Yuri L — Tal, Mihail (1958)"
+    },
+    {
+      "id": "g60_p59",
+      "event": "URS-ch25",
+      "site": "Riga",
+      "year": "1958",
+      "round": "",
+      "eco": "E69",
+      "result": "0-1",
+      "white": "Kotov, Alexander",
+      "black": "Tal, Mihail",
+      "fen": "3rr1k1/3q1pb1/3p2p1/2p3Bp/1P2P1n1/P5P1/3N1PK1/1R1QR3 b - - 1 30",
+      "prevFen": "3rr1k1/3q1pb1/3p2p1/2p4p/1P2P1n1/P3B1P1/3N1PK1/1R1QR3 w - - 0 30",
+      "setupMove": [
+        "e3",
+        "g5"
+      ],
+      "setupMoveSan": "Bg5",
+      "turn": "b",
+      "moves": [
+        "Bd4",
+        "Re2",
+        "f6",
+        "Bf4",
+        "g5"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Rc8",
+            "eval": "+0.73"
+          }
+        ]
+      },
+      "comment": "Eval: +1.26 -> +1.26 | Engine top choice: Bd4",
+      "comments": [
+        "Eval: +1.26 -> +1.26 | Engine top choice: Bd4"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.26 -> +1.26 | Engine top choice: Bd4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "27. Kotov, Alexander — Tal, Mihail (1958)"
+    },
+    {
+      "id": "g62_p67",
+      "event": "WchT U26",
+      "site": "Varna",
+      "year": "1958",
+      "round": "",
+      "eco": "E46",
+      "result": "0-1",
+      "white": "Mititelu, Gheorghe",
+      "black": "Tal, Mihail",
+      "fen": "4r2k/1p3pp1/8/3B4/5Q1P/P6q/1Pr5/3N1RK1 b - - 3 34",
+      "prevFen": "4r2k/1p3pp1/8/3B4/5Q1P/P1N4q/1Pr5/5RK1 w - - 2 34",
+      "setupMove": [
+        "c3",
+        "d1"
+      ],
+      "setupMoveSan": "Nd1",
+      "turn": "b",
+      "moves": [
+        "Re6",
+        "h5",
+        "Rf6",
+        "Qb8+",
+        "Rc8"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +4.98 -> +4.98 | Engine top choice: Re6",
+      "comments": [
+        "Eval: +4.98 -> +4.98 | Engine top choice: Re6"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.98 -> +4.98 | Engine top choice: Re6"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "28. Mititelu, Gheorghe — Tal, Mihail (1958)"
+    },
+    {
+      "id": "g65_p89",
+      "event": "Candidats Tournament",
+      "site": "Bled/Zagreb/Belgrade",
+      "year": "1959",
+      "round": "Round 11",
+      "eco": "B41",
+      "result": "0-1",
+      "white": "Olafsson, Fridrik",
+      "black": "Tal, Mihail",
+      "fen": "7k/4r2p/p4n2/3b2N1/1p3P2/1PrBp1R1/P5PP/3R2K1 b - - 0 45",
+      "prevFen": "7k/4r2p/p4n2/3b2N1/1p3P2/1Prpp1R1/P3B1PP/3R2K1 w - - 0 45",
+      "setupMove": [
+        "e2",
+        "d3"
+      ],
+      "setupMoveSan": "Bxd3",
+      "turn": "b",
+      "moves": [
+        "Rxd3",
+        "Rxd3",
+        "e2"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +4.79 -> +4.79 | Engine top choice: Rxd3",
+      "comments": [
+        "Eval: +4.79 -> +4.79 | Engine top choice: Rxd3"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.79 -> +4.79 | Engine top choice: Rxd3"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "29. Olafsson, Fridrik — Tal, Mihail (1959)"
+    },
+    {
+      "id": "g71_p51",
+      "event": "Riga",
+      "site": "Riga",
+      "year": "1959",
+      "round": "",
+      "eco": "B43",
+      "result": "0-1",
+      "white": "Tolush, Alexander V",
+      "black": "Tal, Mihail",
+      "fen": "2r4r/1b3pkp/pnn1pNp1/2NpP3/1p3P2/3B3R/1PP3PP/4R1K1 b - - 1 26",
+      "prevFen": "2r4r/1b3pkp/pnn1pNp1/3pP3/1p3P2/1N1B3R/1PP3PP/4R1K1 w - - 0 26",
+      "setupMove": [
+        "b3",
+        "c5"
+      ],
+      "setupMoveSan": "Nc5",
+      "turn": "b",
+      "moves": [
+        "Nxe5",
+        "Nh5+",
+        "gxh5",
+        "Nxb7",
+        "Nxd3"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +3.01 -> +3.01 | Engine top choice: Nxe5",
+      "comments": [
+        "Eval: +3.01 -> +3.01 | Engine top choice: Nxe5"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.01 -> +3.01 | Engine top choice: Nxe5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "30. Tolush, Alexander V — Tal, Mihail (1959)"
+    },
+    {
+      "id": "g72_p35",
+      "event": "Riga",
+      "site": "Riga",
+      "year": "1959",
+      "round": "",
+      "eco": "A69",
+      "result": "0-1",
+      "white": "Niemela, Ilmari",
+      "black": "Tal, Mihail",
+      "fen": "rn2r1k1/pp4bp/4b1p1/2pN2q1/2B5/5Q2/PP4PP/4RRK1 b - - 1 18",
+      "prevFen": "rn2r1k1/pp4bp/4b1p1/2pN2q1/2B5/5Q2/PP4PP/R4RK1 w - - 0 18",
+      "setupMove": [
+        "a1",
+        "e1"
+      ],
+      "setupMoveSan": "Rae1",
+      "turn": "b",
+      "moves": [
+        "Rf8",
+        "Rxe6",
+        "Bd4+",
+        "Kh1",
+        "Rxf3"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Nc6",
+            "eval": "+1.49"
+          },
+          {
+            "san": "Bd4+",
+            "eval": "+0.57"
+          }
+        ]
+      },
+      "comment": "Eval: +1.49 -> +1.32 | Engine top choice: Nc6",
+      "comments": [
+        "Eval: +1.49 -> +1.32 | Engine top choice: Nc6"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.49 -> +1.32 | Engine top choice: Nc6"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "31. Niemela, Ilmari — Tal, Mihail (1959)"
+    },
+    {
+      "id": "g73_p41",
+      "event": "Riga",
+      "site": "Riga",
+      "year": "1959",
+      "round": "",
+      "eco": "B99",
+      "result": "0-1",
+      "white": "Klavins, Janis",
+      "black": "Tal, Mihail",
+      "fen": "2r5/3nkp2/p3N2p/1p5B/2qR1P2/2N5/PPP3rP/2K1R3 b - - 2 21",
+      "prevFen": "2r5/3nkp2/p2RN2p/1p5B/2q2P2/2N5/PPP3rP/2K1R3 w - - 1 21",
+      "setupMove": [
+        "d6",
+        "d4"
+      ],
+      "setupMoveSan": "Rd4",
+      "turn": "b",
+      "moves": [
+        "Qxe6"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +4.27 -> +4.27 | Engine top choice: Qxe6",
+      "comments": [
+        "Eval: +4.27 -> +4.27 | Engine top choice: Qxe6"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.27 -> +4.27 | Engine top choice: Qxe6"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "32. Klavins, Janis — Tal, Mihail (1959)"
+    },
+    {
+      "id": "g73_p57",
+      "event": "Riga",
+      "site": "Riga",
+      "year": "1959",
+      "round": "",
+      "eco": "B99",
+      "result": "0-1",
+      "white": "Klavins, Janis",
+      "black": "Tal, Mihail",
+      "fen": "5k2/5p2/pn1R3p/1p5B/5P2/4N3/P2K3P/4r1r1 b - - 3 29",
+      "prevFen": "5k2/5p2/pn5p/1p5B/3R1P2/4N3/P2K3P/4r1r1 w - - 2 29",
+      "setupMove": [
+        "d4",
+        "d6"
+      ],
+      "setupMoveSan": "Rd6",
+      "turn": "b",
+      "moves": [
+        "Rxe3",
+        "Kxe3",
+        "Nc4+",
+        "Kf2",
+        "Nxd6"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Nc4+",
+            "eval": "+4.50"
+          }
+        ]
+      },
+      "comment": "Eval: +4.50 -> +3.89 | Engine top choice: Nc4+",
+      "comments": [
+        "Eval: +4.50 -> +3.89 | Engine top choice: Nc4+"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.50 -> +3.89 | Engine top choice: Nc4+"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "33. Klavins, Janis — Tal, Mihail (1959)"
+    },
+    {
+      "id": "g76_p55",
+      "event": "URS-ch26",
+      "site": "Tbilisi",
+      "year": "1959",
+      "round": "Round 13",
+      "eco": "B43",
+      "result": "0-1",
+      "white": "Vasiukov, Evgeni",
+      "black": "Tal, Mihail",
+      "fen": "2r1r1k1/4npp1/p4b2/1p5p/1PqNRP1P/P1P3P1/1B3Q1K/2R5 b - - 0 28",
+      "prevFen": "2r1r1k1/4npp1/p4b2/1p5p/1PqNbP1P/P1P3P1/1B3Q1K/2R1R3 w - - 0 28",
+      "setupMove": [
+        "e1",
+        "e4"
+      ],
+      "setupMoveSan": "Rxe4",
+      "turn": "b",
+      "moves": [
+        "Nf5"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Nd5",
+            "eval": "+1.50"
+          }
+        ]
+      },
+      "comment": "Eval: +1.75 -> +1.75 | Engine top choice: Nf5",
+      "comments": [
+        "Eval: +1.75 -> +1.75 | Engine top choice: Nf5"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.75 -> +1.75 | Engine top choice: Nf5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "34. Vasiukov, Evgeni — Tal, Mihail (1959)"
+    },
+    {
+      "id": "g77_p43",
+      "event": "URS-ch26",
+      "site": "Tbilisi",
+      "year": "1959",
+      "round": "Round 17",
+      "eco": "B94",
+      "result": "0-1",
+      "white": "Nikitin, Aleksander S",
+      "black": "Tal, Mihail",
+      "fen": "2k3r1/Qpq1bp2/pBbpp1rp/4n3/4n3/1BN2N2/PPP1R1PP/5R1K b - - 1 22",
+      "prevFen": "2k3r1/Qpq1bp2/p1bpp1rp/4n3/4n3/1BN1BN2/PPP1R1PP/5R1K w - - 0 22",
+      "setupMove": [
+        "e3",
+        "b6"
+      ],
+      "setupMoveSan": "Bb6",
+      "turn": "b",
+      "moves": [
+        "Nxc3",
+        "Bxc7",
+        "Nxe2"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +2.91 -> +2.91 | Engine top choice: Nxc3",
+      "comments": [
+        "Eval: +2.91 -> +2.91 | Engine top choice: Nxc3"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.91 -> +2.91 | Engine top choice: Nxc3"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "35. Nikitin, Aleksander S — Tal, Mihail (1959)"
+    },
+    {
+      "id": "g77_p49",
+      "event": "URS-ch26",
+      "site": "Tbilisi",
+      "year": "1959",
+      "round": "Round 17",
+      "eco": "B94",
+      "result": "0-1",
+      "white": "Nikitin, Aleksander S",
+      "black": "Tal, Mihail",
+      "fen": "2k3r1/Qp2bp2/pBbpp2p/4n3/B7/5N2/PPP1n1rP/5R1K b - - 1 25",
+      "prevFen": "2k3r1/Qp2bp2/pBbpp2p/4n3/8/1B3N2/PPP1n1rP/5R1K w - - 0 25",
+      "setupMove": [
+        "b3",
+        "a4"
+      ],
+      "setupMoveSan": "Ba4",
+      "turn": "b",
+      "moves": [
+        "Rg1+"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.51 -> +1.51 | Engine top choice: Rg1+",
+      "comments": [
+        "Eval: +1.51 -> +1.51 | Engine top choice: Rg1+"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.51 -> +1.51 | Engine top choice: Rg1+"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "36. Nikitin, Aleksander S — Tal, Mihail (1959)"
+    },
+    {
+      "id": "g85_p29",
+      "event": "URS-BRD",
+      "site": "Hamburg",
+      "year": "1960",
+      "round": "Round 6",
+      "eco": "A83",
+      "result": "0-1",
+      "white": "Troeger, Paul",
+      "black": "Tal, Mihail",
+      "fen": "r1b2rk1/p3b1pp/2pp1p2/q3n3/4QPP1/6NP/PPP5/2KR1BNR b - - 0 15",
+      "prevFen": "r1b2rk1/p3b1pp/2pp1p2/q3n3/4Q1P1/6NP/PPP2P2/2KR1BNR w - - 4 15",
+      "setupMove": [
+        "f2",
+        "f4"
+      ],
+      "setupMoveSan": "f4",
+      "turn": "b",
+      "moves": [
+        "d5",
+        "Qe1",
+        "Qxa2"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Qxa2",
+            "eval": "+3.57"
+          }
+        ]
+      },
+      "comment": "Eval: +4.60 -> +4.60 | Engine top choice: d5",
+      "comments": [
+        "Eval: +4.60 -> +4.60 | Engine top choice: d5"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.60 -> +4.60 | Engine top choice: d5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "37. Troeger, Paul — Tal, Mihail (1960)"
+    },
+    {
+      "id": "g86_p37",
+      "event": "URS-BRD",
+      "site": "Hamburg",
+      "year": "1960",
+      "round": "Round 8",
+      "eco": "C95",
+      "result": "0-1",
+      "white": "Unzicker, Wolfgang",
+      "black": "Tal, Mihail",
+      "fen": "r2qr1k1/1b3pbp/pn1p1np1/1p1Pp3/4P3/1P3NNP/P1B1QPP1/R1B1R1K1 b - - 0 19",
+      "prevFen": "r2qr1k1/1b3pbp/pn1p1np1/1p1pp3/2P1P3/1P3NNP/P1B1QPP1/R1B1R1K1 w - - 0 19",
+      "setupMove": [
+        "c4",
+        "d5"
+      ],
+      "setupMoveSan": "cxd5",
+      "turn": "b",
+      "moves": [
+        "Nfxd5",
+        "exd5",
+        "e4"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.58 -> +1.58 | Engine top choice: Nfxd5",
+      "comments": [
+        "Eval: +1.58 -> +1.58 | Engine top choice: Nfxd5"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.58 -> +1.58 | Engine top choice: Nfxd5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "38. Unzicker, Wolfgang — Tal, Mihail (1960)"
+    },
+    {
+      "id": "g88_p59",
+      "event": "Leipzig olm fin-A",
+      "site": "Leipzig",
+      "year": "1960",
+      "round": "Round 9",
+      "eco": "A56",
+      "result": "0-1",
+      "white": "Malich, Burkhard",
+      "black": "Tal, Mihail",
+      "fen": "3r2k1/1q2ppbp/5np1/8/3BP3/p4P1P/1N2N1P1/Q4RK1 b - - 0 30",
+      "prevFen": "3r2k1/1q2ppbp/5np1/8/3BP3/p4P1P/1p2N1P1/Q2N1RK1 w - - 0 30",
+      "setupMove": [
+        "d1",
+        "b2"
+      ],
+      "setupMoveSan": "Nxb2",
+      "turn": "b",
+      "moves": [
+        "Rxd4",
+        "Nxd4",
+        "axb2"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +3.94 -> +3.94 | Engine top choice: Rxd4",
+      "comments": [
+        "Eval: +3.94 -> +3.94 | Engine top choice: Rxd4"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.94 -> +3.94 | Engine top choice: Rxd4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "39. Malich, Burkhard — Tal, Mihail (1960)"
+    },
+    {
+      "id": "g93_p103",
+      "event": "Bled",
+      "site": "Bled",
+      "year": "1961",
+      "round": "Round 1",
+      "eco": "E92",
+      "result": "0-1",
+      "white": "Ivkov, Borislav",
+      "black": "Tal, Mihail",
+      "fen": "8/8/2p5/5pR1/8/7k/4K3/5r2 b - - 5 52",
+      "prevFen": "8/8/2p5/5pR1/8/4K2k/8/5r2 w - - 4 52",
+      "setupMove": [
+        "e3",
+        "e2"
+      ],
+      "setupMoveSan": "Ke2",
+      "turn": "b",
+      "moves": [
+        "Kh4",
+        "Rg6",
+        "Rc1"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +3.92 -> +3.92 | Engine top choice: Kh4",
+      "comments": [
+        "Eval: +3.92 -> +3.92 | Engine top choice: Kh4"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.92 -> +3.92 | Engine top choice: Kh4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "40. Ivkov, Borislav — Tal, Mihail (1961)"
+    },
+    {
+      "id": "g95_p61",
+      "event": "Bled",
+      "site": "Bled",
+      "year": "1961",
+      "round": "Round 8",
+      "eco": "A32",
+      "result": "0-1",
+      "white": "Udovcic, Mijo",
+      "black": "Tal, Mihail",
+      "fen": "4r1k1/p1r2pp1/5nq1/2bp4/P2N1Q2/3bP1PB/3B3P/2RR2K1 b - - 6 31",
+      "prevFen": "4r1k1/p1r2pp1/5nq1/2bp4/P2N4/3bPQPB/3B3P/2RR2K1 w - - 5 31",
+      "setupMove": [
+        "f3",
+        "f4"
+      ],
+      "setupMoveSan": "Qf4",
+      "turn": "b",
+      "moves": [
+        "Qh5"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Rb7",
+            "eval": "+1.35"
+          },
+          {
+            "san": "Bxd4",
+            "eval": "+0.81"
+          },
+          {
+            "san": "Bb6",
+            "eval": "+0.43"
+          }
+        ]
+      },
+      "comment": "Eval: +1.35 -> +1.01 | Engine top choice: Rb7",
+      "comments": [
+        "Eval: +1.35 -> +1.01 | Engine top choice: Rb7"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.35 -> +1.01 | Engine top choice: Rb7"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "41. Udovcic, Mijo — Tal, Mihail (1961)"
+    },
+    {
+      "id": "g98_p115",
+      "event": "World Championship 24th",
+      "site": "Moscow",
+      "year": "1961",
+      "round": "Round 17",
+      "eco": "E81",
+      "result": "0-1",
+      "white": "Botvinnik, Mikhail",
+      "black": "Tal, Mihail",
+      "fen": "6k1/3r4/p7/1p1bN1b1/1P1B3p/P6P/6B1/6K1 b - - 1 58",
+      "prevFen": "6k1/3r4/p7/1p1b2b1/1P1B2Np/P6P/6B1/6K1 w - - 0 58",
+      "setupMove": [
+        "g4",
+        "e5"
+      ],
+      "setupMoveSan": "Ne5",
+      "turn": "b",
+      "moves": [
+        "Bxg2",
+        "Nxd7",
+        "Bxh3"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Rd8",
+            "eval": "+2.74"
+          },
+          {
+            "san": "Rd6",
+            "eval": "+2.72"
+          }
+        ]
+      },
+      "comment": "Eval: +2.74 -> +2.65 | Engine top choice: Rd8",
+      "comments": [
+        "Eval: +2.74 -> +2.65 | Engine top choice: Rd8"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.74 -> +2.65 | Engine top choice: Rd8"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "42. Botvinnik, Mikhail — Tal, Mihail (1961)"
+    },
+    {
+      "id": "g98_p127",
+      "event": "World Championship 24th",
+      "site": "Moscow",
+      "year": "1961",
+      "round": "Round 17",
+      "eco": "E81",
+      "result": "0-1",
+      "white": "Botvinnik, Mikhail",
+      "black": "Tal, Mihail",
+      "fen": "2b5/7k/p7/8/NP1B1b1p/5K2/8/8 b - - 2 64",
+      "prevFen": "2b5/7k/p7/8/NP1B1b1p/8/5K2/8 w - - 1 64",
+      "setupMove": [
+        "f2",
+        "f3"
+      ],
+      "setupMoveSan": "Kf3",
+      "turn": "b",
+      "moves": [
+        "h3"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Bd6",
+            "eval": "+3.04"
+          },
+          {
+            "san": "Bb8",
+            "eval": "+2.80"
+          },
+          {
+            "san": "Bc7",
+            "eval": "+2.75"
+          }
+        ]
+      },
+      "comment": "Eval: +3.96 -> +3.96 | Engine top choice: h3",
+      "comments": [
+        "Eval: +3.96 -> +3.96 | Engine top choice: h3"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.96 -> +3.96 | Engine top choice: h3"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "43. Botvinnik, Mikhail — Tal, Mihail (1961)"
+    },
+    {
+      "id": "g106_p31",
+      "event": "URS-chT",
+      "site": "Leningrad",
+      "year": "1962",
+      "round": "",
+      "eco": "B07",
+      "result": "0-1",
+      "white": "Shofman, Mikhail",
+      "black": "Tal, Mihail",
+      "fen": "r2q1rk1/4ppb1/b1N2np1/p1n5/8/P1pP4/BPP3PP/R1B1QRK1 b - - 0 16",
+      "prevFen": "r2q1rk1/4ppb1/b1p2np1/p1n1N3/8/P1pP4/BPP3PP/R1B1QRK1 w - - 0 16",
+      "setupMove": [
+        "e5",
+        "c6"
+      ],
+      "setupMoveSan": "Nxc6",
+      "turn": "b",
+      "moves": [
+        "Nxd3"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.58 -> +1.58 | Engine top choice: Nxd3",
+      "comments": [
+        "Eval: +1.58 -> +1.58 | Engine top choice: Nxd3"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.58 -> +1.58 | Engine top choice: Nxd3"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "44. Shofman, Mikhail — Tal, Mihail (1962)"
+    },
+    {
+      "id": "g108_p59",
+      "event": "Varna olm",
+      "site": "Varna",
+      "year": "1962",
+      "round": "Round 5",
+      "eco": "A65",
+      "result": "0-1",
+      "white": "Franco, M.",
+      "black": "Tal, Mihail",
+      "fen": "3rrbk1/1pB2p2/pN4pp/1b1P4/8/1R3P2/1P4PP/3K3R b - - 6 30",
+      "prevFen": "3rrbk1/1p3p2/pN4pp/1b1P4/5B2/1R3P2/1P4PP/3K3R w - - 5 30",
+      "setupMove": [
+        "f4",
+        "c7"
+      ],
+      "setupMoveSan": "Bc7",
+      "turn": "b",
+      "moves": [
+        "Bc5"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.22 -> +1.22 | Engine top choice: Bc5",
+      "comments": [
+        "Eval: +1.22 -> +1.22 | Engine top choice: Bc5"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.22 -> +1.22 | Engine top choice: Bc5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "45. Franco, M. — Tal, Mihail (1962)"
+    },
+    {
+      "id": "g118_p75",
+      "event": "Capablanca mem",
+      "site": "Havana",
+      "year": "1963",
+      "round": "Round 12",
+      "eco": "C88",
+      "result": "0-1",
+      "white": "Geller, Efim P",
+      "black": "Tal, Mihail",
+      "fen": "3r1bk1/1qB2ppp/p3n3/5N2/6Q1/8/5PPP/2R3K1 b - - 1 38",
+      "prevFen": "3r1bk1/1q3ppp/p3n3/5N2/5BQ1/8/5PPP/2R3K1 w - - 0 38",
+      "setupMove": [
+        "f4",
+        "c7"
+      ],
+      "setupMoveSan": "Bc7",
+      "turn": "b",
+      "moves": [
+        "h5",
+        "Nh6+",
+        "Kh7",
+        "Qf5+",
+        "Kxh6"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.66 -> +1.66 | Engine top choice: h5",
+      "comments": [
+        "Eval: +1.66 -> +1.66 | Engine top choice: h5"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.66 -> +1.66 | Engine top choice: h5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "46. Geller, Efim P — Tal, Mihail (1963)"
+    },
+    {
+      "id": "g118_p171",
+      "event": "Capablanca mem",
+      "site": "Havana",
+      "year": "1963",
+      "round": "Round 12",
+      "eco": "C88",
+      "result": "0-1",
+      "white": "Geller, Efim P",
+      "black": "Tal, Mihail",
+      "fen": "8/8/8/2b5/4k1K1/5p2/2n5/2R5 b - - 3 86",
+      "prevFen": "8/8/8/2b5/4k1K1/5p2/2n5/R7 w - - 2 86",
+      "setupMove": [
+        "a1",
+        "c1"
+      ],
+      "setupMoveSan": "Rc1",
+      "turn": "b",
+      "moves": [
+        "f2",
+        "Kg3",
+        "Ne1"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0,
+        2
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Ne3+",
+            "eval": "+4.86"
+          }
+        ]
+      },
+      "comment": "Eval: +4.86 -> +4.58 | Engine top choice: Ne3+ • Eval: +5.68 -> +5.68 | Engine top choice: Ne1",
+      "comments": [
+        "Eval: +4.86 -> +4.58 | Engine top choice: Ne3+",
+        "Eval: +5.68 -> +5.68 | Engine top choice: Ne1"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.86 -> +4.58 | Engine top choice: Ne3+",
+        "2": "Eval: +5.68 -> +5.68 | Engine top choice: Ne1"
+      },
+      "sourcePuzzlesCount": 2,
+      "title": "47. Geller, Efim P — Tal, Mihail (1963) [2-Part Combo]"
+    },
+    {
+      "id": "g122_p55",
+      "event": "Asztalos mem",
+      "site": "Miskolc",
+      "year": "1963",
+      "round": "Round 3",
+      "eco": "E68",
+      "result": "0-1",
+      "white": "Brzozka, Stefan",
+      "black": "Tal, Mihail",
+      "fen": "3r2k1/pp4b1/2p1bnp1/2P1p1n1/4PpP1/1PN2P2/P1N3B1/2B2K1R b - - 0 28",
+      "prevFen": "3r2k1/pp4b1/2p1bnp1/2P1p1n1/4PpP1/1PN2P2/P1q3B1/2B1NK1R w - - 0 28",
+      "setupMove": [
+        "e1",
+        "c2"
+      ],
+      "setupMoveSan": "Nxc2",
+      "turn": "b",
+      "moves": [
+        "Nxf3",
+        "Bxf3",
+        "Rd3",
+        "Ne1",
+        "Rxc3"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Rd3",
+            "eval": "+3.94"
+          }
+        ]
+      },
+      "comment": "Eval: +4.43 -> +4.43 | Engine top choice: Nxf3",
+      "comments": [
+        "Eval: +4.43 -> +4.43 | Engine top choice: Nxf3"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.43 -> +4.43 | Engine top choice: Nxf3"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "48. Brzozka, Stefan — Tal, Mihail (1963)"
+    },
+    {
+      "id": "g127_p79",
+      "event": "URS-chT",
+      "site": "Moscow",
+      "year": "1963",
+      "round": "",
+      "eco": "B41",
+      "result": "0-1",
+      "white": "Mnatsakanian, Eduard A",
+      "black": "Tal, Mihail",
+      "fen": "8/nrrpk3/1Pn1pp2/p5p1/3NP2p/PPN2P1P/3R1KP1/3R1b2 b - - 0 40",
+      "prevFen": "8/nrrpk3/1pn1pp2/p1P3p1/3NP2p/PPN2P1P/3R1KP1/3R1b2 w - - 0 40",
+      "setupMove": [
+        "c5",
+        "b6"
+      ],
+      "setupMoveSan": "cxb6",
+      "turn": "b",
+      "moves": [
+        "Rxb6",
+        "Na4",
+        "Rb5"
+      ],
+      "sacrificeType": "mixed",
+      "sacrificeOffsets": [
+        0,
+        2
+      ],
+      "altMoves": {
+        "2": [
+          {
+            "san": "Rbb7",
+            "eval": "+2.43"
+          },
+          {
+            "san": "Rb8",
+            "eval": "+2.43"
+          },
+          {
+            "san": "Ra6",
+            "eval": "+1.66"
+          }
+        ]
+      },
+      "comment": "Eval: +2.15 -> +2.15 | Engine top choice: Rxb6 • Eval: +2.43 -> +2.14 | Engine top choice: Rbb7",
+      "comments": [
+        "Eval: +2.15 -> +2.15 | Engine top choice: Rxb6",
+        "Eval: +2.43 -> +2.14 | Engine top choice: Rbb7"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.15 -> +2.15 | Engine top choice: Rxb6",
+        "2": "Eval: +2.43 -> +2.14 | Engine top choice: Rbb7"
+      },
+      "sourcePuzzlesCount": 2,
+      "title": "49. Mnatsakanian, Eduard A — Tal, Mihail (1963) [2-Part Combo]"
+    },
+    {
+      "id": "g128_p35",
+      "event": "Amsterdam Interzonal",
+      "site": "Amsterdam",
+      "year": "1964",
+      "round": "Round 6",
+      "eco": "B20",
+      "result": "0-1",
+      "white": "Pachman, Ludek",
+      "black": "Tal, Mihail",
+      "fen": "r4rk1/pp2Bp1p/q2p2p1/8/N2bP1b1/3n1PP1/PP4BP/R2Q1R1K b - - 1 18",
+      "prevFen": "r4rk1/pp2Bp1p/q2p2p1/8/N2bP1b1/3n1PP1/PP4BP/R2Q1RK1 w - - 0 18",
+      "setupMove": [
+        "g1",
+        "h1"
+      ],
+      "setupMoveSan": "Kh1",
+      "turn": "b",
+      "moves": [
+        "Rfe8",
+        "Bxd6",
+        "Bd7"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.27 -> +1.27 | Engine top choice: Rfe8",
+      "comments": [
+        "Eval: +1.27 -> +1.27 | Engine top choice: Rfe8"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.27 -> +1.27 | Engine top choice: Rfe8"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "50. Pachman, Ludek — Tal, Mihail (1964)"
+    },
+    {
+      "id": "g129_p107",
+      "event": "Amsterdam Interzonal",
+      "site": "Amsterdam",
+      "year": "1964",
+      "round": "Round 10",
+      "eco": "B30",
+      "result": "0-1",
+      "white": "Perez Perez, Francisco Jose",
+      "black": "Tal, Mihail",
+      "fen": "Q7/6k1/3pp1p1/P1p3np/2P5/1P6/6RK/4q3 b - - 0 54",
+      "prevFen": "Q7/6k1/3pp1p1/2p3np/P1P5/1P6/6RK/4q3 w - - 1 54",
+      "setupMove": [
+        "a4",
+        "a5"
+      ],
+      "setupMoveSan": "a5",
+      "turn": "b",
+      "moves": [
+        "d5",
+        "Rxg5",
+        "Qh4+",
+        "Kg2",
+        "Qxg5+"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Qh4+",
+            "eval": "+1.92"
+          },
+          {
+            "san": "Qe5+",
+            "eval": "+1.89"
+          }
+        ]
+      },
+      "comment": "Eval: +1.92 -> +1.76 | Engine top choice: Qh4+",
+      "comments": [
+        "Eval: +1.92 -> +1.76 | Engine top choice: Qh4+"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.92 -> +1.76 | Engine top choice: Qh4+"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "51. Perez Perez, Francisco Jose — Tal, Mihail (1964)"
+    },
+    {
+      "id": "g134_p73",
+      "event": "Kislovodsk",
+      "site": "Kislovodsk",
+      "year": "1964",
+      "round": "",
+      "eco": "B84",
+      "result": "0-1",
+      "white": "Bykhovsky, Anatoly A",
+      "black": "Tal, Mihail",
+      "fen": "8/3nbp1k/ppR4p/5P1N/P3P2P/1r3B2/6K1/8 b - - 0 37",
+      "prevFen": "8/2Rnbp1k/ppb4p/5P1N/P3P2P/1r3B2/6K1/8 w - - 4 37",
+      "setupMove": [
+        "c7",
+        "c6"
+      ],
+      "setupMoveSan": "Rxc6",
+      "turn": "b",
+      "moves": [
+        "Rxf3",
+        "Rc7",
+        "Rd3",
+        "e5",
+        "Bd8"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "4": [
+          {
+            "san": "Rd2+",
+            "eval": "+4.24"
+          },
+          {
+            "san": "Kg8",
+            "eval": "+4.12"
+          }
+        ]
+      },
+      "comment": "Eval: +4.86 -> +4.86 | Engine top choice: Rxf3",
+      "comments": [
+        "Eval: +4.86 -> +4.86 | Engine top choice: Rxf3"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.86 -> +4.86 | Engine top choice: Rxf3"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "52. Bykhovsky, Anatoly A — Tal, Mihail (1964)"
+    },
+    {
+      "id": "g137_p25",
+      "event": "Reykjavik",
+      "site": "Reykjavik",
+      "year": "1964",
+      "round": "Round 1",
+      "eco": "E76",
+      "result": "0-1",
+      "white": "Johannessen, Svein",
+      "black": "Tal, Mihail",
+      "fen": "rnb2rk1/pp2ppbp/1q1p2p1/3N4/2P1PP2/1n3N2/PP1BQ1PP/R3K2R b KQ - 1 13",
+      "prevFen": "rnb2rk1/pp2ppbp/1q1p2p1/8/2P1PP2/1nN2N2/PP1BQ1PP/R3K2R w KQ - 0 13",
+      "setupMove": [
+        "c3",
+        "d5"
+      ],
+      "setupMoveSan": "Nd5",
+      "turn": "b",
+      "moves": [
+        "Qa6"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +4.77 -> +4.77 | Engine top choice: Qa6",
+      "comments": [
+        "Eval: +4.77 -> +4.77 | Engine top choice: Qa6"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.77 -> +4.77 | Engine top choice: Qa6"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "53. Johannessen, Svein — Tal, Mihail (1964)"
+    },
+    {
+      "id": "g140_p43",
+      "event": "Reykjavik",
+      "site": "Reykjavik",
+      "year": "1964",
+      "round": "Round 8",
+      "eco": "E82",
+      "result": "0-1",
+      "white": "Bjornsson, T.",
+      "black": "Tal, Mihail",
+      "fen": "3r2k1/p4p1p/1pb3pq/2p1p1b1/2PnP2P/1P1B1PP1/P4Q2/3RKN1R b K - 0 22",
+      "prevFen": "3r2k1/p4p1p/1pb3pq/2p1p1b1/2PnP3/1P1B1PP1/P4Q1P/3RKN1R w K - 1 22",
+      "setupMove": [
+        "h2",
+        "h4"
+      ],
+      "setupMoveSan": "h4",
+      "turn": "b",
+      "moves": [
+        "f5"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +2.04 -> +2.04 | Engine top choice: f5",
+      "comments": [
+        "Eval: +2.04 -> +2.04 | Engine top choice: f5"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.04 -> +2.04 | Engine top choice: f5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "54. Bjornsson, T. — Tal, Mihail (1964)"
+    },
+    {
+      "id": "g141_p49",
+      "event": "Reykjavik",
+      "site": "Reykjavik",
+      "year": "1964",
+      "round": "Round 10",
+      "eco": "E77",
+      "result": "0-1",
+      "white": "Thorbergsson, Freysteinn",
+      "black": "Tal, Mihail",
+      "fen": "2bq2k1/4rp1p/p2p2p1/3P4/2Pp1Pn1/3B1NPn/PPQB3P/R4K2 b - - 5 25",
+      "prevFen": "2bq2k1/4rp1p/p2p2p1/3P4/2Pp1PnN/3B2Pn/PPQB3P/R4K2 w - - 4 25",
+      "setupMove": [
+        "h4",
+        "f3"
+      ],
+      "setupMoveSan": "Nf3",
+      "turn": "b",
+      "moves": [
+        "Re3",
+        "Kg2",
+        "Qe7",
+        "Re1",
+        "Nxf4+",
+        "gxf4",
+        "Rxe1",
+        "Nxe1",
+        "Qh4"
+      ],
+      "sacrificeType": "mixed",
+      "sacrificeOffsets": [
+        0,
+        2,
+        4
+      ],
+      "altMoves": {},
+      "comment": "Eval: +2.37 -> +2.37 | Engine top choice: Re3 • Eval: +2.37 -> +2.37 | Engine top choice: Qe7 • Eval: +2.37 -> +2.37 | Engine top choice: Nxf4+",
+      "comments": [
+        "Eval: +2.37 -> +2.37 | Engine top choice: Re3",
+        "Eval: +2.37 -> +2.37 | Engine top choice: Qe7",
+        "Eval: +2.37 -> +2.37 | Engine top choice: Nxf4+"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.37 -> +2.37 | Engine top choice: Re3",
+        "2": "Eval: +2.37 -> +2.37 | Engine top choice: Qe7",
+        "4": "Eval: +2.37 -> +2.37 | Engine top choice: Nxf4+"
+      },
+      "sourcePuzzlesCount": 3,
+      "title": "55. Thorbergsson, Freysteinn — Tal, Mihail (1964) [3-Part Combo]"
+    },
+    {
+      "id": "g146_p75",
+      "event": "Candidats final",
+      "site": "Tbilisi",
+      "year": "1965",
+      "round": "Round 2",
+      "eco": "B82",
+      "result": "0-1",
+      "white": "Spassky, Boris V",
+      "black": "Tal, Mihail",
+      "fen": "6k1/5p1p/p4p2/P3rP2/1p3K2/1N1p2P1/7P/3B4 b - - 5 38",
+      "prevFen": "6k1/5p1p/p4p2/P3rP2/1p4K1/1N1p2P1/7P/3B4 w - - 4 38",
+      "setupMove": [
+        "g4",
+        "f4"
+      ],
+      "setupMoveSan": "Kf4",
+      "turn": "b",
+      "moves": [
+        "Re2",
+        "h4",
+        "h5",
+        "Nc5",
+        "Re1"
+      ],
+      "sacrificeType": "mixed",
+      "sacrificeOffsets": [
+        0,
+        2
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Kf8",
+            "eval": "+2.52"
+          },
+          {
+            "san": "d2",
+            "eval": "+2.45"
+          },
+          {
+            "san": "Kg7",
+            "eval": "+2.43"
+          }
+        ],
+        "2": [
+          {
+            "san": "Kg7",
+            "eval": "+4.36"
+          },
+          {
+            "san": "Kf8",
+            "eval": "+4.06"
+          },
+          {
+            "san": "h6",
+            "eval": "+4.05"
+          }
+        ]
+      },
+      "comment": "Eval: +2.96 -> +2.96 | Engine top choice: Re2 • Eval: +4.41 -> +4.41 | Engine top choice: h5",
+      "comments": [
+        "Eval: +2.96 -> +2.96 | Engine top choice: Re2",
+        "Eval: +4.41 -> +4.41 | Engine top choice: h5"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.96 -> +2.96 | Engine top choice: Re2",
+        "2": "Eval: +4.41 -> +4.41 | Engine top choice: h5"
+      },
+      "sourcePuzzlesCount": 2,
+      "title": "56. Spassky, Boris V — Tal, Mihail (1965) [2-Part Combo]"
+    },
+    {
+      "id": "g150_p49",
+      "event": "La Habana olm fin-A",
+      "site": "La Habana",
+      "year": "1966",
+      "round": "Round 10",
+      "eco": "B42",
+      "result": "0-1",
+      "white": "Kristiansen, Erling",
+      "black": "Tal, Mihail",
+      "fen": "3qr1k1/1b1n1p1p/p2Pp1p1/2p1PP2/r1Bp4/6QP/4NRP1/2R3K1 b - - 0 25",
+      "prevFen": "3qr1k1/1b1n1p1p/p2Pp1p1/2p1P3/r1Bp1P2/6QP/4NRP1/2R3K1 w - - 2 25",
+      "setupMove": [
+        "f4",
+        "f5"
+      ],
+      "setupMoveSan": "f5",
+      "turn": "b",
+      "moves": [
+        "Rxc4",
+        "Rxc4",
+        "exf5"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +2.50 -> +2.50 | Engine top choice: Rxc4",
+      "comments": [
+        "Eval: +2.50 -> +2.50 | Engine top choice: Rxc4"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.50 -> +2.50 | Engine top choice: Rxc4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "57. Kristiansen, Erling — Tal, Mihail (1966)"
+    },
+    {
+      "id": "g155_p29",
+      "event": "Sarajevo",
+      "site": "Sarajevo",
+      "year": "1966",
+      "round": "Round 7",
+      "eco": "B89",
+      "result": "0-1",
+      "white": "Mestrovic, Zvonimir",
+      "black": "Tal, Mihail",
+      "fen": "r2qr1k1/1p2bppp/p4n2/3p1b2/1nBN1P2/2N1B2P/PPP2QP1/2KR3R b - - 4 15",
+      "prevFen": "r2qr1k1/1p2bppp/p4n2/3p1b2/1nB2P2/1NN1B2P/PPP2QP1/2KR3R w - - 3 15",
+      "setupMove": [
+        "b3",
+        "d4"
+      ],
+      "setupMoveSan": "Nd4",
+      "turn": "b",
+      "moves": [
+        "Ne4",
+        "Nxe4",
+        "Bxe4"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +2.38 -> +2.38 | Engine top choice: Ne4",
+      "comments": [
+        "Eval: +2.38 -> +2.38 | Engine top choice: Ne4"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.38 -> +2.38 | Engine top choice: Ne4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "58. Mestrovic, Zvonimir — Tal, Mihail (1966)"
+    },
+    {
+      "id": "g155_p41",
+      "event": "Sarajevo",
+      "site": "Sarajevo",
+      "year": "1966",
+      "round": "Round 7",
+      "eco": "B89",
+      "result": "0-1",
+      "white": "Mestrovic, Zvonimir",
+      "black": "Tal, Mihail",
+      "fen": "4r1k1/1p3ppp/pq3b2/3p4/1nrNbP2/PB2B2P/1PPR1QP1/1KR5 b - - 0 21",
+      "prevFen": "4r1k1/1p3ppp/pq3b2/3p4/1nrNbP2/1B2B2P/PPPR1QP1/1KR5 w - - 8 21",
+      "setupMove": [
+        "a2",
+        "a3"
+      ],
+      "setupMoveSan": "a3",
+      "turn": "b",
+      "moves": [
+        "Nc6",
+        "Nxc6",
+        "Qxb3"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +2.08 -> +2.08 | Engine top choice: Nc6",
+      "comments": [
+        "Eval: +2.08 -> +2.08 | Engine top choice: Nc6"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.08 -> +2.08 | Engine top choice: Nc6"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "59. Mestrovic, Zvonimir — Tal, Mihail (1966)"
+    },
+    {
+      "id": "g161_p61",
+      "event": "URS-ch35",
+      "site": "Kharkov",
+      "year": "1967",
+      "round": "",
+      "eco": "E46",
+      "result": "0-1",
+      "white": "Bukhman, Eduard",
+      "black": "Tal, Mihail",
+      "fen": "8/1p3kpp/1qr1pb2/3r4/1B6/PQ3PPB/1P5P/1R5K b - - 7 31",
+      "prevFen": "8/1p3kpp/1qr1pb2/3r4/QB6/P4PPB/1P5P/1R5K w - - 6 31",
+      "setupMove": [
+        "a4",
+        "b3"
+      ],
+      "setupMoveSan": "Qb3",
+      "turn": "b",
+      "moves": [
+        "Rd2",
+        "Re1",
+        "Rxb2"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Rc8",
+            "eval": "+3.22"
+          },
+          {
+            "san": "Rc7",
+            "eval": "+3.08"
+          }
+        ]
+      },
+      "comment": "Eval: +4.26 -> +4.26 | Engine top choice: Rd2",
+      "comments": [
+        "Eval: +4.26 -> +4.26 | Engine top choice: Rd2"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.26 -> +4.26 | Engine top choice: Rd2"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "60. Bukhman, Eduard — Tal, Mihail (1967)"
+    },
+    {
+      "id": "g164_p41",
+      "event": "URS-chT",
+      "site": "URS",
+      "year": "1967",
+      "round": "",
+      "eco": "A69",
+      "result": "0-1",
+      "white": "Ufimtsev, Anatoly",
+      "black": "Tal, Mihail",
+      "fen": "1r1q2k1/1p1b1pbp/p4np1/PnpP4/7r/4NBP1/1P2N2P/R1BQ1R1K b - - 0 21",
+      "prevFen": "1r1q2k1/1p1b1pbp/p4np1/PnpP4/7r/4NB2/1P2N1PP/R1BQ1R1K w - - 6 21",
+      "setupMove": [
+        "g2",
+        "g3"
+      ],
+      "setupMoveSan": "g3",
+      "turn": "b",
+      "moves": [
+        "Re4",
+        "Bxe4",
+        "Nxe4"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Rb4",
+            "eval": "+3.07"
+          }
+        ]
+      },
+      "comment": "Eval: +3.07 -> +2.82 | Engine top choice: Rb4",
+      "comments": [
+        "Eval: +3.07 -> +2.82 | Engine top choice: Rb4"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.07 -> +2.82 | Engine top choice: Rb4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "61. Ufimtsev, Anatoly — Tal, Mihail (1967)"
+    },
+    {
+      "id": "g165_p37",
+      "event": "Candidats qf2",
+      "site": "Belgrade",
+      "year": "1968",
+      "round": "Round 6",
+      "eco": "E11",
+      "result": "0-1",
+      "white": "Gligoric, Svetozar",
+      "black": "Tal, Mihail",
+      "fen": "r4rk1/1b2qppp/3np3/4n3/p1PB4/P7/1PQNB1PP/R4RK1 b - - 2 19",
+      "prevFen": "r4rk1/1b2qppp/1B1np3/4n3/p1P5/P7/1PQNB1PP/R4RK1 w - - 1 19",
+      "setupMove": [
+        "b6",
+        "d4"
+      ],
+      "setupMoveSan": "Bd4",
+      "turn": "b",
+      "moves": [
+        "Nf5",
+        "Bxe5",
+        "Qc5+",
+        "Rf2",
+        "Qxe5"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Ng6",
+            "eval": "+0.36"
+          },
+          {
+            "san": "Qg5",
+            "eval": "+0.35"
+          }
+        ]
+      },
+      "comment": "Eval: +1.03 -> +1.03 | Engine top choice: Nf5",
+      "comments": [
+        "Eval: +1.03 -> +1.03 | Engine top choice: Nf5"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.03 -> +1.03 | Engine top choice: Nf5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "62. Gligoric, Svetozar — Tal, Mihail (1968)"
+    },
+    {
+      "id": "g167_p27",
+      "event": "Gori",
+      "site": "Gori",
+      "year": "1968",
+      "round": "Round 7",
+      "eco": "B23",
+      "result": "0-1",
+      "white": "Dzindzichashvili, Roman",
+      "black": "Tal, Mihail",
+      "fen": "r1b2rk1/pp1p1pbp/6p1/P3q3/3pPRn1/2PB4/1P1PN1PP/R1BQ2K1 b - - 2 14",
+      "prevFen": "r1b2rk1/pp1p1pbp/6p1/P3q3/3pP1n1/2PB4/1P1PN1PP/R1BQ1RK1 w - - 1 14",
+      "setupMove": [
+        "f1",
+        "f4"
+      ],
+      "setupMoveSan": "Rf4",
+      "turn": "b",
+      "moves": [
+        "dxc3",
+        "dxc3",
+        "Qc5+",
+        "Kh1",
+        "Nf2+"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Qh5",
+            "eval": "+1.98"
+          },
+          {
+            "san": "Qc5",
+            "eval": "+1.53"
+          }
+        ]
+      },
+      "comment": "Eval: +1.98 -> +1.79 | Engine top choice: Qh5",
+      "comments": [
+        "Eval: +1.98 -> +1.79 | Engine top choice: Qh5"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.98 -> +1.79 | Engine top choice: Qh5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "63. Dzindzichashvili, Roman — Tal, Mihail (1968)"
+    },
+    {
+      "id": "g167_p39",
+      "event": "Gori",
+      "site": "Gori",
+      "year": "1968",
+      "round": "Round 7",
+      "eco": "B23",
+      "result": "0-1",
+      "white": "Dzindzichashvili, Roman",
+      "black": "Tal, Mihail",
+      "fen": "r1br2k1/ppB2pbp/6p1/P7/4P3/2PB4/1P2NqPP/R2Q3K b - - 2 20",
+      "prevFen": "r1br2k1/pp3pbp/3B2p1/P7/4P3/2PB4/1P2NqPP/R2Q3K w - - 1 20",
+      "setupMove": [
+        "d6",
+        "c7"
+      ],
+      "setupMoveSan": "Bc7",
+      "turn": "b",
+      "moves": [
+        "Bg4",
+        "Bxd8",
+        "Rxd8"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Bh3",
+            "eval": "+3.42"
+          },
+          {
+            "san": "Be6",
+            "eval": "+2.82"
+          }
+        ]
+      },
+      "comment": "Eval: +3.42 -> +3.37 | Engine top choice: Bh3",
+      "comments": [
+        "Eval: +3.42 -> +3.37 | Engine top choice: Bh3"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.42 -> +3.37 | Engine top choice: Bh3"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "64. Dzindzichashvili, Roman — Tal, Mihail (1968)"
+    },
+    {
+      "id": "g170_p53",
+      "event": "URS-chT",
+      "site": "URS",
+      "year": "1968",
+      "round": "",
+      "eco": "A48",
+      "result": "0-1",
+      "white": "Mikenas, Vladas",
+      "black": "Tal, Mihail",
+      "fen": "6k1/6b1/2p2pp1/1pn1p2p/4P3/r1PB1N1P/bNP2PP1/R4K2 b - - 1 27",
+      "prevFen": "6k1/6b1/2p2pp1/1pn1p2p/4P3/r1PB1N1P/bNP2PP1/R5K1 w - - 0 27",
+      "setupMove": [
+        "g1",
+        "f1"
+      ],
+      "setupMoveSan": "Kf1",
+      "turn": "b",
+      "moves": [
+        "Nxe4"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "f5",
+            "eval": "+2.06"
+          }
+        ]
+      },
+      "comment": "Eval: +2.52 -> +2.52 | Engine top choice: Nxe4",
+      "comments": [
+        "Eval: +2.52 -> +2.52 | Engine top choice: Nxe4"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.52 -> +2.52 | Engine top choice: Nxe4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "65. Mikenas, Vladas — Tal, Mihail (1968)"
+    },
+    {
+      "id": "g178_p49",
+      "event": "Tbilisi",
+      "site": "Tbilisi",
+      "year": "1969",
+      "round": "",
+      "eco": "E94",
+      "result": "0-1",
+      "white": "Spiridonov, Nikola",
+      "black": "Tal, Mihail",
+      "fen": "5rk1/1p3r1p/3p1npb/p2Pp2q/Q7/2N2P2/PP2R1PP/2N2RK1 b - - 0 25",
+      "prevFen": "5rk1/1p3r1p/3p1npb/p2Pp2q/Q7/2N2P2/PP2p1PP/2N1RRK1 w - - 0 25",
+      "setupMove": [
+        "e1",
+        "e2"
+      ],
+      "setupMoveSan": "Rxe2",
+      "turn": "b",
+      "moves": [
+        "Ng4",
+        "h3",
+        "Ne3"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "b5",
+            "eval": "+2.47"
+          },
+          {
+            "san": "Be3+",
+            "eval": "+2.33"
+          }
+        ],
+        "2": [
+          {
+            "san": "Be3+",
+            "eval": "+2.18"
+          }
+        ]
+      },
+      "comment": "Eval: +2.94 -> +2.94 | Engine top choice: Ng4",
+      "comments": [
+        "Eval: +2.94 -> +2.94 | Engine top choice: Ng4"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.94 -> +2.94 | Engine top choice: Ng4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "66. Spiridonov, Nikola — Tal, Mihail (1969)"
+    },
+    {
+      "id": "g179_p53",
+      "event": "URS-ch37",
+      "site": "URS",
+      "year": "1969",
+      "round": "",
+      "eco": "A77",
+      "result": "0-1",
+      "white": "Tukmakov, Vladimir B",
+      "black": "Tal, Mihail",
+      "fen": "1r4k1/3b1q1p/pr1p1np1/2pP4/2Bb2P1/1PN2P2/Q2B2KP/1RR5 b - - 0 27",
+      "prevFen": "1r4k1/3b1q1p/pr1p1np1/2pP4/2Bb2P1/2N2P2/QP1B2KP/1RR5 w - - 12 27",
+      "setupMove": [
+        "b2",
+        "b3"
+      ],
+      "setupMoveSan": "b3",
+      "turn": "b",
+      "moves": [
+        "Nxg4"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +4.21 -> +4.21 | Engine top choice: Nxg4",
+      "comments": [
+        "Eval: +4.21 -> +4.21 | Engine top choice: Nxg4"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.21 -> +4.21 | Engine top choice: Nxg4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "67. Tukmakov, Vladimir B — Tal, Mihail (1969)"
+    },
+    {
+      "id": "g184_p59",
+      "event": "Sochi schev",
+      "site": "Sochi",
+      "year": "1970",
+      "round": "",
+      "eco": "C90",
+      "result": "0-1",
+      "white": "Tseshkovsky, Vitaly",
+      "black": "Tal, Mihail",
+      "fen": "r2n3k/5pp1/5r1p/1pNqp2Q/1P6/3P2R1/5PPP/5RK1 b - - 0 30",
+      "prevFen": "r2n3k/5pp1/5r1p/1pNqp2Q/1p6/P2P2R1/5PPP/5RK1 w - - 0 30",
+      "setupMove": [
+        "a3",
+        "b4"
+      ],
+      "setupMoveSan": "axb4",
+      "turn": "b",
+      "moves": [
+        "Rxf2",
+        "Re1",
+        "Rf4",
+        "h3",
+        "Ra1",
+        "Rxa1",
+        "Qd4+",
+        "Kh2",
+        "Qxa1"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0,
+        4
+      ],
+      "altMoves": {
+        "2": [
+          {
+            "san": "Raa2",
+            "eval": "+2.34"
+          }
+        ],
+        "4": [
+          {
+            "san": "Nc6",
+            "eval": "+2.62"
+          },
+          {
+            "san": "Qd4+",
+            "eval": "+1.96"
+          }
+        ]
+      },
+      "comment": "Eval: +2.56 -> +2.56 | Engine top choice: Rxf2 • Eval: +2.62 -> +2.10 | Engine top choice: Nc6",
+      "comments": [
+        "Eval: +2.56 -> +2.56 | Engine top choice: Rxf2",
+        "Eval: +2.62 -> +2.10 | Engine top choice: Nc6"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.56 -> +2.56 | Engine top choice: Rxf2",
+        "4": "Eval: +2.62 -> +2.10 | Engine top choice: Nc6"
+      },
+      "sourcePuzzlesCount": 2,
+      "title": "68. Tseshkovsky, Vitaly — Tal, Mihail (1970) [2-Part Combo]"
+    },
+    {
+      "id": "g184_p83",
+      "event": "Sochi schev",
+      "site": "Sochi",
+      "year": "1970",
+      "round": "",
+      "eco": "C90",
+      "result": "0-1",
+      "white": "Tseshkovsky, Vitaly",
+      "black": "Tal, Mihail",
+      "fen": "7k/5pR1/2n1N2p/1p1Pp2K/1P6/7P/6P1/5r2 b - - 0 42",
+      "prevFen": "7k/5pR1/2n1N2p/1p2p2K/1P1P4/7P/6P1/5r2 w - - 1 42",
+      "setupMove": [
+        "d4",
+        "d5"
+      ],
+      "setupMoveSan": "d5",
+      "turn": "b",
+      "moves": [
+        "Nd8",
+        "Kxh6",
+        "Nxe6"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Nd4",
+            "eval": "+3.32"
+          },
+          {
+            "san": "Nxb4",
+            "eval": "+3.22"
+          },
+          {
+            "san": "fxe6",
+            "eval": "+2.40"
+          }
+        ]
+      },
+      "comment": "Eval: +3.43 -> +3.43 | Engine top choice: Nd8",
+      "comments": [
+        "Eval: +3.43 -> +3.43 | Engine top choice: Nd8"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.43 -> +3.43 | Engine top choice: Nd8"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "69. Tseshkovsky, Vitaly — Tal, Mihail (1970)"
+    },
+    {
+      "id": "g194_p89",
+      "event": "Parnu",
+      "site": "Parnu",
+      "year": "1971",
+      "round": "Round 8",
+      "eco": "E61",
+      "result": "0-1",
+      "white": "Oim, Tonu",
+      "black": "Tal, Mihail",
+      "fen": "5k2/2R1p3/3p3b/p2Pn3/3NNPpp/4P3/1r4P1/6K1 b - - 1 45",
+      "prevFen": "5k2/2R1p3/3p3b/p2Pn3/4NPpp/4P3/1r2N1P1/6K1 w - - 0 45",
+      "setupMove": [
+        "e2",
+        "d4"
+      ],
+      "setupMoveSan": "Nd4",
+      "turn": "b",
+      "moves": [
+        "g3"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +2.80 -> +2.80 | Engine top choice: g3",
+      "comments": [
+        "Eval: +2.80 -> +2.80 | Engine top choice: g3"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.80 -> +2.80 | Engine top choice: g3"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "70. Oim, Tonu — Tal, Mihail (1971)"
+    },
+    {
+      "id": "g199_p27",
+      "event": "URS-ch40",
+      "site": "Baku",
+      "year": "1972",
+      "round": "",
+      "eco": "E09",
+      "result": "0-1",
+      "white": "Balashov, Yuri S",
+      "black": "Tal, Mihail",
+      "fen": "r2q1rk1/p2nbppp/bp2pn2/4P3/2P5/3Q1NP1/PB1N1PBP/R4RK1 b - - 0 14",
+      "prevFen": "r2q1rk1/p2nbppp/bp2pn2/4P3/2P5/3p1NP1/PBQN1PBP/R4RK1 w - - 0 14",
+      "setupMove": [
+        "c2",
+        "d3"
+      ],
+      "setupMoveSan": "Qxd3",
+      "turn": "b",
+      "moves": [
+        "Nxe5",
+        "Qc2",
+        "Qd3",
+        "Qa4",
+        "Nxf3+",
+        "Bxf3",
+        "Qxd2"
+      ],
+      "sacrificeType": "mixed",
+      "sacrificeOffsets": [
+        0,
+        2
+      ],
+      "altMoves": {
+        "2": [
+          {
+            "san": "Nxf3+",
+            "eval": "+1.49"
+          },
+          {
+            "san": "Nxc4",
+            "eval": "+1.47"
+          }
+        ]
+      },
+      "comment": "Eval: +1.01 -> +1.01 | Engine top choice: Nxe5 • Eval: +1.49 -> +1.48 | Engine top choice: Nxf3+",
+      "comments": [
+        "Eval: +1.01 -> +1.01 | Engine top choice: Nxe5",
+        "Eval: +1.49 -> +1.48 | Engine top choice: Nxf3+"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.01 -> +1.01 | Engine top choice: Nxe5",
+        "2": "Eval: +1.49 -> +1.48 | Engine top choice: Nxf3+"
+      },
+      "sourcePuzzlesCount": 2,
+      "title": "71. Balashov, Yuri S — Tal, Mihail (1972) [2-Part Combo]"
+    },
+    {
+      "id": "g201_p43",
+      "event": "URS-chT Moscow",
+      "site": "Moscow",
+      "year": "1972",
+      "round": "",
+      "eco": "E46",
+      "result": "0-1",
+      "white": "Mukhin, Evgeny B",
+      "black": "Tal, Mihail",
+      "fen": "2rr2k1/pp2b1pp/1nb5/2B1pp2/1P6/P2BPP2/3NK1PP/R6R b - - 1 22",
+      "prevFen": "2rr2k1/pp2b1pp/1nb5/4pp2/1P1B4/P2BPP2/3NK1PP/R6R w - - 0 22",
+      "setupMove": [
+        "d4",
+        "c5"
+      ],
+      "setupMoveSan": "Bc5",
+      "turn": "b",
+      "moves": [
+        "Rxd3",
+        "Kxd3",
+        "Bb5+",
+        "Kc2",
+        "Na4"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +3.56 -> +3.56 | Engine top choice: Rxd3",
+      "comments": [
+        "Eval: +3.56 -> +3.56 | Engine top choice: Rxd3"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.56 -> +3.56 | Engine top choice: Rxd3"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "72. Mukhin, Evgeny B — Tal, Mihail (1972)"
+    },
+    {
+      "id": "g202_p63",
+      "event": "Skopje ol (Men) prel",
+      "site": "Skopje",
+      "year": "1972",
+      "round": "Round 1",
+      "eco": "A65",
+      "result": "0-1",
+      "white": "Beyen, Roland",
+      "black": "Tal, Mihail",
+      "fen": "6k1/4qpb1/b2p2p1/P2P3p/1Q3P2/1R5P/1P2rBP1/5NK1 b - - 0 32",
+      "prevFen": "6k1/4qpb1/b2p2p1/P2P3p/1p3P2/1R5P/1P1QrBP1/5NK1 w - - 3 32",
+      "setupMove": [
+        "d2",
+        "b4"
+      ],
+      "setupMoveSan": "Qxb4",
+      "turn": "b",
+      "moves": [
+        "Rxf2",
+        "Kxf2",
+        "Qe2+"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.60 -> +1.60 | Engine top choice: Rxf2",
+      "comments": [
+        "Eval: +1.60 -> +1.60 | Engine top choice: Rxf2"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.60 -> +1.60 | Engine top choice: Rxf2"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "73. Beyen, Roland — Tal, Mihail (1972)"
+    },
+    {
+      "id": "g210_p37",
+      "event": "Sukhumi",
+      "site": "Sukhumi",
+      "year": "1972",
+      "round": "",
+      "eco": "B81",
+      "result": "0-1",
+      "white": "Beliavsky, Alexander G",
+      "black": "Tal, Mihail",
+      "fen": "r3kb1r/4q1pp/p2p4/3PnRP1/3B4/2p5/PPP1Q2P/R5K1 b - - 0 19",
+      "prevFen": "r3kb1r/4q1pp/p2p4/3bnRP1/3BP3/2p5/PPP1Q2P/R5K1 w - - 0 19",
+      "setupMove": [
+        "e4",
+        "d5"
+      ],
+      "setupMoveSan": "exd5",
+      "turn": "b",
+      "moves": [
+        "Nc6",
+        "Qf2",
+        "Nxd4"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.82 -> +1.82 | Engine top choice: Nc6",
+      "comments": [
+        "Eval: +1.82 -> +1.82 | Engine top choice: Nc6"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.82 -> +1.82 | Engine top choice: Nc6"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "74. Beliavsky, Alexander G — Tal, Mihail (1972)"
+    },
+    {
+      "id": "g211_p79",
+      "event": "EU-chT",
+      "site": "Bath",
+      "year": "1973",
+      "round": "Round 1",
+      "eco": "B43",
+      "result": "0-1",
+      "white": "Botterill, George Steven",
+      "black": "Tal, Mihail",
+      "fen": "5rk1/4Bpp1/2bNp2p/2b1PP2/p7/1nq4P/R3Q1PK/3R4 b - - 1 40",
+      "prevFen": "5rk1/5pp1/2bNp2p/2b1PP2/p6B/1nq4P/R3Q1PK/3R4 w - - 0 40",
+      "setupMove": [
+        "h4",
+        "e7"
+      ],
+      "setupMoveSan": "Be7",
+      "turn": "b",
+      "moves": [
+        "Nc1",
+        "Rxc1",
+        "Qxc1"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.47 -> +1.47 | Engine top choice: Nc1",
+      "comments": [
+        "Eval: +1.47 -> +1.47 | Engine top choice: Nc1"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.47 -> +1.47 | Engine top choice: Nc1"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "75. Botterill, George Steven — Tal, Mihail (1973)"
+    },
+    {
+      "id": "g219_p41",
+      "event": "Sochi",
+      "site": "Sochi",
+      "year": "1973",
+      "round": "Round 13",
+      "eco": "A21",
+      "result": "0-1",
+      "white": "Filip, Miroslav",
+      "black": "Tal, Mihail",
+      "fen": "3r1rk1/1pp3pp/2n1q3/p1bB4/2Pp1pP1/PP1Pp1P1/1BQ1PP2/3RRNK1 b - - 1 21",
+      "prevFen": "3r1rk1/1pp3pp/2n1q3/p1b5/2Pp1pP1/PP1Pp1P1/1BQ1PPB1/3RRNK1 w - - 0 21",
+      "setupMove": [
+        "g2",
+        "d5"
+      ],
+      "setupMoveSan": "Bd5",
+      "turn": "b",
+      "moves": [
+        "Rxd5",
+        "cxd5",
+        "exf2+",
+        "Kxf2",
+        "fxg3+"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "exf2+",
+            "eval": "+3.75"
+          }
+        ]
+      },
+      "comment": "Eval: +3.77 -> +3.77 | Engine top choice: Rxd5",
+      "comments": [
+        "Eval: +3.77 -> +3.77 | Engine top choice: Rxd5"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.77 -> +3.77 | Engine top choice: Rxd5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "76. Filip, Miroslav — Tal, Mihail (1973)"
+    },
+    {
+      "id": "g225_p65",
+      "event": "Hoogovens",
+      "site": "Wijk aan Zee",
+      "year": "1973",
+      "round": "Round 1",
+      "eco": "A04",
+      "result": "0-1",
+      "white": "Planinec, Albin",
+      "black": "Tal, Mihail",
+      "fen": "1r4k1/4ppbp/2Np1np1/3q4/3r3P/6P1/2Q2P2/R1B2BK1 b - - 1 33",
+      "prevFen": "1r4k1/4ppbp/3p1np1/N2q4/3r3P/6P1/2Q2P2/R1B2BK1 w - - 0 33",
+      "setupMove": [
+        "a5",
+        "c6"
+      ],
+      "setupMoveSan": "Nc6",
+      "turn": "b",
+      "moves": [
+        "Re8",
+        "Ra5",
+        "Qe4",
+        "Nxd4",
+        "Qxd4"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0,
+        2
+      ],
+      "altMoves": {},
+      "comment": "Eval: +2.12 -> +2.12 | Engine top choice: Re8 • Eval: +2.04 -> +2.04 | Engine top choice: Qe4",
+      "comments": [
+        "Eval: +2.12 -> +2.12 | Engine top choice: Re8",
+        "Eval: +2.04 -> +2.04 | Engine top choice: Qe4"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.12 -> +2.12 | Engine top choice: Re8",
+        "2": "Eval: +2.04 -> +2.04 | Engine top choice: Qe4"
+      },
+      "sourcePuzzlesCount": 2,
+      "title": "77. Planinec, Albin — Tal, Mihail (1973) [2-Part Combo]"
+    },
+    {
+      "id": "g232_p35",
+      "event": "URS-ch42",
+      "site": "Leningrad",
+      "year": "1974",
+      "round": "",
+      "eco": "B47",
+      "result": "0-1",
+      "white": "Kupreichik, Viktor D",
+      "black": "Tal, Mihail",
+      "fen": "3rk2r/1B1p1ppp/p3p3/1p6/5P2/3Rn3/PPP3PP/R5K1 b k - 1 18",
+      "prevFen": "3rk2r/1B1p1ppp/p3p3/1p6/5P2/4n3/PPP3PP/R2R2K1 w k - 0 18",
+      "setupMove": [
+        "d1",
+        "d3"
+      ],
+      "setupMoveSan": "Rd3",
+      "turn": "b",
+      "moves": [
+        "Rb8",
+        "Rc3",
+        "Kd8",
+        "Bxa6",
+        "Nd5",
+        "Ra3",
+        "Nc7"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0,
+        2
+      ],
+      "altMoves": {
+        "2": [
+          {
+            "san": "Ke7",
+            "eval": "+2.19"
+          },
+          {
+            "san": "a5",
+            "eval": "+1.92"
+          },
+          {
+            "san": "Nf5",
+            "eval": "+1.85"
+          }
+        ]
+      },
+      "comment": "Eval: +1.34 -> +1.34 | Engine top choice: Rb8 • Eval: +2.19 -> +2.03 | Engine top choice: Ke7",
+      "comments": [
+        "Eval: +1.34 -> +1.34 | Engine top choice: Rb8",
+        "Eval: +2.19 -> +2.03 | Engine top choice: Ke7"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.34 -> +1.34 | Engine top choice: Rb8",
+        "2": "Eval: +2.19 -> +2.03 | Engine top choice: Ke7"
+      },
+      "sourcePuzzlesCount": 2,
+      "title": "78. Kupreichik, Viktor D — Tal, Mihail (1974) [2-Part Combo]"
+    },
+    {
+      "id": "g237_p41",
+      "event": "Lublin",
+      "site": "Lublin",
+      "year": "1974",
+      "round": "Round 13",
+      "eco": "B97",
+      "result": "0-1",
+      "white": "Grabczewski, Romuald",
+      "black": "Tal, Mihail",
+      "fen": "2r1kb1r/1b3ppp/p1qp4/3RpPP1/p1n1P3/P6B/1PP1QB1P/N1K4R b k - 3 21",
+      "prevFen": "2r1kb1r/1b3ppp/p1qp4/4pPP1/p1n1P3/P2R3B/1PP1QB1P/N1K4R w k - 2 21",
+      "setupMove": [
+        "d3",
+        "d5"
+      ],
+      "setupMoveSan": "Rd5",
+      "turn": "b",
+      "moves": [
+        "Nxb2",
+        "f6",
+        "Qc3",
+        "Bxc8",
+        "Bxd5",
+        "Qxa6",
+        "Bxe4"
+      ],
+      "sacrificeType": "mixed",
+      "sacrificeOffsets": [
+        0,
+        2
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Qd7",
+            "eval": "+1.92"
+          }
+        ],
+        "2": [
+          {
+            "san": "Rb8",
+            "eval": "+2.72"
+          },
+          {
+            "san": "Rc7",
+            "eval": "+1.96"
+          },
+          {
+            "san": "Qc4",
+            "eval": "+1.51"
+          }
+        ]
+      },
+      "comment": "Eval: +2.60 -> +2.60 | Engine top choice: Nxb2 • Eval: +2.72 -> +1.53 | Engine top choice: Rb8",
+      "comments": [
+        "Eval: +2.60 -> +2.60 | Engine top choice: Nxb2",
+        "Eval: +2.72 -> +1.53 | Engine top choice: Rb8"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.60 -> +2.60 | Engine top choice: Nxb2",
+        "2": "Eval: +2.72 -> +1.53 | Engine top choice: Rb8"
+      },
+      "sourcePuzzlesCount": 2,
+      "title": "79. Grabczewski, Romuald — Tal, Mihail (1974) [2-Part Combo]"
+    },
+    {
+      "id": "g240_p73",
+      "event": "Nice olm fin-A",
+      "site": "Nice",
+      "year": "1974",
+      "round": "Round 13",
+      "eco": "E03",
+      "result": "0-1",
+      "white": "Naranja, Renato",
+      "black": "Tal, Mihail",
+      "fen": "2Q5/6pk/3b2rp/5N1n/3rpP2/2p3Pq/4P1RP/2B2RK1 b - - 2 37",
+      "prevFen": "8/3Q2pk/3b2rp/5N1n/3rpP2/2p3Pq/4P1RP/2B2RK1 w - - 1 37",
+      "setupMove": [
+        "d7",
+        "c8"
+      ],
+      "setupMoveSan": "Qc8",
+      "turn": "b",
+      "moves": [
+        "Bb4",
+        "Be3",
+        "Rd5",
+        "Qb7",
+        "Rxf5"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +2.45 -> +2.45 | Engine top choice: Bb4",
+      "comments": [
+        "Eval: +2.45 -> +2.45 | Engine top choice: Bb4"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.45 -> +2.45 | Engine top choice: Bb4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "80. Naranja, Renato — Tal, Mihail (1974)"
+    },
+    {
+      "id": "g243_p29",
+      "event": "Las Palmas",
+      "site": "Las Palmas",
+      "year": "1975",
+      "round": "Round 12",
+      "eco": "A42",
+      "result": "0-1",
+      "white": "Visier Segovia, Fernando",
+      "black": "Tal, Mihail",
+      "fen": "r1bq1rk1/4ppbp/3p1np1/2pP4/4P3/1NP1B3/P1Q1BPPP/R3K2R b KQ - 0 15",
+      "prevFen": "r1bq1rk1/4ppbp/3p1np1/2pP4/4P3/1Nn1B3/PPQ1BPPP/R3K2R w KQ - 0 15",
+      "setupMove": [
+        "b2",
+        "c3"
+      ],
+      "setupMoveSan": "bxc3",
+      "turn": "b",
+      "moves": [
+        "Nxe4",
+        "Qxe4",
+        "Bxc3+"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.60 -> +1.60 | Engine top choice: Nxe4",
+      "comments": [
+        "Eval: +1.60 -> +1.60 | Engine top choice: Nxe4"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.60 -> +1.60 | Engine top choice: Nxe4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "81. Visier Segovia, Fernando — Tal, Mihail (1975)"
+    },
+    {
+      "id": "g243_p37",
+      "event": "Las Palmas",
+      "site": "Las Palmas",
+      "year": "1975",
+      "round": "Round 12",
+      "eco": "A42",
+      "result": "0-1",
+      "white": "Visier Segovia, Fernando",
+      "black": "Tal, Mihail",
+      "fen": "2bq1rk1/4pp1p/3p2p1/2pP4/8/8/r2BBPPP/NQ2K2R b K - 1 19",
+      "prevFen": "2bq1rk1/4pp1p/3p2p1/2pP4/4Q3/8/r2BBPPP/N3K2R w K - 0 19",
+      "setupMove": [
+        "e4",
+        "b1"
+      ],
+      "setupMoveSan": "Qb1",
+      "turn": "b",
+      "moves": [
+        "Rxd2"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.65 -> +1.65 | Engine top choice: Rxd2",
+      "comments": [
+        "Eval: +1.65 -> +1.65 | Engine top choice: Rxd2"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.65 -> +1.65 | Engine top choice: Rxd2"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "82. Visier Segovia, Fernando — Tal, Mihail (1975)"
+    },
+    {
+      "id": "g246_p35",
+      "event": "Milan",
+      "site": "Milan",
+      "year": "1975",
+      "round": "Round 8",
+      "eco": "B48",
+      "result": "0-1",
+      "white": "Mariotti, Sergio",
+      "black": "Tal, Mihail",
+      "fen": "3r1rk1/1bq1bppp/pBnpp3/1p4P1/4PP1P/PNN2B2/1nP2Q2/2R1K2R b K - 1 18",
+      "prevFen": "3r1rk1/1bq1bppp/p1npp3/1p4P1/4PP1P/PNN1BB2/1nP2Q2/2R1K2R w K - 0 18",
+      "setupMove": [
+        "e3",
+        "b6"
+      ],
+      "setupMoveSan": "Bb6",
+      "turn": "b",
+      "moves": [
+        "Qc8"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Qd7",
+            "eval": "+1.98"
+          },
+          {
+            "san": "Qb8",
+            "eval": "+1.89"
+          }
+        ]
+      },
+      "comment": "Eval: +2.58 -> +2.58 | Engine top choice: Qc8",
+      "comments": [
+        "Eval: +2.58 -> +2.58 | Engine top choice: Qc8"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.58 -> +2.58 | Engine top choice: Qc8"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "83. Mariotti, Sergio — Tal, Mihail (1975)"
+    },
+    {
+      "id": "g249_p43",
+      "event": "URS-chT",
+      "site": "Riga",
+      "year": "1975",
+      "round": "",
+      "eco": "B07",
+      "result": "0-1",
+      "white": "Butnorius, Algimantas",
+      "black": "Tal, Mihail",
+      "fen": "2rq1rk1/pp3p1p/3p2p1/3Pp3/2N1n3/P4B2/1P3P2/2RQR1K1 b - - 0 22",
+      "prevFen": "2rq1rk1/pp3p1p/3p2p1/3Pp3/2N1n3/P4b2/1P2BP2/2RQR1K1 w - - 0 22",
+      "setupMove": [
+        "e2",
+        "f3"
+      ],
+      "setupMoveSan": "Bxf3",
+      "turn": "b",
+      "moves": [
+        "Nxf2",
+        "Kxf2",
+        "Qh4+",
+        "Kg2",
+        "Rxc4"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Qg5+",
+            "eval": "+2.08"
+          }
+        ]
+      },
+      "comment": "Eval: +2.32 -> +2.32 | Engine top choice: Nxf2",
+      "comments": [
+        "Eval: +2.32 -> +2.32 | Engine top choice: Nxf2"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.32 -> +2.32 | Engine top choice: Nxf2"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "84. Butnorius, Algimantas — Tal, Mihail (1975)"
+    },
+    {
+      "id": "g252_p31",
+      "event": "URS-ch43",
+      "site": "Yerevan",
+      "year": "1975",
+      "round": "",
+      "eco": "B51",
+      "result": "0-1",
+      "white": "Dvorietzky, Mark I",
+      "black": "Tal, Mihail",
+      "fen": "r1b2rk1/2q1bpp1/p6p/1ppBp3/4P3/3Q1P2/PPPN2PP/2KR3R b - - 0 16",
+      "prevFen": "r1b2rk1/2q1bpp1/p6p/1ppnp3/4P3/1B1Q1P2/PPPN2PP/2KR3R w - - 0 16",
+      "setupMove": [
+        "b3",
+        "d5"
+      ],
+      "setupMoveSan": "Bxd5",
+      "turn": "b",
+      "moves": [
+        "c4"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.86 -> +1.86 | Engine top choice: c4",
+      "comments": [
+        "Eval: +1.86 -> +1.86 | Engine top choice: c4"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.86 -> +1.86 | Engine top choice: c4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "85. Dvorietzky, Mark I — Tal, Mihail (1975)"
+    },
+    {
+      "id": "g254_p45",
+      "event": "Biel Interzonal",
+      "site": "Biel",
+      "year": "1976",
+      "round": "Round 8",
+      "eco": "A17",
+      "result": "0-1",
+      "white": "Huebner, Robert",
+      "black": "Tal, Mihail",
+      "fen": "1r3rk1/p4pp1/q3p2p/2p1P1n1/1bPn3N/1PN1R1PP/P5Q1/2B2RK1 b - - 0 23",
+      "prevFen": "1r3rk1/p4pp1/q3p2p/2p1P1n1/1bPn3N/2N1R1PP/PP4Q1/2B2RK1 w - - 4 23",
+      "setupMove": [
+        "b2",
+        "b3"
+      ],
+      "setupMoveSan": "b3",
+      "turn": "b",
+      "moves": [
+        "Nxh3+",
+        "Qxh3",
+        "Bxc3",
+        "Qg4",
+        "Qxa2"
+      ],
+      "sacrificeType": "mixed",
+      "sacrificeOffsets": [
+        0,
+        4
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Bxc3",
+            "eval": "+1.92"
+          },
+          {
+            "san": "Rbd8",
+            "eval": "+0.77"
+          },
+          {
+            "san": "Rfd8",
+            "eval": "+0.75"
+          }
+        ]
+      },
+      "comment": "Eval: +1.92 -> +1.22 | Engine top choice: Bxc3 • Eval: +4.60 -> +4.60 | Engine top choice: Qxa2",
+      "comments": [
+        "Eval: +1.92 -> +1.22 | Engine top choice: Bxc3",
+        "Eval: +4.60 -> +4.60 | Engine top choice: Qxa2"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.92 -> +1.22 | Engine top choice: Bxc3",
+        "4": "Eval: +4.60 -> +4.60 | Engine top choice: Qxa2"
+      },
+      "sourcePuzzlesCount": 2,
+      "title": "86. Huebner, Robert — Tal, Mihail (1976) [2-Part Combo]"
+    },
+    {
+      "id": "g262_p45",
+      "event": "October Revolution 60",
+      "site": "Leningrad",
+      "year": "1977",
+      "round": "",
+      "eco": "B07",
+      "result": "0-1",
+      "white": "Knezevic, Milorad",
+      "black": "Tal, Mihail",
+      "fen": "2r2k2/p4p1p/1pnR1np1/1B2p3/4P3/2P2N2/P4PPP/6K1 b - - 2 23",
+      "prevFen": "2r2k2/p4p1p/1pn2np1/1B2p3/4P3/2P2N2/P4PPP/3R2K1 w - - 1 23",
+      "setupMove": [
+        "d1",
+        "d6"
+      ],
+      "setupMoveSan": "Rd6",
+      "turn": "b",
+      "moves": [
+        "Na5",
+        "Ba6",
+        "Rxc3"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0,
+        2
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Nb8",
+            "eval": "+1.21"
+          },
+          {
+            "san": "Nd8",
+            "eval": "+0.73"
+          }
+        ],
+        "2": [
+          {
+            "san": "Rc7",
+            "eval": "+1.52"
+          },
+          {
+            "san": "Ke7",
+            "eval": "+1.46"
+          },
+          {
+            "san": "Nxe4",
+            "eval": "+1.06"
+          }
+        ]
+      },
+      "comment": "Eval: +1.21 -> +1.14 | Engine top choice: Nb8 • Eval: +1.52 -> +1.20 | Engine top choice: Rc7",
+      "comments": [
+        "Eval: +1.21 -> +1.14 | Engine top choice: Nb8",
+        "Eval: +1.52 -> +1.20 | Engine top choice: Rc7"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.21 -> +1.14 | Engine top choice: Nb8",
+        "2": "Eval: +1.52 -> +1.20 | Engine top choice: Rc7"
+      },
+      "sourcePuzzlesCount": 2,
+      "title": "87. Knezevic, Milorad — Tal, Mihail (1977) [2-Part Combo]"
+    },
+    {
+      "id": "g264_p75",
+      "event": "October Revolution 60",
+      "site": "Leningrad",
+      "year": "1977",
+      "round": "",
+      "eco": "B53",
+      "result": "0-1",
+      "white": "Mariotti, Sergio",
+      "black": "Tal, Mihail",
+      "fen": "2r5/4kp2/4p1p1/3pP1P1/5P2/pPpRbr2/P1K1N2R/8 b - - 3 38",
+      "prevFen": "2r5/4kp2/4p1p1/3pP1P1/5P2/pPp1br2/P1K1N2R/3R4 w - - 2 38",
+      "setupMove": [
+        "d1",
+        "d3"
+      ],
+      "setupMoveSan": "Rd3",
+      "turn": "b",
+      "moves": [
+        "Bxf4",
+        "Nxf4",
+        "Rxf4"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +2.74 -> +2.74 | Engine top choice: Bxf4",
+      "comments": [
+        "Eval: +2.74 -> +2.74 | Engine top choice: Bxf4"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.74 -> +2.74 | Engine top choice: Bxf4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "88. Mariotti, Sergio — Tal, Mihail (1977)"
+    },
+    {
+      "id": "g265_p25",
+      "event": "URS-ch45",
+      "site": "Leningrad",
+      "year": "1977",
+      "round": "",
+      "eco": "A34",
+      "result": "0-1",
+      "white": "Tukmakov, Vladimir B",
+      "black": "Tal, Mihail",
+      "fen": "r3kb1r/4pppp/b1nq4/1Bp5/Q3P3/P2n1N2/1P1P1PPP/R1B2RK1 b kq - 4 13",
+      "prevFen": "r3kb1r/4pppp/b1nq4/1Bp5/4P3/PQ1n1N2/1P1P1PPP/R1B2RK1 w kq - 3 13",
+      "setupMove": [
+        "b3",
+        "a4"
+      ],
+      "setupMoveSan": "Qa4",
+      "turn": "b",
+      "moves": [
+        "Bxb5"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Bb7",
+            "eval": "+2.22"
+          }
+        ]
+      },
+      "comment": "Eval: +2.38 -> +2.38 | Engine top choice: Bxb5",
+      "comments": [
+        "Eval: +2.38 -> +2.38 | Engine top choice: Bxb5"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.38 -> +2.38 | Engine top choice: Bxb5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "89. Tukmakov, Vladimir B — Tal, Mihail (1977)"
+    },
+    {
+      "id": "g267_p57",
+      "event": "Sochi",
+      "site": "Sochi",
+      "year": "1977",
+      "round": "",
+      "eco": "A17",
+      "result": "0-1",
+      "white": "Suba, Mihai",
+      "black": "Tal, Mihail",
+      "fen": "1r3k2/pBp2rRp/2Pp4/2n5/5P2/P1Q1Pq1P/1B6/2K5 b - - 0 29",
+      "prevFen": "1r3k2/pBp2rpp/2Pp4/2n5/5P2/P1Q1Pq1P/1B6/2K3R1 w - - 2 29",
+      "setupMove": [
+        "g1",
+        "g7"
+      ],
+      "setupMoveSan": "Rxg7",
+      "turn": "b",
+      "moves": [
+        "Nd3+"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Qh1+",
+            "eval": "+2.10"
+          },
+          {
+            "san": "Qf1+",
+            "eval": "+1.88"
+          }
+        ]
+      },
+      "comment": "Eval: +2.56 -> +2.56 | Engine top choice: Nd3+",
+      "comments": [
+        "Eval: +2.56 -> +2.56 | Engine top choice: Nd3+"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.56 -> +2.56 | Engine top choice: Nd3+"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "90. Suba, Mihai — Tal, Mihail (1977)"
+    },
+    {
+      "id": "g267_p89",
+      "event": "Sochi",
+      "site": "Sochi",
+      "year": "1977",
+      "round": "",
+      "eco": "A17",
+      "result": "0-1",
+      "white": "Suba, Mihai",
+      "black": "Tal, Mihail",
+      "fen": "8/p3k2p/8/4P3/5P2/3B1r2/3K4/8 b - - 2 45",
+      "prevFen": "8/p3k2p/8/4P3/2B2P2/5r2/3K4/8 w - - 1 45",
+      "setupMove": [
+        "c4",
+        "d3"
+      ],
+      "setupMoveSan": "Bd3",
+      "turn": "b",
+      "moves": [
+        "Rxd3+"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "h5",
+            "eval": "+4.66"
+          },
+          {
+            "san": "Ke6",
+            "eval": "+4.41"
+          },
+          {
+            "san": "Rxf4",
+            "eval": "+4.33"
+          }
+        ]
+      },
+      "comment": "Eval: +4.95 -> +4.95 | Engine top choice: Rxd3+",
+      "comments": [
+        "Eval: +4.95 -> +4.95 | Engine top choice: Rxd3+"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.95 -> +4.95 | Engine top choice: Rxd3+"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "91. Suba, Mihai — Tal, Mihail (1977)"
+    },
+    {
+      "id": "g272_p59",
+      "event": "Tallinn",
+      "site": "Tallinn",
+      "year": "1977",
+      "round": "Round 14",
+      "eco": "B92",
+      "result": "0-1",
+      "white": "Unzicker, Wolfgang",
+      "black": "Tal, Mihail",
+      "fen": "7k/1p2b1pp/p2pQ3/P1q1n3/R3P3/8/1PP1N1PP/5rBK b - - 2 30",
+      "prevFen": "7k/1p2b1pp/p2pQ3/P1q1n3/R3P3/2N5/1PP3PP/5rBK w - - 1 30",
+      "setupMove": [
+        "c3",
+        "e2"
+      ],
+      "setupMoveSan": "Ne2",
+      "turn": "b",
+      "moves": [
+        "Qf2",
+        "Qxe7",
+        "h6",
+        "Qxd6",
+        "Qxe2"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +4.06 -> +4.06 | Engine top choice: Qf2",
+      "comments": [
+        "Eval: +4.06 -> +4.06 | Engine top choice: Qf2"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.06 -> +4.06 | Engine top choice: Qf2"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "92. Unzicker, Wolfgang — Tal, Mihail (1977)"
+    },
+    {
+      "id": "g276_p39",
+      "event": "Montreal",
+      "site": "Montreal",
+      "year": "1979",
+      "round": "Round 10",
+      "eco": "E14",
+      "result": "0-1",
+      "white": "Spassky, Boris V",
+      "black": "Tal, Mihail",
+      "fen": "4r1k1/pb2qppp/5n2/3rb3/2Np4/1P1B4/PB1Q1PPP/2RR2K1 b - - 3 20",
+      "prevFen": "4r1k1/pb2qppp/5n2/Q2rb3/2Np4/1P1B4/PB3PPP/2RR2K1 w - - 2 20",
+      "setupMove": [
+        "a5",
+        "d2"
+      ],
+      "setupMoveSan": "Qd2",
+      "turn": "b",
+      "moves": [
+        "Bxh2+",
+        "Kxh2",
+        "Rh5+",
+        "Kg1",
+        "Ng4"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +4.15 -> +4.15 | Engine top choice: Bxh2+",
+      "comments": [
+        "Eval: +4.15 -> +4.15 | Engine top choice: Bxh2+"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.15 -> +4.15 | Engine top choice: Bxh2+"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "93. Spassky, Boris V — Tal, Mihail (1979)"
+    },
+    {
+      "id": "g277_p41",
+      "event": "Riga Interzonal",
+      "site": "Riga",
+      "year": "1979",
+      "round": "Round 2",
+      "eco": "A34",
+      "result": "0-1",
+      "white": "Polugaevsky, Lev",
+      "black": "Tal, Mihail",
+      "fen": "2kr1r2/pp2p1b1/2n1p1Np/1N6/2q1P1p1/4Q1P1/P2P1nKP/1RB2R2 b - - 1 21",
+      "prevFen": "2kr1r2/pp2p1b1/2n1p2p/1N6/2q1P1pN/4Q1P1/P2P1nKP/1RB2R2 w - - 0 21",
+      "setupMove": [
+        "h4",
+        "g6"
+      ],
+      "setupMoveSan": "Ng6",
+      "turn": "b",
+      "moves": [
+        "Rd3",
+        "Na3",
+        "Qa4",
+        "Qe1",
+        "Rdf3",
+        "Nxf8",
+        "Nd3",
+        "Qd1",
+        "Qxe4"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0,
+        2,
+        4
+      ],
+      "altMoves": {
+        "8": [
+          {
+            "san": "Rf2+",
+            "eval": "+7.28"
+          }
+        ]
+      },
+      "comment": "Eval: +3.11 -> +3.11 | Engine top choice: Rd3 • Eval: +5.33 -> +5.33 | Engine top choice: Qa4 • Eval: +6.77 -> +6.77 | Engine top choice: Rdf3",
+      "comments": [
+        "Eval: +3.11 -> +3.11 | Engine top choice: Rd3",
+        "Eval: +5.33 -> +5.33 | Engine top choice: Qa4",
+        "Eval: +6.77 -> +6.77 | Engine top choice: Rdf3"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.11 -> +3.11 | Engine top choice: Rd3",
+        "2": "Eval: +5.33 -> +5.33 | Engine top choice: Qa4",
+        "4": "Eval: +6.77 -> +6.77 | Engine top choice: Rdf3"
+      },
+      "sourcePuzzlesCount": 3,
+      "title": "94. Polugaevsky, Lev — Tal, Mihail (1979) [3-Part Combo]"
+    },
+    {
+      "id": "g285_p61",
+      "event": "URS Spartakiad",
+      "site": "URS",
+      "year": "1979",
+      "round": "",
+      "eco": "A28",
+      "result": "0-1",
+      "white": "Nei, Iivo",
+      "black": "Tal, Mihail",
+      "fen": "6k1/1p3rpp/2p1r3/p2n4/P3pP2/1R2P2q/1P1BQR2/4N1K1 b - - 7 31",
+      "prevFen": "6k1/1p3rpp/2p1r3/p2n4/P3pP2/1R2P2q/1P1BQRN1/6K1 w - - 6 31",
+      "setupMove": [
+        "g2",
+        "e1"
+      ],
+      "setupMoveSan": "Ne1",
+      "turn": "b",
+      "moves": [
+        "Nxf4",
+        "exf4",
+        "Qxb3"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Qg3+",
+            "eval": "+2.36"
+          }
+        ]
+      },
+      "comment": "Eval: +2.36 -> +2.07 | Engine top choice: Qg3+",
+      "comments": [
+        "Eval: +2.36 -> +2.07 | Engine top choice: Qg3+"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.36 -> +2.07 | Engine top choice: Qg3+"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "95. Nei, Iivo — Tal, Mihail (1979)"
+    },
+    {
+      "id": "g286_p69",
+      "event": "JUG-URS",
+      "site": "URS",
+      "year": "1979",
+      "round": "",
+      "eco": "C44",
+      "result": "0-1",
+      "white": "Velimirovic, Dragoljub",
+      "black": "Tal, Mihail",
+      "fen": "3b2rk/p4r1p/2p1N3/2p1pB1R/2P4P/8/PPK2P2/8 b - - 0 35",
+      "prevFen": "3b2rk/p4r1p/2p1N3/2p1pp1R/2P4P/7B/PPK2P2/8 w - - 7 35",
+      "setupMove": [
+        "h3",
+        "f5"
+      ],
+      "setupMoveSan": "Bxf5",
+      "turn": "b",
+      "moves": [
+        "Bxh4",
+        "Kd3",
+        "Rg1"
+      ],
+      "sacrificeType": "mixed",
+      "sacrificeOffsets": [
+        0,
+        2
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Rg2",
+            "eval": "+2.67"
+          }
+        ],
+        "2": [
+          {
+            "san": "e4+",
+            "eval": "+3.34"
+          },
+          {
+            "san": "Bxf2",
+            "eval": "+3.33"
+          },
+          {
+            "san": "a5",
+            "eval": "+2.77"
+          }
+        ]
+      },
+      "comment": "Eval: +3.21 -> +3.21 | Engine top choice: Bxh4 • Eval: +3.34 -> +2.76 | Engine top choice: e4+",
+      "comments": [
+        "Eval: +3.21 -> +3.21 | Engine top choice: Bxh4",
+        "Eval: +3.34 -> +2.76 | Engine top choice: e4+"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.21 -> +3.21 | Engine top choice: Bxh4",
+        "2": "Eval: +3.34 -> +2.76 | Engine top choice: e4+"
+      },
+      "sourcePuzzlesCount": 2,
+      "title": "96. Velimirovic, Dragoljub — Tal, Mihail (1979) [2-Part Combo]"
+    },
+    {
+      "id": "g288_p47",
+      "event": "Yerevan",
+      "site": "Yerevan",
+      "year": "1980",
+      "round": "Round 6",
+      "eco": "A14",
+      "result": "0-1",
+      "white": "Vaganian, Rafael A",
+      "black": "Tal, Mihail",
+      "fen": "brr3k1/n1q2ppp/p3p3/1p6/N1n1P3/5NP1/P4P1P/R1R1QBK1 b - - 0 24",
+      "prevFen": "brr3k1/n1q2ppp/p3p3/1p6/N1n1P3/5NP1/P4P1P/bRR1QBK1 w - - 0 24",
+      "setupMove": [
+        "b1",
+        "a1"
+      ],
+      "setupMoveSan": "Rxa1",
+      "turn": "b",
+      "moves": [
+        "Ne5",
+        "Bg2",
+        "Nxf3+"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "h6",
+            "eval": "+2.96"
+          },
+          {
+            "san": "Qd8",
+            "eval": "+2.50"
+          },
+          {
+            "san": "Qc6",
+            "eval": "+2.32"
+          }
+        ]
+      },
+      "comment": "Eval: +3.30 -> +3.30 | Engine top choice: Ne5",
+      "comments": [
+        "Eval: +3.30 -> +3.30 | Engine top choice: Ne5"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.30 -> +3.30 | Engine top choice: Ne5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "97. Vaganian, Rafael A — Tal, Mihail (1980)"
+    },
+    {
+      "id": "g288_p59",
+      "event": "Yerevan",
+      "site": "Yerevan",
+      "year": "1980",
+      "round": "Round 6",
+      "eco": "A14",
+      "result": "0-1",
+      "white": "Vaganian, Rafael A",
+      "black": "Tal, Mihail",
+      "fen": "br4k1/5ppp/p2np3/1p6/N3P3/qR3BP1/P2Q1P1P/6K1 b - - 5 30",
+      "prevFen": "br4k1/5ppp/p2np3/1p6/N3P3/q4BP1/P2Q1P1P/1R4K1 w - - 4 30",
+      "setupMove": [
+        "b1",
+        "b3"
+      ],
+      "setupMoveSan": "Rb3",
+      "turn": "b",
+      "moves": [
+        "Nc4",
+        "Rxa3",
+        "Nxd2",
+        "Nc5",
+        "Rc8"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +3.66 -> +3.66 | Engine top choice: Nc4",
+      "comments": [
+        "Eval: +3.66 -> +3.66 | Engine top choice: Nc4"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.66 -> +3.66 | Engine top choice: Nc4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "98. Vaganian, Rafael A — Tal, Mihail (1980)"
+    },
+    {
+      "id": "g291_p29",
+      "event": "Malaga",
+      "site": "Malaga",
+      "year": "1981",
+      "round": "Round 2",
+      "eco": "B82",
+      "result": "0-1",
+      "white": "Bellon Lopez, Juan Manuel",
+      "black": "Tal, Mihail",
+      "fen": "r3kb1r/5ppp/pqNppn2/1p6/4PP2/2NRnQ2/PPP3PP/2K2B1R b kq - 2 15",
+      "prevFen": "r3kb1r/5ppp/pqNppn2/1p6/4PP2/2N1nQ2/PPP3PP/2KR1B1R w kq - 1 15",
+      "setupMove": [
+        "d1",
+        "d3"
+      ],
+      "setupMoveSan": "Rd3",
+      "turn": "b",
+      "moves": [
+        "Nxc2",
+        "Kxc2",
+        "Qxc6"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.51 -> +1.51 | Engine top choice: Nxc2",
+      "comments": [
+        "Eval: +1.51 -> +1.51 | Engine top choice: Nxc2"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.51 -> +1.51 | Engine top choice: Nxc2"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "99. Bellon Lopez, Juan Manuel — Tal, Mihail (1981)"
+    },
+    {
+      "id": "g293_p59",
+      "event": "Porz",
+      "site": "Porz",
+      "year": "1981",
+      "round": "",
+      "eco": "E64",
+      "result": "0-1",
+      "white": "Reefschlaeger, Helmut",
+      "black": "Tal, Mihail",
+      "fen": "2r5/1p1n1pkp/p1qP2p1/P1pB2N1/3p1P2/5QPP/1P5K/2R1r3 b - - 0 30",
+      "prevFen": "2r5/1p1n1pkp/p1qP2p1/P1pn2N1/2Bp1P2/5QPP/1P5K/2R1r3 w - - 0 30",
+      "setupMove": [
+        "c4",
+        "d5"
+      ],
+      "setupMoveSan": "Bxd5",
+      "turn": "b",
+      "moves": [
+        "Re2+",
+        "Qxe2",
+        "Qxd5"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.57 -> +1.57 | Engine top choice: Re2+",
+      "comments": [
+        "Eval: +1.57 -> +1.57 | Engine top choice: Re2+"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.57 -> +1.57 | Engine top choice: Re2+"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "100. Reefschlaeger, Helmut — Tal, Mihail (1981)"
+    },
+    {
+      "id": "g294_p49",
+      "event": "Porz",
+      "site": "Porz",
+      "year": "1981",
+      "round": "",
+      "eco": "A48",
+      "result": "0-1",
+      "white": "Troeger, Paul",
+      "black": "Tal, Mihail",
+      "fen": "r2r2k1/5pbp/p3b1p1/1p2p3/2p1P1P1/2P1BP1q/PPB4Q/3R1RK1 b - - 1 25",
+      "prevFen": "r2r2k1/5pbp/p3b1p1/1p2p3/2p1P1P1/2P1BP1q/PPB1Q3/3R1RK1 w - - 0 25",
+      "setupMove": [
+        "e2",
+        "h2"
+      ],
+      "setupMoveSan": "Qh2",
+      "turn": "b",
+      "moves": [
+        "Bxg4",
+        "Rxd8+",
+        "Rxd8"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +4.29 -> +4.29 | Engine top choice: Bxg4",
+      "comments": [
+        "Eval: +4.29 -> +4.29 | Engine top choice: Bxg4"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.29 -> +4.29 | Engine top choice: Bxg4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "101. Troeger, Paul — Tal, Mihail (1981)"
+    },
+    {
+      "id": "g297_p61",
+      "event": "Riga",
+      "site": "Riga",
+      "year": "1981",
+      "round": "Round 11",
+      "eco": "B52",
+      "result": "0-1",
+      "white": "Ermenkov, Evgenij",
+      "black": "Tal, Mihail",
+      "fen": "2rr1b2/1p3k2/p5n1/P2npppp/8/2PN1PP1/1P1NK2P/R4RB1 b - - 1 31",
+      "prevFen": "2rr1b2/1p3k2/p5n1/P2npppp/8/2PN1PP1/1P1NK2P/R1R3B1 w - - 0 31",
+      "setupMove": [
+        "c1",
+        "f1"
+      ],
+      "setupMoveSan": "Rf1",
+      "turn": "b",
+      "moves": [
+        "Rxc3",
+        "bxc3",
+        "Nxc3+",
+        "Ke1",
+        "Rxd3"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.40 -> +1.40 | Engine top choice: Rxc3",
+      "comments": [
+        "Eval: +1.40 -> +1.40 | Engine top choice: Rxc3"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.40 -> +1.40 | Engine top choice: Rxc3"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "102. Ermenkov, Evgenij — Tal, Mihail (1981)"
+    },
+    {
+      "id": "g304_p53",
+      "event": "Moscow",
+      "site": "Moscow",
+      "year": "1982",
+      "round": "",
+      "eco": "B84",
+      "result": "0-1",
+      "white": "Westerinen, Heikki MJ",
+      "black": "Tal, Mihail",
+      "fen": "3r1rk1/1b3ppp/p2Bq3/2P5/PP1Q1R2/4p3/2N2nPP/5RK1 b - - 3 27",
+      "prevFen": "3r1rk1/1b3ppp/p2Bq3/2P5/PP1Q1R2/4p3/2N2nPP/3R2K1 w - - 2 27",
+      "setupMove": [
+        "d1",
+        "f1"
+      ],
+      "setupMoveSan": "Rf1",
+      "turn": "b",
+      "moves": [
+        "Qg6",
+        "R4xf2",
+        "exf2+",
+        "Qxf2",
+        "Rfe8"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.62 -> +1.62 | Engine top choice: Qg6",
+      "comments": [
+        "Eval: +1.62 -> +1.62 | Engine top choice: Qg6"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.62 -> +1.62 | Engine top choice: Qg6"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "103. Westerinen, Heikki MJ — Tal, Mihail (1982)"
+    },
+    {
+      "id": "g305_p53",
+      "event": "Moscow",
+      "site": "Moscow",
+      "year": "1982",
+      "round": "",
+      "eco": "B81",
+      "result": "0-1",
+      "white": "Razuvaev, Yuri S",
+      "black": "Tal, Mihail",
+      "fen": "2kr4/1p3p2/p5p1/3P4/3N4/4n3/PP2R2P/1K6 b - - 2 27",
+      "prevFen": "2kr4/1p3p2/p5p1/3P4/3N4/4n3/PP4RP/1K6 w - - 1 27",
+      "setupMove": [
+        "g2",
+        "e2"
+      ],
+      "setupMoveSan": "Re2",
+      "turn": "b",
+      "moves": [
+        "Rxd5",
+        "Rxe3",
+        "Rxd4"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +2.95 -> +2.95 | Engine top choice: Rxd5",
+      "comments": [
+        "Eval: +2.95 -> +2.95 | Engine top choice: Rxd5"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.95 -> +2.95 | Engine top choice: Rxd5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "104. Razuvaev, Yuri S — Tal, Mihail (1982)"
+    },
+    {
+      "id": "g311_p33",
+      "event": "Yerevan",
+      "site": "Yerevan",
+      "year": "1982",
+      "round": "Round 9",
+      "eco": "D28",
+      "result": "0-1",
+      "white": "Lputian, Smbat G",
+      "black": "Tal, Mihail",
+      "fen": "r2q1rk1/1b2bp1p/2n1p1p1/p2n2B1/4N2R/3B1N2/1P2QPPP/3R2K1 b - - 1 17",
+      "prevFen": "r2q1rk1/1b2bp1p/2n1p1p1/p2n2B1/7R/2NB1N2/1P2QPPP/3R2K1 w - - 0 17",
+      "setupMove": [
+        "c3",
+        "e4"
+      ],
+      "setupMoveSan": "Ne4",
+      "turn": "b",
+      "moves": [
+        "Nd4",
+        "Nxd4",
+        "Bxg5",
+        "Nxg5",
+        "Qxg5"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Rc8",
+            "eval": "+0.69"
+          },
+          {
+            "san": "Ncb4",
+            "eval": "+0.63"
+          },
+          {
+            "san": "h5",
+            "eval": "+0.49"
+          }
+        ]
+      },
+      "comment": "Eval: +1.21 -> +1.21 | Engine top choice: Nd4",
+      "comments": [
+        "Eval: +1.21 -> +1.21 | Engine top choice: Nd4"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.21 -> +1.21 | Engine top choice: Nd4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "105. Lputian, Smbat G — Tal, Mihail (1982)"
+    },
+    {
+      "id": "g313_p39",
+      "event": "Jurmala",
+      "site": "Jurmala",
+      "year": "1983",
+      "round": "Round 3",
+      "eco": "A35",
+      "result": "0-1",
+      "white": "Pytel, Krzysztof",
+      "black": "Tal, Mihail",
+      "fen": "1r3rk1/pp3nbp/4b1p1/2p5/P3BP1q/1N5P/1PQ3P1/R1B2RK1 b - - 0 20",
+      "prevFen": "1r3rk1/pp3nbp/4b1p1/2p5/P3pP1q/1N3B1P/1PQ3P1/R1B2RK1 w - - 0 20",
+      "setupMove": [
+        "f3",
+        "e4"
+      ],
+      "setupMoveSan": "Bxe4",
+      "turn": "b",
+      "moves": [
+        "Ng5",
+        "fxg5",
+        "Rxf1+",
+        "Kxf1",
+        "Rf8+"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Nd6",
+            "eval": "+2.05"
+          }
+        ]
+      },
+      "comment": "Eval: +2.36 -> +2.36 | Engine top choice: Ng5",
+      "comments": [
+        "Eval: +2.36 -> +2.36 | Engine top choice: Ng5"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.36 -> +2.36 | Engine top choice: Ng5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "106. Pytel, Krzysztof — Tal, Mihail (1983)"
+    },
+    {
+      "id": "g314_p153",
+      "event": "Keres mem",
+      "site": "Tallinn",
+      "year": "1983",
+      "round": "Round 11",
+      "eco": "E69",
+      "result": "0-1",
+      "white": "Suba, Mihai",
+      "black": "Tal, Mihail",
+      "fen": "1k6/3b4/R1pK4/8/2P5/8/1r6/8 b - - 52 77",
+      "prevFen": "1k6/3b4/R1p5/2K5/2P5/8/1r6/8 w - - 51 77",
+      "setupMove": [
+        "c5",
+        "d6"
+      ],
+      "setupMoveSan": "Kd6",
+      "turn": "b",
+      "moves": [
+        "Kb7"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Rd2+",
+            "eval": "+3.43"
+          },
+          {
+            "san": "Be8",
+            "eval": "+3.38"
+          },
+          {
+            "san": "Kc8",
+            "eval": "+2.98"
+          }
+        ]
+      },
+      "comment": "Eval: +3.43 -> +3.14 | Engine top choice: Rd2+",
+      "comments": [
+        "Eval: +3.43 -> +3.14 | Engine top choice: Rd2+"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.43 -> +3.14 | Engine top choice: Rd2+"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "107. Suba, Mihai — Tal, Mihail (1983)"
+    },
+    {
+      "id": "g321_p79",
+      "event": "Jurmala",
+      "site": "Jurmala",
+      "year": "1985",
+      "round": "Round 3",
+      "eco": "B70",
+      "result": "0-1",
+      "white": "King, Daniel J",
+      "black": "Tal, Mihail",
+      "fen": "R2bk3/5p1p/1N2p1p1/P1p1P3/5P2/1n1r3P/1B4P1/7K b - - 4 40",
+      "prevFen": "R2bk3/5p1p/1N2p1p1/P1p1P3/5P2/1nBr3P/6P1/7K w - - 3 40",
+      "setupMove": [
+        "c3",
+        "b2"
+      ],
+      "setupMoveSan": "Bb2",
+      "turn": "b",
+      "moves": [
+        "Nxa5"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +2.14 -> +2.14 | Engine top choice: Nxa5",
+      "comments": [
+        "Eval: +2.14 -> +2.14 | Engine top choice: Nxa5"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.14 -> +2.14 | Engine top choice: Nxa5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "108. King, Daniel J — Tal, Mihail (1985)"
+    },
+    {
+      "id": "g323_p51",
+      "event": "Candidats Tournament",
+      "site": "Montpellier",
+      "year": "1985",
+      "round": "Round 9",
+      "eco": "A07",
+      "result": "0-1",
+      "white": "Ribli, Zoltan",
+      "black": "Tal, Mihail",
+      "fen": "5rk1/7p/1npq2pQ/pp2pp2/4P2P/1PPr1BP1/P2N2K1/2BR4 b - - 1 26",
+      "prevFen": "5rk1/7p/1npq2pQ/pp2pp2/4P2P/1PPr1BP1/P2N1K2/2BR4 w - - 0 26",
+      "setupMove": [
+        "f2",
+        "g2"
+      ],
+      "setupMoveSan": "Kg2",
+      "turn": "b",
+      "moves": [
+        "Rxf3",
+        "Nxf3",
+        "Qxd1"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +4.04 -> +4.04 | Engine top choice: Rxf3",
+      "comments": [
+        "Eval: +4.04 -> +4.04 | Engine top choice: Rxf3"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.04 -> +4.04 | Engine top choice: Rxf3"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "109. Ribli, Zoltan — Tal, Mihail (1985)"
+    },
+    {
+      "id": "g326_p57",
+      "event": "Tallinn",
+      "site": "Tallinn",
+      "year": "1985",
+      "round": "",
+      "eco": "A46",
+      "result": "0-1",
+      "white": "Pribyl, Josef",
+      "black": "Tal, Mihail",
+      "fen": "3r4/p3kp2/1p1r1np1/1bppP2p/2P5/5PP1/PP1RNKP1/3R4 b - - 0 29",
+      "prevFen": "3r4/p3kp2/1p1r1np1/1bpp3p/2P1P3/5PP1/PP1RNKP1/3R4 w - - 0 29",
+      "setupMove": [
+        "e4",
+        "e5"
+      ],
+      "setupMoveSan": "e5",
+      "turn": "b",
+      "moves": [
+        "Bxc4"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.97 -> +1.97 | Engine top choice: Bxc4",
+      "comments": [
+        "Eval: +1.97 -> +1.97 | Engine top choice: Bxc4"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.97 -> +1.97 | Engine top choice: Bxc4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "110. Pribyl, Josef — Tal, Mihail (1985)"
+    },
+    {
+      "id": "g327_p65",
+      "event": "Taxco Interzonal",
+      "site": "Taxco",
+      "year": "1985",
+      "round": "Round 11",
+      "eco": "B92",
+      "result": "0-1",
+      "white": "Prandstetter, Eduard",
+      "black": "Tal, Mihail",
+      "fen": "6k1/1p1r1ppp/p2p1q2/P3r3/1P1QPN1b/5R2/2P3PP/R6K b - - 6 33",
+      "prevFen": "6k1/1p1r1ppp/p2p1q2/P3r3/1P1QPN1b/6R1/2P3PP/R6K w - - 5 33",
+      "setupMove": [
+        "g3",
+        "f3"
+      ],
+      "setupMoveSan": "Rf3",
+      "turn": "b",
+      "moves": [
+        "Rxe4",
+        "Qxf6",
+        "Bxf6"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.94 -> +1.94 | Engine top choice: Rxe4",
+      "comments": [
+        "Eval: +1.94 -> +1.94 | Engine top choice: Rxe4"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.94 -> +1.94 | Engine top choice: Rxe4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "111. Prandstetter, Eduard — Tal, Mihail (1985)"
+    },
+    {
+      "id": "g330_p55",
+      "event": "Berlin op",
+      "site": "Berlin-West",
+      "year": "1986",
+      "round": "",
+      "eco": "A47",
+      "result": "0-1",
+      "white": "Velikov, Petar",
+      "black": "Tal, Mihail",
+      "fen": "2r3k1/p7/3pp1r1/3q1p1p/2pP1np1/1PR5/P2Q1PPP/2R1N1K1 b - - 1 28",
+      "prevFen": "2r3k1/p7/3pp1r1/3q1p1p/2pP1np1/1P2R3/P2Q1PPP/2R1N1K1 w - - 0 28",
+      "setupMove": [
+        "e3",
+        "c3"
+      ],
+      "setupMoveSan": "Rec3",
+      "turn": "b",
+      "moves": [
+        "Qxd4",
+        "Qxd4",
+        "Ne2+",
+        "Kf1",
+        "Nxd4"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "e5",
+            "eval": "+0.86"
+          }
+        ]
+      },
+      "comment": "Eval: +1.49 -> +1.49 | Engine top choice: Qxd4",
+      "comments": [
+        "Eval: +1.49 -> +1.49 | Engine top choice: Qxd4"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.49 -> +1.49 | Engine top choice: Qxd4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "112. Velikov, Petar — Tal, Mihail (1986)"
+    },
+    {
+      "id": "g332_p61",
+      "event": "Sochi",
+      "site": "Sochi",
+      "year": "1986",
+      "round": "Round 7",
+      "eco": "A46",
+      "result": "0-1",
+      "white": "Meduna, Eduard",
+      "black": "Tal, Mihail",
+      "fen": "6k1/q4pp1/4p2p/1p1r4/1PpPQ3/r1P1R1P1/4RP1P/6K1 b - - 4 31",
+      "prevFen": "6k1/q4pp1/4p2p/1p1r4/1PpPQ3/r1P1R1P1/3R1P1P/6K1 w - - 3 31",
+      "setupMove": [
+        "d2",
+        "e2"
+      ],
+      "setupMoveSan": "Rde2",
+      "turn": "b",
+      "moves": [
+        "Rxc3",
+        "Rxc3",
+        "Qa1+",
+        "Kg2",
+        "Qxc3"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +4.14 -> +4.14 | Engine top choice: Rxc3",
+      "comments": [
+        "Eval: +4.14 -> +4.14 | Engine top choice: Rxc3"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.14 -> +4.14 | Engine top choice: Rxc3"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "113. Meduna, Eduard — Tal, Mihail (1986)"
+    },
+    {
+      "id": "g334_p27",
+      "event": "Tbilisi",
+      "site": "Tbilisi",
+      "year": "1986",
+      "round": "",
+      "eco": "B12",
+      "result": "0-1",
+      "white": "Zaichik, Gennadi",
+      "black": "Tal, Mihail",
+      "fen": "r4rk1/pp2b1pp/1qp1p1n1/3pPb1Q/1P1P2P1/2P1B3/P2N3P/R2K1B1R b - - 0 14",
+      "prevFen": "r4rk1/pp2b1pp/1qp1p1n1/3pPb1Q/1P1P4/2P1B3/P2N2PP/R2K1B1R w - - 3 14",
+      "setupMove": [
+        "g2",
+        "g4"
+      ],
+      "setupMoveSan": "g4",
+      "turn": "b",
+      "moves": [
+        "Nf4",
+        "Bxf4",
+        "Bg6"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +4.40 -> +4.40 | Engine top choice: Nf4",
+      "comments": [
+        "Eval: +4.40 -> +4.40 | Engine top choice: Nf4"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.40 -> +4.40 | Engine top choice: Nf4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "114. Zaichik, Gennadi — Tal, Mihail (1986)"
+    },
+    {
+      "id": "g340_p31",
+      "event": "Jurmala",
+      "site": "Jurmala",
+      "year": "1987",
+      "round": "",
+      "eco": "B84",
+      "result": "0-1",
+      "white": "Arnason, Jon L",
+      "black": "Tal, Mihail",
+      "fen": "r2r2k1/1bqnbppp/ppn1p3/3pP3/P4PP1/1NN1BB2/1PP1Q2P/R4R1K b - - 2 16",
+      "prevFen": "r2r2k1/1bqnbppp/ppn1p3/3pP3/P4PP1/1NN2B2/1PP1Q2P/R1B2R1K w - - 1 16",
+      "setupMove": [
+        "c1",
+        "e3"
+      ],
+      "setupMoveSan": "Be3",
+      "turn": "b",
+      "moves": [
+        "Ndxe5",
+        "fxe5",
+        "d4",
+        "Nd5",
+        "Rxd5"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +2.08 -> +2.08 | Engine top choice: Ndxe5",
+      "comments": [
+        "Eval: +2.08 -> +2.08 | Engine top choice: Ndxe5"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.08 -> +2.08 | Engine top choice: Ndxe5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "115. Arnason, Jon L — Tal, Mihail (1987)"
+    },
+    {
+      "id": "g344_p51",
+      "event": "World Cup",
+      "site": "Brussels",
+      "year": "1988",
+      "round": "",
+      "eco": "D41",
+      "result": "0-1",
+      "white": "Nogueiras, Jesus",
+      "black": "Tal, Mihail",
+      "fen": "3Nrnk1/p4qpp/1p6/5r2/8/3Q4/P5PP/3RR1K1 b - - 1 26",
+      "prevFen": "4rnk1/p4qpp/1p2N3/5r2/8/3Q4/P5PP/3RR1K1 w - - 0 26",
+      "setupMove": [
+        "e6",
+        "d8"
+      ],
+      "setupMoveSan": "Nd8",
+      "turn": "b",
+      "moves": [
+        "Rd5"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +2.29 -> +2.29 | Engine top choice: Rd5",
+      "comments": [
+        "Eval: +2.29 -> +2.29 | Engine top choice: Rd5"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.29 -> +2.29 | Engine top choice: Rd5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "116. Nogueiras, Jesus — Tal, Mihail (1988)"
+    },
+    {
+      "id": "g350_p73",
+      "event": "Saint John op-2",
+      "site": "Saint John",
+      "year": "1988",
+      "round": "",
+      "eco": "E61",
+      "result": "0-1",
+      "white": "Inkiov, Ventzislav",
+      "black": "Tal, Mihail",
+      "fen": "3r2k1/4QR1p/4p3/3p1p2/3q4/1P5P/r5P1/5B1K b - - 3 37",
+      "prevFen": "3r2k1/1Q3R1p/4p3/3p1p2/3q4/1P5P/r5P1/5B1K w - - 2 37",
+      "setupMove": [
+        "b7",
+        "e7"
+      ],
+      "setupMoveSan": "Qe7",
+      "turn": "b",
+      "moves": [
+        "Ra1",
+        "Rxf5",
+        "exf5"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Rf2",
+            "eval": "+3.82"
+          }
+        ]
+      },
+      "comment": "Eval: +3.96 -> +3.96 | Engine top choice: Ra1",
+      "comments": [
+        "Eval: +3.96 -> +3.96 | Engine top choice: Ra1"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.96 -> +3.96 | Engine top choice: Ra1"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "117. Inkiov, Ventzislav — Tal, Mihail (1988)"
+    },
+    {
+      "id": "g352_p45",
+      "event": "Wch-blitz",
+      "site": "Saint John",
+      "year": "1988",
+      "round": "Round 1",
+      "eco": "E48",
+      "result": "0-1",
+      "white": "Gurevich, Dmitry",
+      "black": "Tal, Mihail",
+      "fen": "r3r1k1/p3nqpp/b1pb4/3p4/NB1PpP2/P3P1PP/2Q1N1K1/1R5R b - - 3 23",
+      "prevFen": "r3r1k1/p3nqpp/b1pb4/3p4/N2PpP2/P3P1PP/2QBN1K1/1R5R w - - 2 23",
+      "setupMove": [
+        "d2",
+        "b4"
+      ],
+      "setupMoveSan": "Bb4",
+      "turn": "b",
+      "moves": [
+        "Bd3",
+        "Qc3",
+        "Bxb4",
+        "Rxb4",
+        "Bxe2"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Nf5",
+            "eval": "+3.01"
+          }
+        ]
+      },
+      "comment": "Eval: +3.01 -> +2.75 | Engine top choice: Nf5",
+      "comments": [
+        "Eval: +3.01 -> +2.75 | Engine top choice: Nf5"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.01 -> +2.75 | Engine top choice: Nf5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "118. Gurevich, Dmitry — Tal, Mihail (1988)"
+    },
+    {
+      "id": "g360_p57",
+      "event": "Aker Brygge",
+      "site": "Aker Brygge",
+      "year": "1989",
+      "round": "Round 2",
+      "eco": "E60",
+      "result": "0-1",
+      "white": "Agdestein, Simen",
+      "black": "Tal, Mihail",
+      "fen": "1r4k1/pr2ppbp/1n1p2p1/B1pP4/8/nPN1PPPB/P4K1P/2RR4 b - - 6 29",
+      "prevFen": "1r4k1/pr2ppbp/1n1p2p1/B1pP4/N7/nP2PPPB/P4K1P/2RR4 w - - 5 29",
+      "setupMove": [
+        "a4",
+        "c3"
+      ],
+      "setupMoveSan": "Nc3",
+      "turn": "b",
+      "moves": [
+        "Nbc4"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.51 -> +1.51 | Engine top choice: Nbc4",
+      "comments": [
+        "Eval: +1.51 -> +1.51 | Engine top choice: Nbc4"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.51 -> +1.51 | Engine top choice: Nbc4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "119. Agdestein, Simen — Tal, Mihail (1989)"
+    },
+    {
+      "id": "g362_p35",
+      "event": "Marseille",
+      "site": "Marseille",
+      "year": "1989",
+      "round": "",
+      "eco": "C44",
+      "result": "0-1",
+      "white": "Todorcevic, Miodrag",
+      "black": "Tal, Mihail",
+      "fen": "3rr1k1/2pq1pb1/1pn1b1pp/p2np3/P1N5/2PP1NP1/1PQ2PBP/R1B1R1K1 b - - 5 18",
+      "prevFen": "3rr1k1/2pq1pb1/1pn1b1pp/p2np3/P7/2PP1NP1/1PQN1PBP/R1B1R1K1 w - - 4 18",
+      "setupMove": [
+        "d2",
+        "c4"
+      ],
+      "setupMoveSan": "Nc4",
+      "turn": "b",
+      "moves": [
+        "Ndb4"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Bf5",
+            "eval": "+1.18"
+          },
+          {
+            "san": "Bh3",
+            "eval": "+1.03"
+          },
+          {
+            "san": "f6",
+            "eval": "+0.97"
+          }
+        ]
+      },
+      "comment": "Eval: +1.18 -> +1.03 | Engine top choice: Bf5",
+      "comments": [
+        "Eval: +1.18 -> +1.03 | Engine top choice: Bf5"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.18 -> +1.03 | Engine top choice: Bf5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "120. Todorcevic, Miodrag — Tal, Mihail (1989)"
+    },
+    {
+      "id": "g371_p55",
+      "event": "Bundesliga 9091",
+      "site": "Germany",
+      "year": "1991",
+      "round": "",
+      "eco": "E61",
+      "result": "0-1",
+      "white": "Maus, Soenke",
+      "black": "Tal, Mihail",
+      "fen": "1r4k1/5n1p/5qp1/1p6/3Q4/1P4PP/P3rPB1/R2R2K1 b - - 2 28",
+      "prevFen": "1r4k1/3Q1n1p/5qp1/1p6/8/1P4PP/P3rPB1/R2R2K1 w - - 1 28",
+      "setupMove": [
+        "d7",
+        "d4"
+      ],
+      "setupMoveSan": "Qd4",
+      "turn": "b",
+      "moves": [
+        "Re1+"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +3.77 -> +3.77 | Engine top choice: Re1+",
+      "comments": [
+        "Eval: +3.77 -> +3.77 | Engine top choice: Re1+"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.77 -> +3.77 | Engine top choice: Re1+"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "121. Maus, Soenke — Tal, Mihail (1991)"
+    },
+    {
+      "id": "g374_p47",
+      "event": "Leningrad op",
+      "site": "Leningrad",
+      "year": "1991",
+      "round": "",
+      "eco": "A47",
+      "result": "0-1",
+      "white": "Feibert, Fred",
+      "black": "Tal, Mihail",
+      "fen": "q2r1bk1/1b3p1p/pp3np1/3pr3/PP1NPP2/R6P/3N2P1/1Q2RBK1 b - - 0 24",
+      "prevFen": "q2r1bk1/1b3p1p/pp3np1/3pr3/PP1NP3/R4P1P/3N2P1/1Q2RBK1 w - - 0 24",
+      "setupMove": [
+        "f3",
+        "f4"
+      ],
+      "setupMoveSan": "f4",
+      "turn": "b",
+      "moves": [
+        "Rxe4",
+        "Nxe4",
+        "dxe4"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +2.41 -> +2.41 | Engine top choice: Rxe4",
+      "comments": [
+        "Eval: +2.41 -> +2.41 | Engine top choice: Rxe4"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.41 -> +2.41 | Engine top choice: Rxe4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "122. Feibert, Fred — Tal, Mihail (1991)"
+    },
+    {
+      "id": "g378_p31",
+      "event": "Porz op27",
+      "site": "Porz",
+      "year": "1991",
+      "round": "Round 2",
+      "eco": "A47",
+      "result": "0-1",
+      "white": "Lukovski, Lev",
+      "black": "Tal, Mihail",
+      "fen": "2r2r2/pb1pq1pk/1pn1p3/3P1p2/3P4/P4N2/1PQN1PPP/R3R1K1 b - - 0 16",
+      "prevFen": "2r2r2/pb1pq1pk/1pn1p3/3n1p2/2PP4/P4N2/1PQN1PPP/R3R1K1 w - - 0 16",
+      "setupMove": [
+        "c4",
+        "d5"
+      ],
+      "setupMoveSan": "cxd5",
+      "turn": "b",
+      "moves": [
+        "Nxd4",
+        "Qd3",
+        "Nc2"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.67 -> +1.67 | Engine top choice: Nxd4",
+      "comments": [
+        "Eval: +1.67 -> +1.67 | Engine top choice: Nxd4"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.67 -> +1.67 | Engine top choice: Nxd4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "123. Lukovski, Lev — Tal, Mihail (1991)"
+    },
+    {
+      "id": "g378_p39",
+      "event": "Porz op27",
+      "site": "Porz",
+      "year": "1991",
+      "round": "Round 2",
+      "eco": "A47",
+      "result": "0-1",
+      "white": "Lukovski, Lev",
+      "black": "Tal, Mihail",
+      "fen": "2r2rk1/p2pq1p1/1p2p1N1/3b1p2/8/P6Q/1PnN1PPP/R3R1K1 b - - 3 20",
+      "prevFen": "2r2rk1/p2pq1p1/1p2p3/3bNp2/8/P6Q/1PnN1PPP/R3R1K1 w - - 2 20",
+      "setupMove": [
+        "e5",
+        "g6"
+      ],
+      "setupMoveSan": "Ng6",
+      "turn": "b",
+      "moves": [
+        "Qg5"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Qf6",
+            "eval": "+3.52"
+          }
+        ]
+      },
+      "comment": "Eval: +4.56 -> +4.56 | Engine top choice: Qg5",
+      "comments": [
+        "Eval: +4.56 -> +4.56 | Engine top choice: Qg5"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.56 -> +4.56 | Engine top choice: Qg5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "124. Lukovski, Lev — Tal, Mihail (1991)"
+    },
+    {
+      "id": "g381_p59",
+      "event": "Sevilla op",
+      "site": "Sevilla",
+      "year": "1992",
+      "round": "Round 5",
+      "eco": "D43",
+      "result": "0-1",
+      "white": "Gomez, M.",
+      "black": "Tal, Mihail",
+      "fen": "4rk2/1p3pp1/2p5/6n1/p1P4R/P4qP1/1PQ2PBP/6K1 b - - 0 30",
+      "prevFen": "4rk2/1p3pp1/2p5/6n1/p1PR3p/P4qP1/1PQ2PBP/6K1 w - - 6 30",
+      "setupMove": [
+        "d4",
+        "h4"
+      ],
+      "setupMoveSan": "Rxh4",
+      "turn": "b",
+      "moves": [
+        "Re2"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Re1+",
+            "eval": "+1.37"
+          }
+        ]
+      },
+      "comment": "Eval: +1.39 -> +1.39 | Engine top choice: Re2",
+      "comments": [
+        "Eval: +1.39 -> +1.39 | Engine top choice: Re2"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.39 -> +1.39 | Engine top choice: Re2"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "125. Gomez, M. — Tal, Mihail (1992)"
+    }
+  ]
+}
