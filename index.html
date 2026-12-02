@@ -183,7 +183,7 @@
               <div class="flex items-center gap-2 min-w-0">
                 <span id="feedback-icon" class="text-base shrink-0">⚡</span>
                 <div class="min-w-0">
-                  <p id="feedback-title" class="text-xs sm:text-sm font-semibold text-gray-100 leading-tight truncate sm:whitespace-normal">Find the sacrificial blow!</p>
+                  <p id="feedback-title" class="text-xs sm:text-sm font-semibold text-gray-100 leading-tight truncate sm:whitespace-normal">Loading puzzle...</p>
                   <p id="feedback-subtitle" class="text-[11px] sm:text-xs text-gray-400 mt-0.5 truncate sm:whitespace-normal">Play the move directly on the board.</p>
                 </div>
               </div>
@@ -222,14 +222,10 @@
             </div>
           </div>
 
-          <!-- Solution & Engine Note (Horizontal strip on portrait phone, full section on split) -->
+          <!-- Game Continuation Moves (Horizontal strip on portrait phone, full section on split) -->
           <div id="solution-card" class="solution-section hidden space-y-1.5 sm:space-y-2">
-            <div class="flex items-center justify-between gap-2">
-              <h3 class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-gray-400 shrink-0">Game Continuation</h3>
-              <span id="solution-eval-tag" class="font-mono text-[10px] sm:text-[11px] font-semibold text-accentBlue truncate"></span>
-            </div>
+            <h3 class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-gray-400">Game Continuation</h3>
             <div id="solution-moves-list" class="solution-moves-strip"></div>
-            <p id="solution-comment-text" class="hidden sm:block text-xs font-serif text-gray-300 bg-[#1d1b17] p-2.5 rounded-lg border border-borderSubtle"></p>
           </div>
         </div>
 
@@ -405,6 +401,6 @@
   </div>
 
   <!-- APPLICATION ENTRY POINT -->
-  <script type="module" src="./app.js?v=2"></script>
+  <script type="module" src="./app.js?v=6"></script>
 </body>
 </html>

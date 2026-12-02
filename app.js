@@ -6,8 +6,10 @@ import {
   formatPct,
   loadPackProgress,
   savePackProgress,
-  clearPackProgress
-} from './stats.js';
+  clearPackProgress,
+  loadLastPackId,
+  saveLastPackId
+} from './stats.js?v=3';
 
 // =========================================================================
 // 1. APPLICATION STATE & DOM REFERENCES
@@ -15,6 +17,7 @@ import {
 const state = {
   packs: [],
   currentPackId: null,
+  currentPackPlayer: '',
   puzzles: [],
   currentIndex: 0,
   moveIndex: 0, // 0 = starting position, N = after N moves
@@ -90,9 +93,7 @@ const dom = {
   btnPrevPuzzle: document.getElementById('btn-prev-puzzle'),
   btnNextPuzzle: document.getElementById('btn-next-puzzle'),
   solutionCard: document.getElementById('solution-card'),
-  solutionEvalTag: document.getElementById('solution-eval-tag'),
   solutionMovesList: document.getElementById('solution-moves-list'),
-  solutionCommentText: document.getElementById('solution-comment-text'),
   statCompletedPct: document.getElementById('stat-completed-pct'),
   statStreak: document.getElementById('stat-streak'),
   browserCount: document.getElementById('browser-count'),
@@ -228,6 +229,21 @@ function getCurrentPuzzle() {
 
 function getSolverColor(puzzle) {
   return puzzle && puzzle.turn === 'b' ? 'black' : 'white';
+}
+
+function extractLastName(rawName) {
+  const cleaned = String(rawName || '').trim();
+  if (!cleaned || /^[?.\-]+$/i.test(cleaned) || /^nn$/i.test(cleaned)) return '';
+  if (cleaned.includes(',')) {
+    return cleaned.split(',')[0].trim();
+  }
+  const parts = cleaned.split(/\s+/).filter(Boolean);
+  return parts.length > 0 ? parts[parts.length - 1] : '';
+}
+
+function getSolverLastName(puzzle) {
+  const rawPlayer = puzzle ? (puzzle.turn === 'b' ? puzzle.black : puzzle.white) : '';
+  return extractLastName(rawPlayer) || state.currentPackPlayer || '';
 }
 
 function updateEvalBarOrientation() {
@@ -416,6 +432,7 @@ async function loadPack(packId) {
   }
 
   state.currentPackId = packMeta.id;
+  saveLastPackId(packMeta.id);
   state.filter = 'all';
   state.puzzles = normalizePuzzles(data.puzzles || []);
 
@@ -437,6 +454,9 @@ async function loadPack(packId) {
 
   const title = data.title || packMeta.title || 'Sacrifice Puzzle Trainer';
   const description = data.description || packMeta.description || '';
+  state.currentPackPlayer = extractLastName(
+    data.player || packMeta.player || title.split(/[—–-]/)[0]
+  );
   dom.collectionTitleDisplay.textContent = title;
   dom.collectionSubtitleDisplay.textContent = description;
   dom.statsPackName.textContent = title;
@@ -510,7 +530,9 @@ function loadPuzzle(index) {
   const setupPrefix = puzzle.setupMoveSan
     ? (solverColor === 'white' ? `After ...${puzzle.setupMoveSan} — ` : `After ${puzzle.setupMoveSan} — `)
     : '';
-  setFeedback('default', '⚡', 'Find the sacrificial blow!', puzzle.sourcePuzzlesCount > 1
+  const solverLastName = getSolverLastName(puzzle);
+  const promptTitle = solverLastName ? `What would ${solverLastName} play?` : 'What would you play?';
+  setFeedback('default', '⚡', promptTitle, puzzle.sourcePuzzlesCount > 1
     ? `${setupPrefix}Multi-move combination (${Math.ceil(puzzle.moves.length / 2)} ${solverLabel} moves).`
     : `${setupPrefix}Play the winning move directly on the board.`);
 
@@ -909,7 +931,7 @@ function revealSolution() {
   updatePuzzleActionButtons();
   updateStatsDisplay();
   renderBrowserList();
-  state.moveIndex = state.timeline.length - 1;
+  state.moveIndex = Math.min(1, state.timeline.length - 1);
   syncBoard();
   setFeedback('info', '👁️', 'Solution Revealed', 'Click any move chip below or explore the position with Stockfish.');
   revealSolutionCard();
@@ -932,13 +954,6 @@ function updateSolutionCardChips() {
   const startMoveNum = parseInt(fenParts[5] || '1', 10);
   const startsBlack = fenParts[1] === 'b';
   dom.solutionMovesList.innerHTML = '';
-
-  const activePlyOffset = state.moveIndex - 1;
-  const stepComment = (puzzle.moveComments && puzzle.moveComments[String(activePlyOffset)]) || puzzle.comment;
-  dom.solutionEvalTag.textContent = stepComment || '';
-  dom.solutionCommentText.textContent = stepComment
-    ? `Engine Evaluation: ${stepComment}`
-    : `Played in ${puzzle.event} (${puzzle.year}).`;
 
   for (let i = 1; i < state.timeline.length; i++) {
     const step = state.timeline[i];
@@ -1416,19 +1431,11 @@ window.addEventListener('keydown', (e) => {
 
 // Bootstrap App
 async function init() {
+  let manifest;
   try {
     const resp = await fetch('./packs/index.json', { cache: 'no-store' });
     if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-    const manifest = await resp.json();
-
-    state.packs = manifest.packs || [];
-    populatePackSelector();
-
-    if (state.packs.length > 0) {
-      await loadPack(state.packs[0].id);
-    } else {
-      setFeedback('info', '📭', 'No puzzle packs configured', 'Add a pack entry to packs/index.json.');
-    }
+    manifest = await resp.json();
   } catch (err) {
     console.error('Failed to load packs/index.json:', err);
     setFeedback(
@@ -1437,6 +1444,18 @@ async function init() {
       'Could not load puzzle packs',
       'Serve SacApp via a local web server (e.g. "python -m http.server" or VS Code Live Server) instead of opening index.html directly.'
     );
+    return;
+  }
+
+  state.packs = manifest.packs || [];
+  populatePackSelector();
+
+  if (state.packs.length > 0) {
+    const savedPackId = loadLastPackId();
+    const hasSavedPack = savedPackId && state.packs.some(p => p.id === savedPackId);
+    await loadPack(hasSavedPack ? savedPackId : state.packs[0].id);
+  } else {
+    setFeedback('info', '📭', 'No puzzle packs configured', 'Add a pack entry to packs/index.json.');
   }
 }
 

@@ -2,6 +2,7 @@
 // STATISTICS CALCULATION & PERSISTENCE (localStorage)
 // =========================================================================
 const STORAGE_PREFIX = 'sacapp_progress_v1:';
+const LAST_PACK_KEY = 'sacapp_last_pack_v1';
 
 export function computePackStats(puzzles, currentStreak = 0, longestStreak = 0) {
   const total = puzzles.length;
@@ -87,5 +88,23 @@ export function clearPackProgress(packId) {
     window.localStorage.removeItem(`${STORAGE_PREFIX}${packId}`);
   } catch {
     // Ignore storage errors
+  }
+}
+
+export function loadLastPackId() {
+  try {
+    const id = window.localStorage.getItem(LAST_PACK_KEY);
+    return id || null;
+  } catch {
+    return null;
+  }
+}
+
+export function saveLastPackId(packId) {
+  if (!packId) return;
+  try {
+    window.localStorage.setItem(LAST_PACK_KEY, packId);
+  } catch {
+    // Ignore storage quota / private mode errors
   }
 }
