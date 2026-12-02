@@ -397,60 +397,64 @@ async function loadPack(packId) {
   const packMeta = state.packs.find(p => p.id === packId) || state.packs[0];
   if (!packMeta) return;
 
+  let data;
   try {
     const resp = await fetch(packMeta.file, { cache: 'no-store' });
     if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-    const data = await resp.json();
-
-    state.currentPackId = packMeta.id;
-    state.filter = 'all';
-    state.puzzles = normalizePuzzles(data.puzzles || []);
-
-    // Restore persisted pack progress & statistics
-    const saved = loadPackProgress(packMeta.id);
-    state.streak = saved?.streak || 0;
-    state.longestStreak = Math.max(saved?.longestStreak || 0, state.streak);
-    if (saved?.puzzles) {
-      for (const p of state.puzzles) {
-        const entry = saved.puzzles[p.id];
-        if (entry) {
-          if (['unsolved', 'clean', 'yellow', 'red'].includes(entry.resultStatus)) {
-            p.resultStatus = entry.resultStatus;
-          }
-          p.failed = Boolean(entry.failed);
-        }
-      }
-    }
-
-    const title = data.title || packMeta.title || 'Sacrifice Puzzle Trainer';
-    const description = data.description || packMeta.description || '';
-    dom.collectionTitleDisplay.textContent = title;
-    dom.collectionSubtitleDisplay.textContent = description;
-    dom.statsPackName.textContent = title;
-    document.title = title;
-    dom.packSelector.value = packMeta.id;
-
-    resetFilterButtons();
-    updateStatsDisplay();
-
-    if (state.puzzles.length > 0) {
-      let startIndex = 0;
-      if (saved?.lastPuzzleId) {
-        const found = state.puzzles.findIndex(p => p.id === saved.lastPuzzleId);
-        if (found !== -1) startIndex = found;
-      }
-      loadPuzzle(startIndex);
-    } else {
-      setFeedback('info', '📭', 'This pack has no puzzles yet', 'Run export_sacrifices.py to populate it.');
-    }
+    data = await resp.json();
   } catch (err) {
     console.error(`Failed to load puzzle pack "${packMeta.file}":`, err);
     setFeedback(
       'error',
       '⚠️',
       `Could not load ${packMeta.file}`,
-      'Serve SacApp via a local web server (e.g. "python -m http.server") instead of opening index.html directly.'
+      err?.message
+        ? `${err.message} — try refreshing the page or serving SacApp via a local web server.`
+        : 'Serve SacApp via a local web server (e.g. "python -m http.server") instead of opening index.html directly.'
     );
+    return;
+  }
+
+  state.currentPackId = packMeta.id;
+  state.filter = 'all';
+  state.puzzles = normalizePuzzles(data.puzzles || []);
+
+  // Restore persisted pack progress & statistics
+  const saved = loadPackProgress(packMeta.id);
+  state.streak = saved?.streak || 0;
+  state.longestStreak = Math.max(saved?.longestStreak || 0, state.streak);
+  if (saved?.puzzles) {
+    for (const p of state.puzzles) {
+      const entry = saved.puzzles[p.id];
+      if (entry) {
+        if (['unsolved', 'clean', 'yellow', 'red'].includes(entry.resultStatus)) {
+          p.resultStatus = entry.resultStatus;
+        }
+        p.failed = Boolean(entry.failed);
+      }
+    }
+  }
+
+  const title = data.title || packMeta.title || 'Sacrifice Puzzle Trainer';
+  const description = data.description || packMeta.description || '';
+  dom.collectionTitleDisplay.textContent = title;
+  dom.collectionSubtitleDisplay.textContent = description;
+  dom.statsPackName.textContent = title;
+  document.title = title;
+  dom.packSelector.value = packMeta.id;
+
+  resetFilterButtons();
+  updateStatsDisplay();
+
+  if (state.puzzles.length > 0) {
+    let startIndex = 0;
+    if (saved?.lastPuzzleId) {
+      const found = state.puzzles.findIndex(p => p.id === saved.lastPuzzleId);
+      if (found !== -1) startIndex = found;
+    }
+    loadPuzzle(startIndex);
+  } else {
+    setFeedback('info', '📭', 'This pack has no puzzles yet', 'Run export_sacrifices.py to populate it.');
   }
 }
 
@@ -801,7 +805,7 @@ function syncAnalysisPanelsVisibility() {
   const anyPanelVisible =
     !dom.explorationBanner.classList.contains('hidden') ||
     !dom.enginePanel.classList.contains('hidden');
-  dom.analysisPanels.classList.toggle('hidden', !anyPanelVisible);
+  dom.analysisPanels?.classList.toggle('hidden', !anyPanelVisible);
 }
 
 function turnOffEngine() {
@@ -813,7 +817,7 @@ function turnOffEngine() {
   dom.engineStatusLabel.classList.add('text-gray-400');
   dom.enginePanel.classList.add('hidden');
   dom.evalBarContainer.classList.add('hidden');
-  dom.boardStage.classList.remove('has-eval-bar');
+  dom.boardStage?.classList.remove('has-eval-bar');
   syncAnalysisPanelsVisibility();
   resetEngineDisplay();
   cg.setAutoShapes([]);
@@ -821,14 +825,14 @@ function turnOffEngine() {
 
 function updateAnalysisAvailability() {
   const available = isAnalysisAvailable();
-  const wasHidden = dom.analysisActions.classList.contains('hidden');
+  const wasHidden = dom.analysisActions?.classList.contains('hidden');
   if (available && wasHidden) {
     state.analysisUnlockedAt = performance.now();
   } else if (!available) {
     state.analysisUnlockedAt = 0;
   }
-  dom.solvingActions.classList.toggle('hidden', available);
-  dom.analysisActions.classList.toggle('hidden', !available);
+  dom.solvingActions?.classList.toggle('hidden', available);
+  dom.analysisActions?.classList.toggle('hidden', !available);
   dom.engineToggleBtn.disabled = !available;
   dom.btnExplore.disabled = !available;
   if (!available) {
@@ -1315,15 +1319,20 @@ document.querySelectorAll('.filter-btn').forEach(btn => {
   });
 });
 
-dom.openDrawerBtn.addEventListener('click', openPuzzleDrawer);
-dom.puzzleProgressPill.addEventListener('click', openPuzzleDrawer);
-dom.closeDrawerBtn.addEventListener('click', closePuzzleDrawer);
-dom.puzzleDrawerBackdrop.addEventListener('click', closePuzzleDrawer);
+dom.openDrawerBtn?.addEventListener('click', openPuzzleDrawer);
+dom.puzzleProgressPill?.addEventListener('click', openPuzzleDrawer);
+dom.closeDrawerBtn?.addEventListener('click', closePuzzleDrawer);
+dom.puzzleDrawerBackdrop?.addEventListener('click', closePuzzleDrawer);
 
-splitLayoutQuery.addEventListener('change', (e) => {
+const handleSplitLayoutChange = (e) => {
   if (e.matches) closePuzzleDrawer();
   requestAnimationFrame(() => cg.redrawAll());
-});
+};
+if (splitLayoutQuery.addEventListener) {
+  splitLayoutQuery.addEventListener('change', handleSplitLayoutChange);
+} else if (splitLayoutQuery.addListener) {
+  splitLayoutQuery.addListener(handleSplitLayoutChange);
+}
 
 window.addEventListener('resize', () => {
   cg.redrawAll();
