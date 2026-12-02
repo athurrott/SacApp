@@ -1,10 +1,30 @@
 /* =========================================================================
-   BASE THEME & SCROLLBARS
+   BASE THEME, TOUCH HYGIENE & SCROLLBARS
    ========================================================================= */
 html, body {
   background-color: #161512;
   color: #bababa;
   font-family: 'Inter', system-ui, sans-serif;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  height: 100dvh;
+  overflow: hidden;
+}
+
+.safe-top {
+  padding-top: max(0.375rem, env(safe-area-inset-top));
+}
+
+.safe-bottom {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.safe-x {
+  padding-left: max(0.5rem, env(safe-area-inset-left));
+  padding-right: max(0.5rem, env(safe-area-inset-right));
 }
 
 ::-webkit-scrollbar {
@@ -30,6 +50,7 @@ html, body {
   height: 100%;
   position: relative;
   display: block;
+  touch-action: none;
 }
 
 cg-helper {
@@ -54,6 +75,7 @@ cg-board {
   left: 0;
   width: 100%;
   height: 100%;
+  touch-action: none;
   -webkit-user-select: none;
   -moz-user-select: none;
   -ms-user-select: none;
@@ -275,16 +297,244 @@ cg-board piece.fading {
 }
 
 /* =========================================================================
-   UI COMPONENTS & LAYOUT HELPERS
+   UI COMPONENTS, APP SHELL & RESPONSIVE LAYOUT
    ========================================================================= */
+.app-main {
+  flex: 1 1 0%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  overflow: hidden;
+}
+
+.board-col {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
 .board-stage {
   --eval-extra: 0px;
   width: 100%;
-  max-width: min(100%, calc(100dvh - 140px + var(--eval-extra)));
+  max-width: min(100%, calc(100dvh - 350px + var(--eval-extra)));
 }
 
 .board-stage.has-eval-bar {
-  --eval-extra: 22px;
+  --eval-extra: 20px;
+}
+
+.sidebar-col {
+  flex: 1 1 0%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.controls-card {
+  flex: 1 1 0%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.controls-scroll-area {
+  flex: 1 1 0%;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.controls-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.action-dock {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #383530;
+}
+
+.solution-moves-strip {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  touch-action: pan-x;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 2px;
+}
+
+.solution-moves-strip .move-chip {
+  flex-shrink: 0;
+}
+
+.touch-btn {
+  min-height: 44px;
+}
+
+.touch-icon-btn {
+  min-height: 38px;
+  min-width: 38px;
+}
+
+/* Mobile Slide-Up Puzzle Browser Drawer */
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(2px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+
+.drawer-backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.puzzle-browser-sheet {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 45;
+  height: min(78dvh, 620px);
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  border-radius: 1.125rem 1.125rem 0 0;
+  border-bottom: 0;
+  transform: translateY(105%);
+  visibility: hidden;
+  pointer-events: none;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.24s ease;
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+.puzzle-browser-sheet.is-open {
+  transform: translateY(0);
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.puzzle-browser-list {
+  flex: 1 1 0%;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+/* Split Master-Detail Layout: Desktop & Landscape Tablets */
+@media (min-width: 1024px), (orientation: landscape) and (min-width: 720px) {
+  .app-main {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 360px;
+    gap: 1rem;
+    align-items: stretch;
+  }
+
+  .board-col {
+    justify-content: flex-start;
+  }
+
+  .board-stage {
+    max-width: min(100%, calc(100dvh - 132px + var(--eval-extra)));
+  }
+
+  .board-stage.has-eval-bar {
+    --eval-extra: 22px;
+  }
+
+  .sidebar-col {
+    height: 100%;
+    min-height: 0;
+    gap: 0.75rem;
+    overflow-y: auto;
+  }
+
+  .controls-card {
+    flex: 0 0 auto;
+    gap: 0.75rem;
+  }
+
+  .controls-scroll-area {
+    display: contents;
+  }
+
+  .controls-body {
+    order: 1;
+    gap: 0.75rem;
+  }
+
+  .action-dock {
+    order: 2;
+    padding-top: 0;
+    padding-bottom: 0;
+    border-top: 0;
+  }
+
+  .solution-section {
+    order: 3;
+    padding-top: 0.75rem;
+    border-top: 1px solid #383530;
+  }
+
+  .solution-moves-strip {
+    flex-wrap: wrap;
+    overflow-x: visible;
+    padding-bottom: 0;
+  }
+
+  .touch-btn {
+    min-height: 0;
+  }
+
+  .touch-icon-btn {
+    min-height: 0;
+    min-width: 0;
+  }
+
+  .drawer-backdrop,
+  .drawer-only {
+    display: none !important;
+  }
+
+  .puzzle-browser-sheet {
+    position: static;
+    height: auto;
+    flex: 1 1 0%;
+    min-height: 170px;
+    border-radius: 0.75rem;
+    border-bottom: 1px solid #383530;
+    transform: none;
+    visibility: visible;
+    pointer-events: auto;
+    transition: none;
+    padding-bottom: 1rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .app-main {
+    grid-template-columns: minmax(0, 1fr) 410px;
+    gap: 1.25rem;
+  }
 }
 
 .promo-overlay {

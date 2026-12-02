@@ -33,6 +33,7 @@ const state = {
   replyTimer: null,
   wrongMoveTimer: null,
   pendingPromotion: null,
+  analysisUnlockedAt: 0,
   filter: 'all'
 };
 
@@ -44,7 +45,9 @@ const dom = {
   packSelectorWrap: document.getElementById('pack-selector-wrap'),
   packSelector: document.getElementById('pack-selector'),
   boardStage: document.getElementById('board-stage'),
-  analysisBar: document.getElementById('analysis-bar'),
+  solvingActions: document.getElementById('solving-actions'),
+  analysisActions: document.getElementById('analysis-actions'),
+  analysisPanels: document.getElementById('analysis-panels'),
   engineToggleBtn: document.getElementById('engine-toggle-btn'),
   engineIndicator: document.getElementById('engine-indicator'),
   engineStatusLabel: document.getElementById('engine-status-label'),
@@ -94,6 +97,11 @@ const dom = {
   statStreak: document.getElementById('stat-streak'),
   browserCount: document.getElementById('browser-count'),
   puzzleBrowserList: document.getElementById('puzzle-browser-list'),
+  puzzleBrowserCard: document.getElementById('puzzle-browser-card'),
+  puzzleDrawerBackdrop: document.getElementById('puzzle-drawer-backdrop'),
+  openDrawerBtn: document.getElementById('open-drawer-btn'),
+  closeDrawerBtn: document.getElementById('close-drawer-btn'),
+  controlsScrollArea: document.querySelector('.controls-scroll-area'),
   // Stats Modal
   openStatsBtn: document.getElementById('open-stats-btn'),
   statsModal: document.getElementById('stats-modal'),
@@ -504,6 +512,7 @@ function loadPuzzle(index) {
 
   dom.solutionCard.classList.add('hidden');
   dom.explorationBanner.classList.add('hidden');
+  syncAnalysisPanelsVisibility();
   dom.exploreBtnLabel.textContent = 'Explore';
 
   if (puzzle.prevFen && Array.isArray(puzzle.setupMove) && puzzle.setupMove.length === 2) {
@@ -532,16 +541,18 @@ function loadPuzzle(index) {
   }
 
   renderBrowserList();
+  if (dom.controlsScrollArea) dom.controlsScrollArea.scrollTop = 0;
   persistProgress();
 }
 
 function setFeedback(type, icon, title, subtitle) {
+  const base = 'rounded-xl px-3 py-2 sm:px-3.5 sm:py-2.5 flex items-center justify-between gap-2 sm:gap-2.5 border';
   const styles = {
-    default: 'rounded-xl px-3.5 py-2.5 bg-[#1d1b17] border border-borderSubtle flex items-center justify-between gap-2.5',
-    success: 'rounded-xl px-3.5 py-2.5 bg-emerald-950/70 border border-emerald-500/50 flex items-center justify-between gap-2.5',
-    error: 'rounded-xl px-3.5 py-2.5 bg-red-950/70 border border-red-500/50 flex items-center justify-between gap-2.5',
-    info: 'rounded-xl px-3.5 py-2.5 bg-sky-950/70 border border-sky-500/50 flex items-center justify-between gap-2.5',
-    alt: 'rounded-xl px-3.5 py-2.5 bg-amber-950/70 border border-amber-500/50 flex items-center justify-between gap-2.5',
+    default: `${base} bg-[#1d1b17] border-borderSubtle`,
+    success: `${base} bg-emerald-950/70 border-emerald-500/50`,
+    error: `${base} bg-red-950/70 border-red-500/50`,
+    info: `${base} bg-sky-950/70 border-sky-500/50`,
+    alt: `${base} bg-amber-950/70 border-amber-500/50`,
   };
   dom.puzzleFeedback.className = styles[type] || styles.default;
   dom.feedbackIcon.textContent = icon;
@@ -782,6 +793,17 @@ function isAnalysisAvailable() {
   return state.status !== 'solving';
 }
 
+function isAnalysisClickGuarded() {
+  return performance.now() - state.analysisUnlockedAt < 300;
+}
+
+function syncAnalysisPanelsVisibility() {
+  const anyPanelVisible =
+    !dom.explorationBanner.classList.contains('hidden') ||
+    !dom.enginePanel.classList.contains('hidden');
+  dom.analysisPanels.classList.toggle('hidden', !anyPanelVisible);
+}
+
 function turnOffEngine() {
   engine.disable();
   dom.engineIndicator.classList.remove('bg-accentGreen');
@@ -792,16 +814,25 @@ function turnOffEngine() {
   dom.enginePanel.classList.add('hidden');
   dom.evalBarContainer.classList.add('hidden');
   dom.boardStage.classList.remove('has-eval-bar');
+  syncAnalysisPanelsVisibility();
   resetEngineDisplay();
   cg.setAutoShapes([]);
 }
 
 function updateAnalysisAvailability() {
   const available = isAnalysisAvailable();
-  dom.analysisBar.classList.toggle('hidden', !available);
+  const wasHidden = dom.analysisActions.classList.contains('hidden');
+  if (available && wasHidden) {
+    state.analysisUnlockedAt = performance.now();
+  } else if (!available) {
+    state.analysisUnlockedAt = 0;
+  }
+  dom.solvingActions.classList.toggle('hidden', available);
+  dom.analysisActions.classList.toggle('hidden', !available);
   dom.engineToggleBtn.disabled = !available;
   dom.btnExplore.disabled = !available;
   if (!available) {
+    dom.explorationBanner.classList.add('hidden');
     turnOffEngine();
   }
 }
@@ -856,6 +887,7 @@ function showHint() {
 
 function revealSolution() {
   if (state.status !== 'solving') return;
+  const focusWasInSolving = dom.solvingActions.contains(document.activeElement);
   clearPendingTimers();
   cancelPendingPromotion(false);
   const puzzle = getCurrentPuzzle();
@@ -877,6 +909,10 @@ function revealSolution() {
   syncBoard();
   setFeedback('info', '👁️', 'Solution Revealed', 'Click any move chip below or explore the position with Stockfish.');
   revealSolutionCard();
+  if (focusWasInSolving) {
+    const focusTarget = !dom.btnNextPuzzle.disabled ? dom.btnNextPuzzle : dom.btnExplore;
+    focusTarget.focus();
+  }
 }
 
 function revealSolutionCard() {
@@ -929,6 +965,7 @@ function toggleExploreMode() {
     state.exploreTimeline = [];
     state.exploreIndex = 0;
     dom.explorationBanner.classList.add('hidden');
+    syncAnalysisPanelsVisibility();
     dom.exploreBtnLabel.textContent = 'Explore';
     syncBoard();
   } else {
@@ -942,6 +979,7 @@ function toggleExploreMode() {
     }));
     state.exploreIndex = state.moveIndex;
     dom.explorationBanner.classList.remove('hidden');
+    syncAnalysisPanelsVisibility();
     dom.exploreBtnLabel.textContent = 'Exit Explore';
     syncBoard();
   }
@@ -1000,12 +1038,71 @@ function populatePackSelector() {
   dom.headerRightWrap.classList.toggle('sm:shrink-0', hasMultiplePacks);
 }
 
+const splitLayoutQuery = window.matchMedia('(min-width: 1024px), (orientation: landscape) and (min-width: 720px)');
+
+function isSplitLayout() {
+  return splitLayoutQuery.matches;
+}
+
+function scrollListRowIntoView(container, row) {
+  if (!container || !row) return;
+  const containerRect = container.getBoundingClientRect();
+  const rowRect = row.getBoundingClientRect();
+  if (containerRect.height === 0) return;
+  if (rowRect.top < containerRect.top) {
+    container.scrollTop -= (containerRect.top - rowRect.top) + 6;
+  } else if (rowRect.bottom > containerRect.bottom) {
+    container.scrollTop += (rowRect.bottom - containerRect.bottom) + 6;
+  }
+}
+
+function isPuzzleDrawerOpen() {
+  return Boolean(dom.puzzleBrowserCard && dom.puzzleBrowserCard.classList.contains('is-open'));
+}
+
+function openPuzzleDrawer() {
+  if (isSplitLayout() || !dom.puzzleBrowserCard) return;
+  dom.puzzleDrawerBackdrop.classList.add('is-open');
+  dom.puzzleDrawerBackdrop.setAttribute('aria-hidden', 'false');
+  dom.puzzleBrowserCard.classList.add('is-open');
+  requestAnimationFrame(() => {
+    const activeRow = dom.puzzleBrowserList.querySelector('.puzzle-item.active');
+    scrollListRowIntoView(dom.puzzleBrowserList, activeRow);
+  });
+}
+
+function closePuzzleDrawer() {
+  if (!dom.puzzleBrowserCard) return;
+  dom.puzzleDrawerBackdrop.classList.remove('is-open');
+  dom.puzzleDrawerBackdrop.setAttribute('aria-hidden', 'true');
+  dom.puzzleBrowserCard.classList.remove('is-open');
+}
+
+function closeTopOverlay() {
+  if (state.pendingPromotion) {
+    cancelPendingPromotion(true);
+    return true;
+  }
+  if (!dom.statsModal.classList.contains('hidden')) {
+    closeStatsModal();
+    return true;
+  }
+  if (isPuzzleDrawerOpen()) {
+    closePuzzleDrawer();
+    return true;
+  }
+  return false;
+}
+
+// Hook for Capacitor Android hardware back button integration
+window.sacAppCloseOverlay = closeTopOverlay;
+
+const FILTER_BTN_ACTIVE = 'filter-btn px-2.5 py-1.5 sm:px-2 sm:py-1 rounded-md text-[11px] font-semibold bg-accentBlue text-white cursor-pointer';
+const FILTER_BTN_IDLE = 'filter-btn px-2.5 py-1.5 sm:px-2 sm:py-1 rounded-md text-[11px] font-semibold bg-[#161512] text-gray-300 hover:bg-panelHover cursor-pointer';
+
 function resetFilterButtons() {
   document.querySelectorAll('.filter-btn').forEach(b => {
-    const isAll = b.dataset.filter === 'all';
-    b.className = isAll
-      ? 'filter-btn px-2 py-1 rounded-md text-[11px] font-semibold bg-accentBlue text-white cursor-pointer'
-      : 'filter-btn px-2 py-1 rounded-md text-[11px] font-semibold bg-[#161512] text-gray-300 hover:bg-panelHover cursor-pointer';
+    b.className = b.dataset.filter === 'all' ? FILTER_BTN_ACTIVE : FILTER_BTN_IDLE;
   });
 }
 
@@ -1057,7 +1154,7 @@ function renderBrowserList() {
     const p = state.puzzles[idx];
     const row = document.createElement('div');
     const isActive = idx === state.currentIndex;
-    row.className = `puzzle-item flex items-center justify-between gap-2 px-3 py-2 rounded-lg border border-borderSubtle bg-[#1a1815] hover:bg-panelHover cursor-pointer ${isActive ? 'active' : ''}`;
+    row.className = `puzzle-item flex items-center justify-between gap-2 px-3 py-2.5 sm:py-2 rounded-lg border border-borderSubtle bg-[#1a1815] hover:bg-panelHover cursor-pointer ${isActive ? 'active' : ''}`;
     if (isActive) activeRow = row;
 
     const left = document.createElement('div');
@@ -1088,12 +1185,15 @@ function renderBrowserList() {
       row.appendChild(left);
     }
 
-    row.addEventListener('click', () => loadPuzzle(idx));
+    row.addEventListener('click', () => {
+      loadPuzzle(idx);
+      closePuzzleDrawer();
+    });
     dom.puzzleBrowserList.appendChild(row);
   });
 
-  if (activeRow) {
-    activeRow.scrollIntoView({ block: 'nearest' });
+  if (activeRow && (isSplitLayout() || isPuzzleDrawerOpen())) {
+    scrollListRowIntoView(dom.puzzleBrowserList, activeRow);
   }
   updatePuzzleNavButtons();
 }
@@ -1191,7 +1291,10 @@ dom.btnCopyFen.addEventListener('click', async () => {
 
 dom.btnHint.addEventListener('click', showHint);
 dom.btnSolution.addEventListener('click', revealSolution);
-dom.btnExplore.addEventListener('click', toggleExploreMode);
+dom.btnExplore.addEventListener('click', () => {
+  if (isAnalysisClickGuarded()) return;
+  toggleExploreMode();
+});
 dom.exitExploreBtn.addEventListener('click', toggleExploreMode);
 dom.btnPrevPuzzle.addEventListener('click', () => {
   const prevIdx = getAdjacentFilteredIndex(-1);
@@ -1206,16 +1309,28 @@ document.querySelectorAll('.filter-btn').forEach(btn => {
   btn.addEventListener('click', () => {
     state.filter = btn.dataset.filter;
     document.querySelectorAll('.filter-btn').forEach(b => {
-      b.className = b === btn
-        ? 'filter-btn px-2 py-1 rounded-md text-[11px] font-semibold bg-accentBlue text-white cursor-pointer'
-        : 'filter-btn px-2 py-1 rounded-md text-[11px] font-semibold bg-[#161512] text-gray-300 hover:bg-panelHover cursor-pointer';
+      b.className = b === btn ? FILTER_BTN_ACTIVE : FILTER_BTN_IDLE;
     });
     renderBrowserList();
   });
 });
 
+dom.openDrawerBtn.addEventListener('click', openPuzzleDrawer);
+dom.puzzleProgressPill.addEventListener('click', openPuzzleDrawer);
+dom.closeDrawerBtn.addEventListener('click', closePuzzleDrawer);
+dom.puzzleDrawerBackdrop.addEventListener('click', closePuzzleDrawer);
+
+splitLayoutQuery.addEventListener('change', (e) => {
+  if (e.matches) closePuzzleDrawer();
+  requestAnimationFrame(() => cg.redrawAll());
+});
+
+window.addEventListener('resize', () => {
+  cg.redrawAll();
+});
+
 dom.engineToggleBtn.addEventListener('click', async () => {
-  if (!isAnalysisAvailable()) return;
+  if (!isAnalysisAvailable() || isAnalysisClickGuarded()) return;
   const activeFen = getActiveFen();
   dom.engineStatusLabel.textContent = '...';
   if (!engine.enabled) {
@@ -1233,6 +1348,7 @@ dom.engineToggleBtn.addEventListener('click', async () => {
     dom.engineStatusLabel.classList.remove('text-gray-400');
     dom.engineStatusLabel.classList.add('text-accentGreen');
     dom.enginePanel.classList.remove('hidden');
+    syncAnalysisPanelsVisibility();
     dom.evalBarContainer.classList.remove('hidden');
     dom.boardStage.classList.add('has-eval-bar');
     updateEvalBarOrientation();
@@ -1273,15 +1389,13 @@ dom.resetStatsBtn.addEventListener('click', () => {
 
 window.addEventListener('keydown', (e) => {
   if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) return;
-  if (state.pendingPromotion) {
-    if (e.key === 'Escape') {
+  if (e.key === 'Escape') {
+    if (closeTopOverlay()) {
       e.preventDefault();
-      cancelPendingPromotion(true);
     }
     return;
   }
-  if (!dom.statsModal.classList.contains('hidden')) {
-    if (e.key === 'Escape') closeStatsModal();
+  if (state.pendingPromotion || !dom.statsModal.classList.contains('hidden') || isPuzzleDrawerOpen()) {
     return;
   }
   if (e.key === 'ArrowRight') { e.preventDefault(); dom.btnNext.click(); }
