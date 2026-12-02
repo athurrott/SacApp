@@ -27,8 +27,6 @@ import {
 // =========================================================================
 // 1. APPLICATION STATE & DOM REFERENCES
 // =========================================================================
-const MANAGE_PACKS_OPTION_VALUE = '__manage_packs__';
-
 const state = {
   packs: [],
   catalogPacks: [],
@@ -67,7 +65,10 @@ const dom = {
   collectionTitleDisplay: document.getElementById('collection-title-display'),
   collectionSubtitleDisplay: document.getElementById('collection-subtitle-display'),
   packSelectorWrap: document.getElementById('pack-selector-wrap'),
-  packSelector: document.getElementById('pack-selector'),
+  packSelectorBtn: document.getElementById('pack-selector-btn'),
+  packSelectorLabel: document.getElementById('pack-selector-label'),
+  packSelectorChevron: document.getElementById('pack-selector-chevron'),
+  packSelectorMenu: document.getElementById('pack-selector-menu'),
   boardStage: document.getElementById('board-stage'),
   solvingActions: document.getElementById('solving-actions'),
   analysisActions: document.getElementById('analysis-actions'),
@@ -492,7 +493,7 @@ async function loadPack(packId) {
   dom.collectionSubtitleDisplay.textContent = description;
   dom.statsPackName.textContent = title;
   document.title = title;
-  dom.packSelector.value = packMeta.id;
+  populatePackSelector();
 
   resetFilterButtons();
   updateStatsDisplay();
@@ -1066,22 +1067,86 @@ function updateStatsDisplay() {
   dom.modalRedCount.textContent = `(${stats.red})`;
 }
 
+function isPackMenuOpen() {
+  return Boolean(dom.packSelectorMenu && !dom.packSelectorMenu.classList.contains('hidden'));
+}
+
+function openPackMenu() {
+  if (!dom.packSelectorMenu) return;
+  closePuzzleDrawer();
+  populatePackSelector();
+  dom.packSelectorMenu.classList.remove('hidden');
+  dom.packSelectorBtn?.setAttribute('aria-expanded', 'true');
+  dom.packSelectorChevron?.classList.add('rotate-180');
+}
+
+function closePackMenu() {
+  if (!dom.packSelectorMenu) return;
+  dom.packSelectorMenu.classList.add('hidden');
+  dom.packSelectorBtn?.setAttribute('aria-expanded', 'false');
+  dom.packSelectorChevron?.classList.remove('rotate-180');
+}
+
 function populatePackSelector() {
-  dom.packSelector.innerHTML = '';
-  state.packs.forEach(pack => {
-    const opt = document.createElement('option');
-    opt.value = pack.id;
-    opt.textContent = pack.title;
-    dom.packSelector.appendChild(opt);
-  });
+  const activePack = state.packs.find(p => p.id === state.currentPackId) || state.packs[0] || null;
+  if (dom.packSelectorLabel) {
+    dom.packSelectorLabel.textContent = activePack ? activePack.title : 'Select Pack';
+  }
 
-  const manageOpt = document.createElement('option');
-  manageOpt.value = MANAGE_PACKS_OPTION_VALUE;
-  manageOpt.textContent = '＋ Manage / Install Packs…';
-  dom.packSelector.appendChild(manageOpt);
+  if (dom.packSelectorMenu) {
+    dom.packSelectorMenu.innerHTML = '';
 
-  if (state.currentPackId && state.packs.some(p => p.id === state.currentPackId)) {
-    dom.packSelector.value = state.currentPackId;
+    const listWrap = document.createElement('div');
+    listWrap.className = 'max-h-[55dvh] overflow-y-auto overscroll-contain';
+
+    state.packs.forEach(pack => {
+      const isSelected = pack.id === state.currentPackId;
+      const item = document.createElement('button');
+      item.type = 'button';
+      item.setAttribute('role', 'option');
+      item.setAttribute('aria-selected', String(isSelected));
+      item.className = `w-full min-h-[42px] px-3.5 py-2 text-left text-xs sm:text-sm flex items-center justify-between gap-2 transition cursor-pointer ${
+        isSelected
+          ? 'bg-[#2b3540] text-white font-semibold'
+          : 'text-gray-200 hover:bg-panelHover font-medium'
+      }`;
+
+      const textSpan = document.createElement('span');
+      textSpan.className = 'truncate';
+      textSpan.textContent = pack.title;
+      item.appendChild(textSpan);
+
+      if (isSelected) {
+        const check = document.createElement('span');
+        check.className = 'text-accentBlue font-bold shrink-0';
+        check.textContent = '✓';
+        item.appendChild(check);
+      }
+
+      item.addEventListener('click', () => {
+        closePackMenu();
+        if (pack.id !== state.currentPackId) {
+          loadPack(pack.id);
+        }
+      });
+      listWrap.appendChild(item);
+    });
+
+    dom.packSelectorMenu.appendChild(listWrap);
+
+    const divider = document.createElement('div');
+    divider.className = 'border-t border-borderSubtle my-1';
+    dom.packSelectorMenu.appendChild(divider);
+
+    const manageBtn = document.createElement('button');
+    manageBtn.type = 'button';
+    manageBtn.className = 'w-full min-h-[42px] px-3.5 py-2 text-left text-xs sm:text-sm font-semibold text-sky-300 hover:bg-panelHover flex items-center gap-2 transition cursor-pointer';
+    manageBtn.innerHTML = '<span>📦</span><span>Manage / Install Packs…</span>';
+    manageBtn.addEventListener('click', () => {
+      closePackMenu();
+      openPacksModal();
+    });
+    dom.packSelectorMenu.appendChild(manageBtn);
   }
 
   const showSelector = true;
@@ -1141,6 +1206,10 @@ function closePuzzleDrawer() {
 function closeTopOverlay() {
   if (state.pendingPromotion) {
     cancelPendingPromotion(true);
+    return true;
+  }
+  if (isPackMenuOpen()) {
+    closePackMenu();
     return true;
   }
   if (dom.packsModal && !dom.packsModal.classList.contains('hidden')) {
@@ -1265,13 +1334,16 @@ function renderBrowserList() {
 // =========================================================================
 // 5. EVENT LISTENERS & INITIALIZATION
 // =========================================================================
-dom.packSelector.addEventListener('change', (e) => {
-  if (e.target.value === MANAGE_PACKS_OPTION_VALUE) {
-    dom.packSelector.value = state.currentPackId || '';
-    openPacksModal();
-    return;
+dom.packSelectorBtn?.addEventListener('click', (e) => {
+  e.stopPropagation();
+  if (isPackMenuOpen()) closePackMenu();
+  else openPackMenu();
+});
+
+document.addEventListener('click', (e) => {
+  if (isPackMenuOpen() && dom.packSelectorWrap && !dom.packSelectorWrap.contains(e.target)) {
+    closePackMenu();
   }
-  loadPack(e.target.value);
 });
 
 dom.promotionOverlay.addEventListener('click', (e) => {
@@ -1726,6 +1798,7 @@ window.addEventListener('keydown', (e) => {
   }
   if (
     state.pendingPromotion ||
+    isPackMenuOpen() ||
     (dom.packsModal && !dom.packsModal.classList.contains('hidden')) ||
     !dom.statsModal.classList.contains('hidden') ||
     isPuzzleDrawerOpen()

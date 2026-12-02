@@ -31,10 +31,15 @@
 
       <!-- Right: Pack Selector, Pack Manager, Compact Stats, Mobile Puzzle Drawer & Stats Modal -->
       <div id="header-right-wrap" class="flex items-center justify-end gap-1.5 sm:gap-2.5 shrink-0 min-w-0">
-        <div id="pack-selector-wrap" class="flex items-center min-w-0 flex-1 sm:flex-initial">
-          <label for="pack-selector" class="sr-only">Select Puzzle Pack</label>
-          <select id="pack-selector" class="w-full sm:w-auto sm:max-w-[215px] md:max-w-[260px] truncate bg-panelBg hover:bg-panelHover text-gray-200 text-xs font-medium rounded-md border border-borderSubtle pl-2 pr-6 sm:px-2.5 py-1.5 sm:py-1 focus:outline-none focus:ring-2 focus:ring-accentBlue transition cursor-pointer" title="Select Curated Puzzle Pack">
-          </select>
+        <div id="pack-selector-wrap" class="relative flex items-center min-w-0 flex-1 sm:flex-initial">
+          <button id="pack-selector-btn" type="button" aria-haspopup="listbox" aria-expanded="false" class="w-full sm:w-auto sm:max-w-[230px] md:max-w-[270px] bg-panelBg hover:bg-panelHover text-gray-100 text-xs font-medium rounded-md border border-borderSubtle px-2.5 py-1.5 sm:py-1 focus:outline-none focus:ring-2 focus:ring-accentBlue transition cursor-pointer flex items-center justify-between gap-2 min-w-0" title="Select Curated Puzzle Pack">
+            <span id="pack-selector-label" class="truncate">Loading packs…</span>
+            <svg id="pack-selector-chevron" class="w-3.5 h-3.5 text-gray-400 shrink-0 transition-transform duration-150" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div id="pack-selector-menu" role="listbox" aria-label="Puzzle Packs" class="hidden fixed sm:absolute left-2 right-2 sm:left-auto sm:right-0 top-[48px] sm:top-full sm:mt-1.5 sm:w-72 z-50 bg-[#262421] border border-borderSubtle rounded-xl shadow-2xl overflow-hidden py-1">
+          </div>
         </div>
 
         <button id="open-packs-btn" type="button" class="hidden sm:flex items-center justify-center gap-1.5 px-2.5 py-1 rounded-md border border-borderSubtle bg-panelBg hover:bg-panelHover text-xs font-semibold text-gray-200 transition cursor-pointer shrink-0" title="Browse and Install Puzzle Packs" aria-label="Manage Puzzle Packs">

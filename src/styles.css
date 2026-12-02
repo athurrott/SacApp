@@ -8,6 +8,7 @@
 html, body {
   background-color: #161512;
   color: #bababa;
+  color-scheme: dark;
   font-family: 'Inter', system-ui, sans-serif;
   overscroll-behavior: none;
   -webkit-tap-highlight-color: transparent;
