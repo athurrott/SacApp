@@ -10,12 +10,28 @@ import {
   loadLastPackId,
   saveLastPackId
 } from './stats.js?v=3';
+import {
+  listInstalledPacks,
+  fetchAvailableCatalog,
+  installPack,
+  uninstallPack,
+  loadInstalledPackData,
+  hasPackUpdate
+} from './packs.js?v=7';
 
 // =========================================================================
 // 1. APPLICATION STATE & DOM REFERENCES
 // =========================================================================
+const MANAGE_PACKS_OPTION_VALUE = '__manage_packs__';
+
 const state = {
   packs: [],
+  catalogPacks: [],
+  catalogRemoteAvailable: false,
+  catalogChecked: false,
+  catalogLoading: false,
+  catalogError: null,
+  installingPackIds: new Set(),
   currentPackId: null,
   currentPackPlayer: '',
   puzzles: [],
@@ -123,6 +139,18 @@ const dom = {
   modalYellowCount: document.getElementById('modal-yellow-count'),
   modalRedPct: document.getElementById('modal-red-pct'),
   modalRedCount: document.getElementById('modal-red-count'),
+  // Pack Manager Modal
+  openPacksBtn: document.getElementById('open-packs-btn'),
+  drawerPacksBtn: document.getElementById('drawer-packs-btn'),
+  packsModal: document.getElementById('packs-modal'),
+  closePacksBtn: document.getElementById('close-packs-btn'),
+  closePacksFooterBtn: document.getElementById('close-packs-footer-btn'),
+  packsModalStatus: document.getElementById('packs-modal-status'),
+  packsSummaryPill: document.getElementById('packs-summary-pill'),
+  refreshPacksBtn: document.getElementById('refresh-packs-btn'),
+  refreshPacksIcon: document.getElementById('refresh-packs-icon'),
+  refreshPacksLabel: document.getElementById('refresh-packs-label'),
+  packsCatalogList: document.getElementById('packs-catalog-list'),
 };
 
 // =========================================================================
@@ -415,9 +443,7 @@ async function loadPack(packId) {
 
   let data;
   try {
-    const resp = await fetch(packMeta.file, { cache: 'no-store' });
-    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-    data = await resp.json();
+    data = await loadInstalledPackData(packMeta);
   } catch (err) {
     console.error(`Failed to load puzzle pack "${packMeta.file}":`, err);
     setFeedback(
@@ -425,7 +451,7 @@ async function loadPack(packId) {
       '⚠️',
       `Could not load ${packMeta.file}`,
       err?.message
-        ? `${err.message} — try refreshing the page or serving SacApp via a local web server.`
+        ? `${err.message} — try refreshing the page or checking your connection.`
         : 'Serve SacApp via a local web server (e.g. "python -m http.server") instead of opening index.html directly.'
     );
     return;
@@ -1043,18 +1069,28 @@ function populatePackSelector() {
     opt.textContent = pack.title;
     dom.packSelector.appendChild(opt);
   });
-  const hasMultiplePacks = state.packs.length > 1;
-  dom.packSelectorWrap.classList.toggle('hidden', !hasMultiplePacks);
+
+  const manageOpt = document.createElement('option');
+  manageOpt.value = MANAGE_PACKS_OPTION_VALUE;
+  manageOpt.textContent = '＋ Manage / Install Packs…';
+  dom.packSelector.appendChild(manageOpt);
+
+  if (state.currentPackId && state.packs.some(p => p.id === state.currentPackId)) {
+    dom.packSelector.value = state.currentPackId;
+  }
+
+  const showSelector = true;
+  dom.packSelectorWrap.classList.toggle('hidden', !showSelector);
   // Avoid duplicate pack title on narrow screens so the pack selector gets full room
-  dom.collectionTitleDisplay.classList.toggle('hidden', hasMultiplePacks);
-  dom.collectionTitleDisplay.classList.toggle('sm:block', hasMultiplePacks);
-  dom.headerBrandWrap.classList.toggle('flex-1', !hasMultiplePacks);
-  dom.headerBrandWrap.classList.toggle('shrink-0', hasMultiplePacks);
-  dom.headerBrandWrap.classList.toggle('sm:flex-1', hasMultiplePacks);
-  dom.headerRightWrap.classList.toggle('flex-1', hasMultiplePacks);
-  dom.headerRightWrap.classList.toggle('sm:flex-initial', hasMultiplePacks);
-  dom.headerRightWrap.classList.toggle('shrink-0', !hasMultiplePacks);
-  dom.headerRightWrap.classList.toggle('sm:shrink-0', hasMultiplePacks);
+  dom.collectionTitleDisplay.classList.toggle('hidden', showSelector);
+  dom.collectionTitleDisplay.classList.toggle('sm:block', showSelector);
+  dom.headerBrandWrap.classList.toggle('flex-1', !showSelector);
+  dom.headerBrandWrap.classList.toggle('shrink-0', showSelector);
+  dom.headerBrandWrap.classList.toggle('sm:flex-1', showSelector);
+  dom.headerRightWrap.classList.toggle('flex-1', showSelector);
+  dom.headerRightWrap.classList.toggle('sm:flex-initial', showSelector);
+  dom.headerRightWrap.classList.toggle('shrink-0', !showSelector);
+  dom.headerRightWrap.classList.toggle('sm:shrink-0', showSelector);
 }
 
 const splitLayoutQuery = window.matchMedia('(min-width: 1024px), (orientation: landscape) and (min-width: 720px)');
@@ -1100,6 +1136,10 @@ function closePuzzleDrawer() {
 function closeTopOverlay() {
   if (state.pendingPromotion) {
     cancelPendingPromotion(true);
+    return true;
+  }
+  if (dom.packsModal && !dom.packsModal.classList.contains('hidden')) {
+    closePacksModal();
     return true;
   }
   if (!dom.statsModal.classList.contains('hidden')) {
@@ -1221,6 +1261,11 @@ function renderBrowserList() {
 // 5. EVENT LISTENERS & INITIALIZATION
 // =========================================================================
 dom.packSelector.addEventListener('change', (e) => {
+  if (e.target.value === MANAGE_PACKS_OPTION_VALUE) {
+    dom.packSelector.value = state.currentPackId || '';
+    openPacksModal();
+    return;
+  }
   loadPack(e.target.value);
 });
 
@@ -1411,6 +1456,279 @@ dom.resetStatsBtn.addEventListener('click', () => {
   closeStatsModal();
 });
 
+// =========================================================================
+// 6. PUZZLE PACK MANAGER MODAL (CATALOG, INSTALL, UPDATE, REMOVE)
+// =========================================================================
+function openPacksModal() {
+  if (!dom.packsModal) return;
+  closePuzzleDrawer();
+  dom.packsModal.classList.remove('hidden');
+  renderPacksCatalog();
+  refreshPackCatalog();
+}
+
+function closePacksModal() {
+  if (!dom.packsModal) return;
+  dom.packsModal.classList.add('hidden');
+}
+
+async function refreshPackCatalog() {
+  if (state.catalogLoading) return;
+  state.catalogLoading = true;
+  if (dom.refreshPacksBtn) dom.refreshPacksBtn.disabled = true;
+  if (dom.refreshPacksIcon) dom.refreshPacksIcon.classList.add('animate-spin');
+  if (dom.refreshPacksLabel) dom.refreshPacksLabel.textContent = 'Checking…';
+  if (dom.packsModalStatus) dom.packsModalStatus.textContent = 'Checking GitHub for available puzzle packs…';
+
+  try {
+    const result = await fetchAvailableCatalog();
+    state.catalogPacks = result.packs;
+    state.catalogRemoteAvailable = result.remoteAvailable;
+    state.catalogError = result.error;
+    state.catalogChecked = true;
+
+    const installedIds = new Set(state.packs.map(p => p.id));
+    const newCount = state.catalogPacks.filter(p => !installedIds.has(p.id)).length;
+    const totalCount = state.catalogPacks.length;
+
+    if (result.remoteAvailable) {
+      dom.packsModalStatus.textContent = newCount > 0
+        ? `Checked GitHub • ${totalCount} pack${totalCount === 1 ? '' : 's'} (${newCount} new available)`
+        : `Checked GitHub • All ${totalCount} available pack${totalCount === 1 ? '' : 's'} shown`;
+    } else if (result.localAvailable) {
+      dom.packsModalStatus.textContent = `Offline (${result.error || 'GitHub unreachable'}) • Showing local packs`;
+    } else {
+      dom.packsModalStatus.textContent = result.error || 'Could not reach puzzle pack catalog';
+    }
+  } catch (err) {
+    state.catalogError = err?.message || 'Failed to check catalog';
+    if (dom.packsModalStatus) {
+      dom.packsModalStatus.textContent = `Error checking catalog: ${state.catalogError}`;
+    }
+  } finally {
+    state.catalogLoading = false;
+    if (dom.refreshPacksBtn) dom.refreshPacksBtn.disabled = false;
+    if (dom.refreshPacksIcon) dom.refreshPacksIcon.classList.remove('animate-spin');
+    if (dom.refreshPacksLabel) dom.refreshPacksLabel.textContent = 'Check for Packs';
+    renderPacksCatalog();
+  }
+}
+
+async function handleInstallPack(entry, isUpdate = false) {
+  if (state.installingPackIds.has(entry.id)) return;
+  state.installingPackIds.add(entry.id);
+  renderPacksCatalog();
+
+  try {
+    const savedRecord = await installPack(entry);
+    state.packs = await listInstalledPacks();
+    populatePackSelector();
+    if (dom.packsModalStatus) {
+      dom.packsModalStatus.textContent = isUpdate
+        ? `Updated "${savedRecord.title}" (${savedRecord.count} puzzles)`
+        : `Installed "${savedRecord.title}" (${savedRecord.count} puzzles)`;
+    }
+    if (isUpdate && state.currentPackId === savedRecord.id) {
+      await loadPack(savedRecord.id);
+    } else if (!state.currentPackId) {
+      await loadPack(savedRecord.id);
+    }
+  } catch (err) {
+    console.error(`Failed to install pack "${entry.id}":`, err);
+    if (dom.packsModalStatus) {
+      dom.packsModalStatus.textContent = `Failed to install ${entry.title}: ${err?.message || 'Network error'}`;
+    }
+  } finally {
+    state.installingPackIds.delete(entry.id);
+    renderPacksCatalog();
+  }
+}
+
+async function handleUninstallPack(entry) {
+  if (state.packs.length <= 1) return;
+  if (!window.confirm(`Remove "${entry.title}" from this device? Your solve statistics will be kept if you reinstall it later.`)) {
+    return;
+  }
+  await uninstallPack(entry.id);
+  state.packs = await listInstalledPacks();
+  populatePackSelector();
+
+  if (state.currentPackId === entry.id && state.packs.length > 0) {
+    await loadPack(state.packs[0].id);
+  }
+  if (dom.packsModalStatus) {
+    dom.packsModalStatus.textContent = `Removed "${entry.title}"`;
+  }
+  renderPacksCatalog();
+}
+
+function renderPacksCatalog() {
+  if (!dom.packsCatalogList) return;
+  dom.packsCatalogList.innerHTML = '';
+
+  const installedMap = new Map(state.packs.map(p => [p.id, p]));
+  const combinedMap = new Map();
+
+  // Include all catalog entries (GitHub + local)
+  for (const entry of state.catalogPacks) {
+    combinedMap.set(entry.id, entry);
+  }
+  // Ensure installed packs always appear even when offline
+  for (const inst of state.packs) {
+    if (!combinedMap.has(inst.id)) {
+      combinedMap.set(inst.id, {
+        ...inst,
+        hasLocal: inst.source === 'local',
+        hasRemote: inst.source === 'remote',
+      });
+    }
+  }
+
+  const items = Array.from(combinedMap.values());
+  const availableCount = items.filter(item => !installedMap.has(item.id)).length;
+  if (dom.packsSummaryPill) {
+    dom.packsSummaryPill.textContent = availableCount > 0
+      ? `${state.packs.length} installed • ${availableCount} available`
+      : `${state.packs.length} installed`;
+  }
+
+  if (items.length === 0) {
+    const empty = document.createElement('div');
+    empty.className = 'text-center py-8 px-4 rounded-xl border border-dashed border-borderSubtle bg-[#1a1815] text-xs text-gray-400';
+    empty.textContent = state.catalogLoading
+      ? 'Checking GitHub for available puzzle packs…'
+      : 'No puzzle packs found. Click "Check for Packs" to retry.';
+    dom.packsCatalogList.appendChild(empty);
+    return;
+  }
+
+  // Sort: Active first, then installed, then available to install
+  items.sort((a, b) => {
+    const aActive = a.id === state.currentPackId ? 0 : (installedMap.has(a.id) ? 1 : 2);
+    const bActive = b.id === state.currentPackId ? 0 : (installedMap.has(b.id) ? 1 : 2);
+    if (aActive !== bActive) return aActive - bActive;
+    return a.title.localeCompare(b.title);
+  });
+
+  for (const entry of items) {
+    const installedMeta = installedMap.get(entry.id) || null;
+    const isInstalled = Boolean(installedMeta);
+    const isActive = entry.id === state.currentPackId;
+    const isInstalling = state.installingPackIds.has(entry.id);
+    const updateReady = isInstalled && hasPackUpdate(installedMeta, entry);
+    const puzzleCount = typeof entry.count === 'number'
+      ? entry.count
+      : (typeof installedMeta?.count === 'number' ? installedMeta.count : null);
+
+    const card = document.createElement('div');
+    card.className = `rounded-xl border p-3 bg-[#1a1815] flex flex-col gap-2.5 ${
+      isActive ? 'border-accentBlue/70' : 'border-borderSubtle'
+    }`;
+
+    const topRow = document.createElement('div');
+    topRow.className = 'flex items-start justify-between gap-2';
+
+    const info = document.createElement('div');
+    info.className = 'min-w-0 flex-1';
+
+    const titleLine = document.createElement('div');
+    titleLine.className = 'flex flex-wrap items-center gap-1.5';
+
+    const titleEl = document.createElement('h4');
+    titleEl.className = 'text-xs sm:text-sm font-bold text-gray-100 leading-snug';
+    titleEl.textContent = entry.title;
+    titleLine.appendChild(titleEl);
+
+    const badge = document.createElement('span');
+    if (updateReady) {
+      badge.className = 'px-1.5 py-0.5 rounded text-[10px] font-bold uppercase tracking-wide bg-amber-500/20 text-amber-300 border border-amber-500/40';
+      badge.textContent = 'Update';
+    } else if (isActive) {
+      badge.className = 'px-1.5 py-0.5 rounded text-[10px] font-bold uppercase tracking-wide bg-accentBlue/20 text-sky-300 border border-accentBlue/40';
+      badge.textContent = 'Active';
+    } else if (isInstalled) {
+      badge.className = 'px-1.5 py-0.5 rounded text-[10px] font-bold uppercase tracking-wide bg-emerald-500/15 text-emerald-300 border border-emerald-500/35';
+      badge.textContent = 'Installed';
+    } else {
+      badge.className = 'px-1.5 py-0.5 rounded text-[10px] font-bold uppercase tracking-wide bg-[#262421] text-gray-400 border border-borderSubtle';
+      badge.textContent = 'Available';
+    }
+    titleLine.appendChild(badge);
+    info.appendChild(titleLine);
+
+    const metaParts = [];
+    if (puzzleCount !== null) metaParts.push(`${puzzleCount} puzzles`);
+    if (entry.description) metaParts.push(entry.description);
+    if (metaParts.length > 0) {
+      const descEl = document.createElement('p');
+      descEl.className = 'text-[11px] text-gray-400 mt-1 leading-snug';
+      descEl.textContent = metaParts.join(' • ');
+      info.appendChild(descEl);
+    }
+
+    topRow.appendChild(info);
+    card.appendChild(topRow);
+
+    const actions = document.createElement('div');
+    actions.className = 'flex items-center justify-end gap-1.5';
+
+    if (!isInstalled) {
+      const installBtn = document.createElement('button');
+      installBtn.type = 'button';
+      installBtn.disabled = isInstalling;
+      installBtn.className = 'px-3 py-1.5 rounded-lg bg-accentGreen hover:bg-green-500 text-gray-950 text-xs font-bold transition cursor-pointer disabled:opacity-50 disabled:cursor-wait';
+      installBtn.textContent = isInstalling ? 'Installing…' : 'Install';
+      installBtn.addEventListener('click', () => handleInstallPack(entry, false));
+      actions.appendChild(installBtn);
+    } else {
+      if (updateReady) {
+        const updateBtn = document.createElement('button');
+        updateBtn.type = 'button';
+        updateBtn.disabled = isInstalling;
+        updateBtn.className = 'px-2.5 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-gray-950 text-xs font-bold transition cursor-pointer disabled:opacity-50 disabled:cursor-wait';
+        updateBtn.textContent = isInstalling ? 'Updating…' : 'Update';
+        updateBtn.addEventListener('click', () => handleInstallPack(entry, true));
+        actions.appendChild(updateBtn);
+      }
+
+      if (!isActive) {
+        const openBtn = document.createElement('button');
+        openBtn.type = 'button';
+        openBtn.className = 'px-3 py-1.5 rounded-lg bg-accentBlue hover:bg-sky-500 text-white text-xs font-semibold transition cursor-pointer';
+        openBtn.textContent = 'Open';
+        openBtn.addEventListener('click', async () => {
+          await loadPack(entry.id);
+          closePacksModal();
+        });
+        actions.appendChild(openBtn);
+      }
+
+      const removeBtn = document.createElement('button');
+      removeBtn.type = 'button';
+      removeBtn.disabled = state.packs.length <= 1 || isInstalling;
+      removeBtn.className = 'px-2.5 py-1.5 rounded-lg bg-[#262421] hover:bg-red-950/60 text-gray-300 hover:text-red-300 border border-borderSubtle hover:border-red-500/40 text-xs font-semibold transition cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed';
+      removeBtn.textContent = 'Remove';
+      if (state.packs.length <= 1) {
+        removeBtn.title = 'At least one puzzle pack must remain installed';
+      }
+      removeBtn.addEventListener('click', () => handleUninstallPack(entry));
+      actions.appendChild(removeBtn);
+    }
+
+    card.appendChild(actions);
+    dom.packsCatalogList.appendChild(card);
+  }
+}
+
+dom.openPacksBtn?.addEventListener('click', openPacksModal);
+dom.drawerPacksBtn?.addEventListener('click', openPacksModal);
+dom.closePacksBtn?.addEventListener('click', closePacksModal);
+dom.closePacksFooterBtn?.addEventListener('click', closePacksModal);
+dom.refreshPacksBtn?.addEventListener('click', refreshPackCatalog);
+dom.packsModal?.addEventListener('click', (e) => {
+  if (e.target === dom.packsModal) closePacksModal();
+});
+
 window.addEventListener('keydown', (e) => {
   if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) return;
   if (e.key === 'Escape') {
@@ -1419,7 +1737,12 @@ window.addEventListener('keydown', (e) => {
     }
     return;
   }
-  if (state.pendingPromotion || !dom.statsModal.classList.contains('hidden') || isPuzzleDrawerOpen()) {
+  if (
+    state.pendingPromotion ||
+    (dom.packsModal && !dom.packsModal.classList.contains('hidden')) ||
+    !dom.statsModal.classList.contains('hidden') ||
+    isPuzzleDrawerOpen()
+  ) {
     return;
   }
   if (e.key === 'ArrowRight') { e.preventDefault(); dom.btnNext.click(); }
@@ -1431,23 +1754,30 @@ window.addEventListener('keydown', (e) => {
 
 // Bootstrap App
 async function init() {
-  let manifest;
   try {
-    const resp = await fetch('./packs/index.json', { cache: 'no-store' });
-    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-    manifest = await resp.json();
+    state.packs = await listInstalledPacks();
+
+    if (state.packs.length === 0) {
+      const catalog = await fetchAvailableCatalog();
+      state.catalogPacks = catalog.packs;
+      state.catalogRemoteAvailable = catalog.remoteAvailable;
+      state.catalogChecked = true;
+      if (catalog.packs.length > 0) {
+        await installPack(catalog.packs[0]);
+        state.packs = await listInstalledPacks();
+      }
+    }
   } catch (err) {
-    console.error('Failed to load packs/index.json:', err);
+    console.error('Failed to initialize puzzle packs:', err);
     setFeedback(
       'error',
       '⚠️',
       'Could not load puzzle packs',
-      'Serve SacApp via a local web server (e.g. "python -m http.server" or VS Code Live Server) instead of opening index.html directly.'
+      'Serve SacApp via a local web server (e.g. "python -m http.server") or open Puzzle Packs to install a pack.'
     );
     return;
   }
 
-  state.packs = manifest.packs || [];
   populatePackSelector();
 
   if (state.packs.length > 0) {
@@ -1455,7 +1785,7 @@ async function init() {
     const hasSavedPack = savedPackId && state.packs.some(p => p.id === savedPackId);
     await loadPack(hasSavedPack ? savedPackId : state.packs[0].id);
   } else {
-    setFeedback('info', '📭', 'No puzzle packs configured', 'Add a pack entry to packs/index.json.');
+    setFeedback('info', '📭', 'No puzzle packs installed', 'Open Packs to check GitHub and install a puzzle pack.');
   }
 }
 

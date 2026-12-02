@@ -1,5 +1,6 @@
 import argparse
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
 import json
 import math
 import os
@@ -876,6 +877,8 @@ def export_sacrifices(
                 "title": pack_title,
                 "description": pack_description,
                 "file": f"./{output_json.parent.name}/{output_json.name}",
+                "count": len(puzzles),
+                "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
             }
             existing_idx = next((i for i, p in enumerate(packs_list) if p.get("id") == pack_id), None)
             if existing_idx is not None:
