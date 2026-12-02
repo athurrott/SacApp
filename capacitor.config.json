@@ -1,0 +1,19 @@
+{
+  "appId": "com.athurrott.sacapp",
+  "appName": "SacApp",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#161512",
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#1e1c18",
+      "overlaysWebView": false
+    }
+  }
+}

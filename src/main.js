@@ -1,5 +1,6 @@
-import { Chess } from 'https://esm.sh/chess.js@1.0.0-beta.8';
-import { Chessground } from 'https://esm.sh/chessground@9.1.1';
+import './styles.css';
+import { Chess } from 'chess.js';
+import { Chessground } from 'chessground';
 import { ChessEngineController } from './engine.js';
 import {
   computePackStats,
@@ -9,7 +10,7 @@ import {
   clearPackProgress,
   loadLastPackId,
   saveLastPackId
-} from './stats.js?v=3';
+} from './stats.js';
 import {
   listInstalledPacks,
   fetchAvailableCatalog,
@@ -17,7 +18,11 @@ import {
   uninstallPack,
   loadInstalledPackData,
   hasPackUpdate
-} from './packs.js?v=7';
+} from './packs.js';
+import {
+  initNativeBridge,
+  copyTextToClipboard
+} from './native.js';
 
 // =========================================================================
 // 1. APPLICATION STATE & DOM REFERENCES
@@ -1328,25 +1333,7 @@ dom.btnCopyFen.addEventListener('click', async () => {
   const fen = getActiveFen();
   if (!fen) return;
 
-  let copied = false;
-  if (navigator.clipboard?.writeText) {
-    try {
-      await navigator.clipboard.writeText(fen);
-      copied = true;
-    } catch {}
-  }
-
-  if (!copied) {
-    const inp = document.createElement('input');
-    inp.value = fen;
-    document.body.appendChild(inp);
-    inp.select();
-    try {
-      copied = document.execCommand('copy');
-    } catch {}
-    document.body.removeChild(inp);
-  }
-
+  const copied = await copyTextToClipboard(fen);
   if (copied) {
     dom.copyFenLabel.textContent = 'Copied!';
     setTimeout(() => { dom.copyFenLabel.textContent = 'FEN'; }, 1500);
@@ -1754,6 +1741,8 @@ window.addEventListener('keydown', (e) => {
 
 // Bootstrap App
 async function init() {
+  initNativeBridge({ onBackButton: closeTopOverlay });
+
   try {
     state.packs = await listInstalledPacks();
 

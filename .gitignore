@@ -1,0 +1,23 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+
+# Local offline Stockfish binaries & Python cache
+stockfish-windows-*.exe
+scripts/__pycache__/
+*.pyc
+
+# Android / Gradle build outputs
+android/.gradle/
+android/app/build/
+android/build/
+android/captures/
+android/local.properties
+android/.idea/
+*.iml
+*.keystore
+*.jks
+
+# Editor & OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SacApp</string>
+    <string name="title_activity_main">SacApp</string>
+    <string name="package_name">com.athurrott.sacapp</string>
+    <string name="custom_url_scheme">com.athurrott.sacapp</string>
+</resources>

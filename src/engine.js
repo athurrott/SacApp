@@ -1,7 +1,7 @@
-import { Chess } from 'https://esm.sh/chess.js@1.0.0-beta.8';
+import { Chess } from 'chess.js';
 
 // =========================================================================
-// STOCKFISH WEB WORKER + BUILT-IN MINIMAX FALLBACK ENGINE
+// OFFLINE STOCKFISH WEB WORKER + BUILT-IN MINIMAX FALLBACK ENGINE
 // =========================================================================
 export class ChessEngineController {
   constructor(onUpdate) {
@@ -39,9 +39,39 @@ export class ChessEngineController {
     this.stop();
   }
 
+  async tryStartWorker(worker) {
+    await new Promise((resolve, reject) => {
+      const t = setTimeout(() => reject(new Error('timeout')), 4000);
+      worker.onmessage = (e) => {
+        if (typeof e.data === 'string' && e.data.includes('uciok')) {
+          clearTimeout(t);
+          resolve();
+        }
+      };
+      worker.onerror = (err) => {
+        clearTimeout(t);
+        reject(err);
+      };
+      worker.postMessage('uci');
+    });
+    this.worker = worker;
+    this.worker.onmessage = (e) => this.handleMessage(e.data);
+  }
+
   async initEngine() {
     if (this.worker || this.usingFallback) return;
+
+    // 1. Prefer bundled offline Stockfish worker (works offline in Web & Android APK)
+    try {
+      const localWorker = new Worker('./stockfish/stockfish.js');
+      await this.tryStartWorker(localWorker);
+      return;
+    } catch {
+      // Fall through to Blob-based fallback
+    }
+
     const urls = [
+      './stockfish/stockfish.js',
       'https://cdnjs.cloudflare.com/ajax/libs/stockfish.js/10.0.2/stockfish.js',
       'https://cdn.jsdelivr.net/npm/stockfish.js@10.0.2/stockfish.js'
     ];
@@ -52,19 +82,7 @@ export class ChessEngineController {
         const code = await resp.text();
         const blob = new Blob([code], { type: 'application/javascript' });
         const w = new Worker(URL.createObjectURL(blob));
-        await new Promise((resolve, reject) => {
-          const t = setTimeout(() => reject(new Error('timeout')), 3000);
-          w.onmessage = (e) => {
-            if (typeof e.data === 'string' && e.data.includes('uciok')) {
-              clearTimeout(t);
-              resolve();
-            }
-          };
-          w.onerror = reject;
-          w.postMessage('uci');
-        });
-        this.worker = w;
-        this.worker.onmessage = (e) => this.handleMessage(e.data);
+        await this.tryStartWorker(w);
         return;
       } catch {
         // Try next Stockfish source before falling back
@@ -114,7 +132,7 @@ export class ChessEngineController {
       }
 
       this.onUpdate({
-        engineName: 'Stockfish 10 WASM',
+        engineName: 'Stockfish 10',
         depth,
         evalScore,
         evalText,
@@ -138,7 +156,7 @@ export class ChessEngineController {
       const isMate = chess.isCheckmate();
       const winW = chess.turn() === 'b';
       this.onUpdate({
-        engineName: this.worker && !this.usingFallback ? 'Stockfish 10 WASM' : 'Built-in JS Engine',
+        engineName: this.worker && !this.usingFallback ? 'Stockfish 10' : 'Built-in JS Engine',
         depth: 0,
         evalScore: isMate ? (winW ? 10000 : -10000) : 0,
         evalText: isMate ? (winW ? 'M0' : '-M0') : '0.00',
