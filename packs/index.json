@@ -15,6 +15,22 @@
       "file": "./packs/tal_sacrifices_black.json",
       "count": 125,
       "updatedAt": "2026-12-01"
+    },
+    {
+      "id": "keres_sacrifices_white",
+      "title": "Paul Keres — White Sacrifices",
+      "description": "Find Keres's Sacrificial Blows & Multi-Move Combos",
+      "file": "./packs/keres_sacrifices_white.json",
+      "count": 129,
+      "updatedAt": "2026-12-04"
+    },
+    {
+      "id": "keres_sacrifices_black",
+      "title": "Paul Keres — Black Sacrifices",
+      "description": "Find Keres's Sacrificial Blows & Multi-Move Combos",
+      "file": "./packs/keres_sacrifices_black.json",
+      "count": 82,
+      "updatedAt": "2026-12-04"
     }
   ]
 }

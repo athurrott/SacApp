@@ -1,0 +1,3782 @@
+{
+  "id": "keres_sacrifices_black",
+  "title": "Paul Keres — Black Sacrifices",
+  "description": "Find Keres's Sacrificial Blows & Multi-Move Combos",
+  "puzzles": [
+    {
+      "id": "g1_p55",
+      "event": "EST m",
+      "site": "EST",
+      "year": "1935",
+      "round": "Round 3",
+      "eco": "D36",
+      "result": "0-1",
+      "white": "Friedemann, Gunnar",
+      "black": "Keres, Paul",
+      "fen": "r3r1k1/pp4pp/2pN4/4n1N1/3P4/4P3/PP4P1/5RK1 b - - 1 28",
+      "prevFen": "r3r1k1/pp4pp/2p5/4nNN1/3P4/4P3/PP4P1/5RK1 w - - 0 28",
+      "setupMove": [
+        "f5",
+        "d6"
+      ],
+      "setupMoveSan": "Nd6",
+      "turn": "b",
+      "moves": [
+        "Ng4",
+        "Nxe8",
+        "Rxe8",
+        "e4",
+        "h6"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +2.38 -> +2.38 | Engine top choice: Ng4",
+      "comments": [
+        "Eval: +2.38 -> +2.38 | Engine top choice: Ng4"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.38 -> +2.38 | Engine top choice: Ng4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "1. Friedemann, Gunnar — Keres, Paul (1935)"
+    },
+    {
+      "id": "g9_p65",
+      "event": "Muenchen ol",
+      "site": "Muenchen",
+      "year": "1936",
+      "round": "Round 16",
+      "eco": "A40",
+      "result": "0-1",
+      "white": "Stahlberg, Gideon",
+      "black": "Keres, Paul",
+      "fen": "6k1/3p2p1/1pb1pn2/6QP/3P4/8/q4PP1/2R3K1 b - - 0 33",
+      "prevFen": "6k1/3p2p1/1pb1pn2/6Q1/3P3P/8/q4PP1/2R3K1 w - - 1 33",
+      "setupMove": [
+        "h4",
+        "h5"
+      ],
+      "setupMoveSan": "h5",
+      "turn": "b",
+      "moves": [
+        "Qxf2+",
+        "Kxf2",
+        "Ne4+",
+        "Ke3",
+        "Nxg5"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Qd5",
+            "eval": "+4.10"
+          },
+          {
+            "san": "Ne4",
+            "eval": "+3.75"
+          },
+          {
+            "san": "Qa5",
+            "eval": "+3.74"
+          }
+        ]
+      },
+      "comment": "Eval: +4.21 -> +4.21 | Engine top choice: Qxf2+",
+      "comments": [
+        "Eval: +4.21 -> +4.21 | Engine top choice: Qxf2+"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.21 -> +4.21 | Engine top choice: Qxf2+"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "2. Stahlberg, Gideon — Keres, Paul (1936)"
+    },
+    {
+      "id": "g10_p59",
+      "event": "EST-ch m",
+      "site": "Parnu",
+      "year": "1936",
+      "round": "Round 1",
+      "eco": "A40",
+      "result": "0-1",
+      "white": "Schmidt, Paul Felix",
+      "black": "Keres, Paul",
+      "fen": "4n3/4k1pp/1n1ppp2/1b2P3/5PP1/B7/P1K4P/1R6 b - - 4 30",
+      "prevFen": "4n3/4k1pp/1n1ppp2/1b2P3/5PP1/B7/P1K4P/4R3 w - - 3 30",
+      "setupMove": [
+        "e1",
+        "b1"
+      ],
+      "setupMoveSan": "Rb1",
+      "turn": "b",
+      "moves": [
+        "Nc4"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.33 -> +1.33 | Engine top choice: Nc4",
+      "comments": [
+        "Eval: +1.33 -> +1.33 | Engine top choice: Nc4"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.33 -> +1.33 | Engine top choice: Nc4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "3. Schmidt, Paul Felix — Keres, Paul (1936)"
+    },
+    {
+      "id": "g12_p87",
+      "event": "Zandvoort",
+      "site": "Zandvoort",
+      "year": "1936",
+      "round": "Round 5",
+      "eco": "D31",
+      "result": "0-1",
+      "white": "Landau, Salo",
+      "black": "Keres, Paul",
+      "fen": "8/p3k2p/6p1/p7/2b1pP1P/2n1P3/5K2/2R5 b - - 1 44",
+      "prevFen": "8/p3k2p/6p1/p7/2b1pP1P/2n1P3/5K2/R7 w - - 0 44",
+      "setupMove": [
+        "a1",
+        "c1"
+      ],
+      "setupMoveSan": "Rc1",
+      "turn": "b",
+      "moves": [
+        "Kd6",
+        "Rxc3",
+        "Kc5"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +3.38 -> +3.38 | Engine top choice: Kd6",
+      "comments": [
+        "Eval: +3.38 -> +3.38 | Engine top choice: Kd6"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.38 -> +3.38 | Engine top choice: Kd6"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "4. Landau, Salo — Keres, Paul (1936)"
+    },
+    {
+      "id": "g15_p65",
+      "event": "Hastings3738",
+      "site": "Hastings",
+      "year": "1937",
+      "round": "Round 4",
+      "eco": "E14",
+      "result": "0-1",
+      "white": "Fairhurst, William Albert",
+      "black": "Keres, Paul",
+      "fen": "4r3/p1p5/1pR2pk1/3p4/3Pr1q1/P3P1P1/1PK3QP/2B5 b - - 10 33",
+      "prevFen": "4r3/p1p5/1pR2pk1/3p4/3Pr1q1/P3P1P1/1P4QP/2BK4 w - - 9 33",
+      "setupMove": [
+        "d1",
+        "c2"
+      ],
+      "setupMoveSan": "Kc2",
+      "turn": "b",
+      "moves": [
+        "Rxd4",
+        "exd4",
+        "Re2+",
+        "Qxe2",
+        "Qxe2+"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Qd7",
+            "eval": "+2.88"
+          },
+          {
+            "san": "R8e6",
+            "eval": "+2.18"
+          }
+        ]
+      },
+      "comment": "Eval: +3.07 -> +3.07 | Engine top choice: Rxd4",
+      "comments": [
+        "Eval: +3.07 -> +3.07 | Engine top choice: Rxd4"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.07 -> +3.07 | Engine top choice: Rxd4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "5. Fairhurst, William Albert — Keres, Paul (1937)"
+    },
+    {
+      "id": "g17_p109",
+      "event": "Kemeri",
+      "site": "Kemeri",
+      "year": "1937",
+      "round": "",
+      "eco": "C87",
+      "result": "0-1",
+      "white": "Steiner, Endre",
+      "black": "Keres, Paul",
+      "fen": "6k1/7p/2p5/1pN2p1P/pP1P4/P3npP1/7K/4R3 b - - 0 55",
+      "prevFen": "6k1/7p/2p5/1pN2p1P/pP1P4/P3npP1/4R2K/4q3 w - - 0 55",
+      "setupMove": [
+        "e2",
+        "e1"
+      ],
+      "setupMoveSan": "Rxe1",
+      "turn": "b",
+      "moves": [
+        "f2",
+        "Rc1",
+        "f1=Q",
+        "Rxf1",
+        "Nxf1+"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +3.06 -> +3.06 | Engine top choice: f2",
+      "comments": [
+        "Eval: +3.06 -> +3.06 | Engine top choice: f2"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.06 -> +3.06 | Engine top choice: f2"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "6. Steiner, Endre — Keres, Paul (1937)"
+    },
+    {
+      "id": "g21_p35",
+      "event": "Ostende",
+      "site": "Ostende",
+      "year": "1937",
+      "round": "Round 7",
+      "eco": "E60",
+      "result": "0-1",
+      "white": "Dunkelblum, Arthur",
+      "black": "Keres, Paul",
+      "fen": "r2B2k1/p3ppbp/4q1p1/N1Pn4/p7/2N1P3/PP1Q1PPP/R4bK1 b - - 1 18",
+      "prevFen": "r2B2k1/p3ppbp/4q1p1/N1Pn4/p7/4P3/PP1Q1PPP/RN3bK1 w - - 0 18",
+      "setupMove": [
+        "b1",
+        "c3"
+      ],
+      "setupMoveSan": "Nc3",
+      "turn": "b",
+      "moves": [
+        "Bxg2",
+        "Kxg2",
+        "Rxd8",
+        "Kh1",
+        "a3"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +4.97 -> +4.97 | Engine top choice: Bxg2",
+      "comments": [
+        "Eval: +4.97 -> +4.97 | Engine top choice: Bxg2"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.97 -> +4.97 | Engine top choice: Bxg2"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "7. Dunkelblum, Arthur — Keres, Paul (1937)"
+    },
+    {
+      "id": "g26_p93",
+      "event": "Prague",
+      "site": "Prague",
+      "year": "1937",
+      "round": "Round 7",
+      "eco": "E11",
+      "result": "0-1",
+      "white": "Trifunovic, Petar",
+      "black": "Keres, Paul",
+      "fen": "5nRR/4kp2/3p4/1pp2B1P/7r/np2P3/4KP2/8 b - - 1 47",
+      "prevFen": "5n1R/4kp2/3p4/1pp2B1P/7r/np2P3/4KP2/6R1 w - - 0 47",
+      "setupMove": [
+        "g1",
+        "g8"
+      ],
+      "setupMoveSan": "Rgg8",
+      "turn": "b",
+      "moves": [
+        "Kf6",
+        "Rxf8",
+        "Kxf5",
+        "Rxf7+",
+        "Ke6"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +4.03 -> +4.03 | Engine top choice: Kf6",
+      "comments": [
+        "Eval: +4.03 -> +4.03 | Engine top choice: Kf6"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.03 -> +4.03 | Engine top choice: Kf6"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "8. Trifunovic, Petar — Keres, Paul (1937)"
+    },
+    {
+      "id": "g30_p69",
+      "event": "Stockholm ol",
+      "site": "Stockholm",
+      "year": "1937",
+      "round": "Round 8",
+      "eco": "B05",
+      "result": "0-1",
+      "white": "Aitken, James",
+      "black": "Keres, Paul",
+      "fen": "5rk1/3n1p1p/2p1p1pP/1nPpP1QP/1q1P4/pr3B2/4NPKB/3R4 b - - 2 35",
+      "prevFen": "5rk1/3n1p1p/2p1p1pP/1nPpP2P/1q1P4/pr3B2/4NPKB/2QR4 w - - 1 35",
+      "setupMove": [
+        "c1",
+        "g5"
+      ],
+      "setupMoveSan": "Qg5",
+      "turn": "b",
+      "moves": [
+        "Rxf3",
+        "Qe7",
+        "Qb3",
+        "Rg1",
+        "Rf5",
+        "Bf4",
+        "Rxh5",
+        "Ng3",
+        "Nxd4",
+        "Nxh5",
+        "Qf3+",
+        "Kf1",
+        "a2",
+        "Rxg6+",
+        "hxg6"
+      ],
+      "sacrificeType": "mixed",
+      "sacrificeOffsets": [
+        0,
+        2,
+        4,
+        8,
+        12
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Qa5",
+            "eval": "+3.39"
+          }
+        ],
+        "2": [
+          {
+            "san": "Qb2",
+            "eval": "+7.20"
+          },
+          {
+            "san": "Rf5",
+            "eval": "+5.72"
+          },
+          {
+            "san": "Qa4",
+            "eval": "+5.25"
+          }
+        ],
+        "4": [
+          {
+            "san": "Qc2",
+            "eval": "+7.26"
+          },
+          {
+            "san": "Qd3",
+            "eval": "+7.25"
+          },
+          {
+            "san": "Rh3",
+            "eval": "+7.12"
+          }
+        ],
+        "6": [
+          {
+            "san": "Qb2",
+            "eval": "+7.76"
+          },
+          {
+            "san": "Qd3",
+            "eval": "+7.60"
+          },
+          {
+            "san": "Qc4",
+            "eval": "+7.38"
+          },
+          {
+            "san": "Qc2",
+            "eval": "+6.73"
+          }
+        ],
+        "12": [
+          {
+            "san": "Qd1+",
+            "eval": "+20.66"
+          },
+          {
+            "san": "Qe2+",
+            "eval": "+18.31"
+          },
+          {
+            "san": "Qd3+",
+            "eval": "+15.31"
+          }
+        ],
+        "14": [
+          {
+            "san": "Kh8",
+            "eval": "+12.56"
+          }
+        ]
+      },
+      "comment": "Eval: +4.61 -> +4.61 | Engine top choice: Rxf3 • Eval: +7.20 -> +6.33 | Engine top choice: Qb2 • Eval: +7.26 -> +7.03 | Engine top choice: Qc2 • Eval: +8.05 -> +8.05 | Engine top choice: Nxd4 • Eval: +30.63 -> +30.63 | Engine top choice: a2",
+      "comments": [
+        "Eval: +4.61 -> +4.61 | Engine top choice: Rxf3",
+        "Eval: +7.20 -> +6.33 | Engine top choice: Qb2",
+        "Eval: +7.26 -> +7.03 | Engine top choice: Qc2",
+        "Eval: +8.05 -> +8.05 | Engine top choice: Nxd4",
+        "Eval: +30.63 -> +30.63 | Engine top choice: a2"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.61 -> +4.61 | Engine top choice: Rxf3",
+        "2": "Eval: +7.20 -> +6.33 | Engine top choice: Qb2",
+        "4": "Eval: +7.26 -> +7.03 | Engine top choice: Qc2",
+        "8": "Eval: +8.05 -> +8.05 | Engine top choice: Nxd4",
+        "12": "Eval: +30.63 -> +30.63 | Engine top choice: a2"
+      },
+      "sourcePuzzlesCount": 5,
+      "title": "9. Aitken, James — Keres, Paul (1937) [5-Part Combo]"
+    },
+    {
+      "id": "g34_p43",
+      "event": "Gothenburg m",
+      "site": "Gothenburg",
+      "year": "1938",
+      "round": "Round 6",
+      "eco": "E11",
+      "result": "0-1",
+      "white": "Stahlberg, Gideon",
+      "black": "Keres, Paul",
+      "fen": "3rr1k1/pq3ppp/1p6/2p3n1/6Q1/4P1P1/PP1N1P1P/2RR2K1 b - - 7 22",
+      "prevFen": "3rr1k1/pq3ppp/1p6/2p3n1/Q7/4P1P1/PP1N1P1P/2RR2K1 w - - 6 22",
+      "setupMove": [
+        "a4",
+        "g4"
+      ],
+      "setupMoveSan": "Qg4",
+      "turn": "b",
+      "moves": [
+        "Rxd2"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Rd5",
+            "eval": "+0.69"
+          }
+        ]
+      },
+      "comment": "Eval: +1.27 -> +1.27 | Engine top choice: Rxd2",
+      "comments": [
+        "Eval: +1.27 -> +1.27 | Engine top choice: Rxd2"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.27 -> +1.27 | Engine top choice: Rxd2"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "10. Stahlberg, Gideon — Keres, Paul (1938)"
+    },
+    {
+      "id": "g35_p61",
+      "event": "AVRO",
+      "site": "Holland",
+      "year": "1938",
+      "round": "",
+      "eco": "C86",
+      "result": "0-1",
+      "white": "Fine, Reuben",
+      "black": "Keres, Paul",
+      "fen": "5k2/2p1b1pp/8/2nN1p2/8/1p3P2/4RPKP/8 b - - 1 31",
+      "prevFen": "5k2/2p1b1pp/8/2n2p2/1N6/1p3P2/4RPKP/8 w - - 0 31",
+      "setupMove": [
+        "b4",
+        "d5"
+      ],
+      "setupMoveSan": "Nd5",
+      "turn": "b",
+      "moves": [
+        "Nd3",
+        "Rd2",
+        "b2"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0,
+        2
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Bd6",
+            "eval": "+1.84"
+          }
+        ]
+      },
+      "comment": "Eval: +2.22 -> +2.22 | Engine top choice: Nd3 • Eval: +3.58 -> +3.58 | Engine top choice: b2",
+      "comments": [
+        "Eval: +2.22 -> +2.22 | Engine top choice: Nd3",
+        "Eval: +3.58 -> +3.58 | Engine top choice: b2"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.22 -> +2.22 | Engine top choice: Nd3",
+        "2": "Eval: +3.58 -> +3.58 | Engine top choice: b2"
+      },
+      "sourcePuzzlesCount": 2,
+      "title": "11. Fine, Reuben — Keres, Paul (1938) [2-Part Combo]"
+    },
+    {
+      "id": "g35_p73",
+      "event": "AVRO",
+      "site": "Holland",
+      "year": "1938",
+      "round": "",
+      "eco": "C86",
+      "result": "0-1",
+      "white": "Fine, Reuben",
+      "black": "Keres, Paul",
+      "fen": "5k2/6pp/8/5p2/2p5/3nNP2/1p2Kb1P/1R6 b - - 1 37",
+      "prevFen": "5k2/6pp/8/3N1p2/2p5/3n1P2/1p2Kb1P/1R6 w - - 0 37",
+      "setupMove": [
+        "d5",
+        "e3"
+      ],
+      "setupMoveSan": "Ne3",
+      "turn": "b",
+      "moves": [
+        "c3",
+        "Nc2",
+        "Ne1"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0,
+        2
+      ],
+      "altMoves": {},
+      "comment": "Eval: +3.03 -> +3.03 | Engine top choice: c3 • Eval: +3.33 -> +3.33 | Engine top choice: Ne1",
+      "comments": [
+        "Eval: +3.03 -> +3.03 | Engine top choice: c3",
+        "Eval: +3.33 -> +3.33 | Engine top choice: Ne1"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.03 -> +3.03 | Engine top choice: c3",
+        "2": "Eval: +3.33 -> +3.33 | Engine top choice: Ne1"
+      },
+      "sourcePuzzlesCount": 2,
+      "title": "12. Fine, Reuben — Keres, Paul (1938) [2-Part Combo]"
+    },
+    {
+      "id": "g43_p61",
+      "event": "Buenos Aires ol f-A",
+      "site": "Buenos Aires",
+      "year": "1939",
+      "round": "Round 5",
+      "eco": "E39",
+      "result": "0-1",
+      "white": "Enevoldsen, Jens",
+      "black": "Keres, Paul",
+      "fen": "2rr2k1/1b3pp1/p5q1/1p5n/1P2Pp2/P4P2/1Q2B1NP/3R1R1K b - - 1 31",
+      "prevFen": "2rr2k1/1b3pp1/p5q1/1p5n/1P2Pp2/P4P2/1Q2B2P/3RNR1K w - - 0 31",
+      "setupMove": [
+        "e1",
+        "g2"
+      ],
+      "setupMoveSan": "Ng2",
+      "turn": "b",
+      "moves": [
+        "Ng3+"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +2.51 -> +2.51 | Engine top choice: Ng3+",
+      "comments": [
+        "Eval: +2.51 -> +2.51 | Engine top choice: Ng3+"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.51 -> +2.51 | Engine top choice: Ng3+"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "13. Enevoldsen, Jens — Keres, Paul (1939)"
+    },
+    {
+      "id": "g49_p41",
+      "event": "Leningrad/Moscow",
+      "site": "Leningrad",
+      "year": "1939",
+      "round": "Round 9",
+      "eco": "C90",
+      "result": "0-1",
+      "white": "Levenfish, Grigory",
+      "black": "Keres, Paul",
+      "fen": "r2q1rk1/3n1pp1/p2B1b1p/2p5/Pp2P3/1P3P2/R1B2P1P/1Q2R1K1 b - - 0 21",
+      "prevFen": "r2q1rk1/3n1pp1/p2B1b1p/2p5/Pp2P3/1P3n2/R1B2PPP/1Q2R1K1 w - - 0 21",
+      "setupMove": [
+        "g2",
+        "f3"
+      ],
+      "setupMoveSan": "gxf3",
+      "turn": "b",
+      "moves": [
+        "Be5"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +4.05 -> +4.05 | Engine top choice: Be5",
+      "comments": [
+        "Eval: +4.05 -> +4.05 | Engine top choice: Be5"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.05 -> +4.05 | Engine top choice: Be5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "14. Levenfish, Grigory — Keres, Paul (1939)"
+    },
+    {
+      "id": "g54_p45",
+      "event": "NLD m 3940",
+      "site": "NLD",
+      "year": "1939",
+      "round": "Round 5",
+      "eco": "E32",
+      "result": "0-1",
+      "white": "Euwe, Max",
+      "black": "Keres, Paul",
+      "fen": "6k1/ppp2p2/4b2p/2p5/2P1n1p1/4PPB1/PP1r2PP/2R1K1N1 b - - 0 23",
+      "prevFen": "6k1/ppp2p2/4b2p/2p5/2P1n1p1/4P1B1/PP1r1PPP/2R1K1N1 w - - 4 23",
+      "setupMove": [
+        "f2",
+        "f3"
+      ],
+      "setupMoveSan": "f3",
+      "turn": "b",
+      "moves": [
+        "Rxg2",
+        "fxe4",
+        "Rxg1+"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.97 -> +1.97 | Engine top choice: Rxg2",
+      "comments": [
+        "Eval: +1.97 -> +1.97 | Engine top choice: Rxg2"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.97 -> +1.97 | Engine top choice: Rxg2"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "15. Euwe, Max — Keres, Paul (1939)"
+    },
+    {
+      "id": "g55_p61",
+      "event": "URS-ch12",
+      "site": "Moscow",
+      "year": "1940",
+      "round": "",
+      "eco": "D94",
+      "result": "0-1",
+      "white": "Lisitsin, Georgy",
+      "black": "Keres, Paul",
+      "fen": "6k1/3r1p1p/4b1p1/1P6/4B3/1q1p2P1/5P1P/1R3QK1 b - - 1 31",
+      "prevFen": "6k1/3r1p1p/4b1p1/1P6/4B3/1q1p2P1/5P1P/4RQK1 w - - 0 31",
+      "setupMove": [
+        "e1",
+        "b1"
+      ],
+      "setupMoveSan": "Rb1",
+      "turn": "b",
+      "moves": [
+        "d2",
+        "Bc6",
+        "Qxb1"
+      ],
+      "sacrificeType": "mixed",
+      "sacrificeOffsets": [
+        0,
+        2
+      ],
+      "altMoves": {
+        "2": [
+          {
+            "san": "d1=Q",
+            "eval": "+6.07"
+          },
+          {
+            "san": "d1=R",
+            "eval": "+5.75"
+          }
+        ]
+      },
+      "comment": "Eval: +4.94 -> +4.94 | Engine top choice: d2 • Eval: +7.66 -> +7.66 | Engine top choice: Qxb1",
+      "comments": [
+        "Eval: +4.94 -> +4.94 | Engine top choice: d2",
+        "Eval: +7.66 -> +7.66 | Engine top choice: Qxb1"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.94 -> +4.94 | Engine top choice: d2",
+        "2": "Eval: +7.66 -> +7.66 | Engine top choice: Qxb1"
+      },
+      "sourcePuzzlesCount": 2,
+      "title": "16. Lisitsin, Georgy — Keres, Paul (1940) [2-Part Combo]"
+    },
+    {
+      "id": "g60_p45",
+      "event": "NLD m 3940",
+      "site": "NLD",
+      "year": "1940",
+      "round": "Round 9",
+      "eco": "E19",
+      "result": "0-1",
+      "white": "Euwe, Max",
+      "black": "Keres, Paul",
+      "fen": "r2qr2k/pbp3pp/1p2Bb2/2p5/2P2P2/3R2P1/PP2Q1NP/5RK1 b - - 0 23",
+      "prevFen": "r2qr2k/pbp3pp/1p2Bb2/2p5/2P2P2/3p2P1/PP2Q1NP/3R1RK1 w - - 0 23",
+      "setupMove": [
+        "d1",
+        "d3"
+      ],
+      "setupMoveSan": "Rxd3",
+      "turn": "b",
+      "moves": [
+        "Qxd3",
+        "Qxd3",
+        "Bd4+",
+        "Rf2",
+        "Rxe6"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Bd4+",
+            "eval": "+2.27"
+          }
+        ]
+      },
+      "comment": "Eval: +2.32 -> +2.32 | Engine top choice: Qxd3",
+      "comments": [
+        "Eval: +2.32 -> +2.32 | Engine top choice: Qxd3"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.32 -> +2.32 | Engine top choice: Qxd3"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "17. Euwe, Max — Keres, Paul (1940)"
+    },
+    {
+      "id": "g62_p45",
+      "event": "Munich",
+      "site": "Munich",
+      "year": "1942",
+      "round": "Round 7",
+      "eco": "C11",
+      "result": "0-1",
+      "white": "Rohacek, V.",
+      "black": "Keres, Paul",
+      "fen": "2k1rq1r/ppbb3p/4p3/5n2/4N3/P1BQ4/1PP4P/2KR1R2 b - - 4 23",
+      "prevFen": "2k1rq1r/ppbb3p/4p3/5n2/4N3/P2Q4/1PPB3P/2KR1R2 w - - 3 23",
+      "setupMove": [
+        "d2",
+        "c3"
+      ],
+      "setupMoveSan": "Bc3",
+      "turn": "b",
+      "moves": [
+        "Bc6"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Rd8",
+            "eval": "+3.27"
+          },
+          {
+            "san": "Qh6+",
+            "eval": "+3.16"
+          }
+        ]
+      },
+      "comment": "Eval: +3.93 -> +3.93 | Engine top choice: Bc6",
+      "comments": [
+        "Eval: +3.93 -> +3.93 | Engine top choice: Bc6"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.93 -> +3.93 | Engine top choice: Bc6"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "18. Rohacek, V. — Keres, Paul (1942)"
+    },
+    {
+      "id": "g73_p55",
+      "event": "Prague",
+      "site": "Prague",
+      "year": "1943",
+      "round": "Round 7",
+      "eco": "E32",
+      "result": "0-1",
+      "white": "Lokvenc, Josef",
+      "black": "Keres, Paul",
+      "fen": "1B4k1/6p1/2b1rqnp/ppP2pn1/P2p4/1P2P2P/2Q1B1P1/3R1RK1 b - - 0 28",
+      "prevFen": "1r4k1/6p1/2b1rqnp/ppP2pn1/P2p4/1P2P2P/2Q1B1PB/3R1RK1 w - - 0 28",
+      "setupMove": [
+        "h2",
+        "b8"
+      ],
+      "setupMoveSan": "Bxb8",
+      "turn": "b",
+      "moves": [
+        "Nxh3+"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.08 -> +1.08 | Engine top choice: Nxh3+",
+      "comments": [
+        "Eval: +1.08 -> +1.08 | Engine top choice: Nxh3+"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.08 -> +1.08 | Engine top choice: Nxh3+"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "19. Lokvenc, Josef — Keres, Paul (1943)"
+    },
+    {
+      "id": "g79_p83",
+      "event": "URS-ch15",
+      "site": "Leningrad",
+      "year": "1947",
+      "round": "Round 3",
+      "eco": "E53",
+      "result": "0-1",
+      "white": "Ufimtsev, Anatoly",
+      "black": "Keres, Paul",
+      "fen": "6k1/6p1/pB2pp2/Pb1n3p/2r5/3NPP2/6P1/1R4K1 b - - 0 42",
+      "prevFen": "6k1/6p1/pB2pp2/Pb1n3p/2r5/3NP3/5PP1/1R4K1 w - - 8 42",
+      "setupMove": [
+        "f2",
+        "f3"
+      ],
+      "setupMoveSan": "f3",
+      "turn": "b",
+      "moves": [
+        "Nxe3"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Kf7",
+            "eval": "+1.21"
+          },
+          {
+            "san": "Nc3",
+            "eval": "+1.15"
+          },
+          {
+            "san": "g5",
+            "eval": "+1.14"
+          }
+        ]
+      },
+      "comment": "Eval: +1.80 -> +1.80 | Engine top choice: Nxe3",
+      "comments": [
+        "Eval: +1.80 -> +1.80 | Engine top choice: Nxe3"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.80 -> +1.80 | Engine top choice: Nxe3"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "20. Ufimtsev, Anatoly — Keres, Paul (1947)"
+    },
+    {
+      "id": "g83_p67",
+      "event": "ENG-URS",
+      "site": "London",
+      "year": "1947",
+      "round": "Round 2",
+      "eco": "C92",
+      "result": "0-1",
+      "white": "Alexander, Conel Hughes",
+      "black": "Keres, Paul",
+      "fen": "6k1/r5b1/1n1p2pp/1ppPp1nP/4P2q/1PP1BPNb/2BQNK2/7R b - - 6 34",
+      "prevFen": "6k1/r5b1/1n1p2pp/1ppPp1nP/4P2q/1PP1BPNb/2BQN1K1/7R w - - 5 34",
+      "setupMove": [
+        "g2",
+        "f2"
+      ],
+      "setupMoveSan": "Kf2",
+      "turn": "b",
+      "moves": [
+        "Nxf3",
+        "Qd3",
+        "Rf7"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "2": [
+          {
+            "san": "gxh5",
+            "eval": "+3.55"
+          }
+        ]
+      },
+      "comment": "Eval: +4.09 -> +4.09 | Engine top choice: Nxf3",
+      "comments": [
+        "Eval: +4.09 -> +4.09 | Engine top choice: Nxf3"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.09 -> +4.09 | Engine top choice: Nxf3"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "21. Alexander, Conel Hughes — Keres, Paul (1947)"
+    },
+    {
+      "id": "g88_p81",
+      "event": "Parnu",
+      "site": "Parnu",
+      "year": "1947",
+      "round": "",
+      "eco": "C45",
+      "result": "0-1",
+      "white": "Randviir, Juri",
+      "black": "Keres, Paul",
+      "fen": "8/3b3p/p4p2/k1pP1Pp1/4r1P1/P2K3P/2B5/5R2 b - - 0 41",
+      "prevFen": "8/3b3p/p4p2/k1pp1Pp1/2P1r1P1/P2K3P/2B5/5R2 w - - 0 41",
+      "setupMove": [
+        "c4",
+        "d5"
+      ],
+      "setupMoveSan": "cxd5",
+      "turn": "b",
+      "moves": [
+        "Rxg4",
+        "hxg4",
+        "Bb5+",
+        "Ke3",
+        "Bxf1"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.85 -> +1.85 | Engine top choice: Rxg4",
+      "comments": [
+        "Eval: +1.85 -> +1.85 | Engine top choice: Rxg4"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.85 -> +1.85 | Engine top choice: Rxg4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "22. Randviir, Juri — Keres, Paul (1947)"
+    },
+    {
+      "id": "g91_p55",
+      "event": "World Championship 18th",
+      "site": "NLD/URS",
+      "year": "1948",
+      "round": "Round 1",
+      "eco": "C75",
+      "result": "0-1",
+      "white": "Euwe, Max",
+      "black": "Keres, Paul",
+      "fen": "3rr3/2pq2pk/p2p1pnp/8/2QBPP2/1P6/P5PP/4RRK1 b - - 0 28",
+      "prevFen": "3rr3/2pq2pk/p2p1pnp/8/2pBPP2/1P1Q4/P5PP/4RRK1 w - - 0 28",
+      "setupMove": [
+        "d3",
+        "c4"
+      ],
+      "setupMoveSan": "Qxc4",
+      "turn": "b",
+      "moves": [
+        "Rxe4",
+        "Rxe4",
+        "d5",
+        "Qxa6",
+        "dxe4"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.58 -> +1.58 | Engine top choice: Rxe4",
+      "comments": [
+        "Eval: +1.58 -> +1.58 | Engine top choice: Rxe4"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.58 -> +1.58 | Engine top choice: Rxe4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "23. Euwe, Max — Keres, Paul (1948)"
+    },
+    {
+      "id": "g93_p37",
+      "event": "World Championship 18th",
+      "site": "NLD/URS",
+      "year": "1948",
+      "round": "Round 11",
+      "eco": "C74",
+      "result": "0-1",
+      "white": "Euwe, Max",
+      "black": "Keres, Paul",
+      "fen": "5rk1/2p3pp/p1pb1qn1/3p2N1/3P1P2/2Pb2P1/PP1N3P/R1B1Q1K1 b - - 0 19",
+      "prevFen": "5rk1/2p3pp/p1pb1qn1/3p2N1/3P1P2/2Pb2P1/PP1N1Q1P/R1B1r1K1 w - - 0 19",
+      "setupMove": [
+        "f2",
+        "e1"
+      ],
+      "setupMoveSan": "Qxe1",
+      "turn": "b",
+      "moves": [
+        "Bxf4",
+        "gxf4",
+        "Nxf4",
+        "Ndf3",
+        "Ne2+"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "h6",
+            "eval": "+1.69"
+          }
+        ]
+      },
+      "comment": "Eval: +1.69 -> +1.55 | Engine top choice: h6",
+      "comments": [
+        "Eval: +1.69 -> +1.55 | Engine top choice: h6"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.69 -> +1.55 | Engine top choice: h6"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "24. Euwe, Max — Keres, Paul (1948)"
+    },
+    {
+      "id": "g97_p27",
+      "event": "URS-ch17",
+      "site": "Moscow",
+      "year": "1949",
+      "round": "",
+      "eco": "E20",
+      "result": "0-1",
+      "white": "Mikenas, Vladas",
+      "black": "Keres, Paul",
+      "fen": "r2qr1k1/p2n1p1p/bp1p1n2/2pP2p1/8/2PN2P1/P1QBPPBP/R3K2R b KQ - 1 14",
+      "prevFen": "r2qr1k1/p2n1p1p/bp1p1n2/2pP2p1/5N2/2P3P1/P1QBPPBP/R3K2R w KQ - 0 14",
+      "setupMove": [
+        "f4",
+        "d3"
+      ],
+      "setupMoveSan": "Nd3",
+      "turn": "b",
+      "moves": [
+        "Rxe2+",
+        "Kxe2",
+        "Ne5",
+        "Kd1",
+        "Bxd3"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +3.85 -> +3.85 | Engine top choice: Rxe2+",
+      "comments": [
+        "Eval: +3.85 -> +3.85 | Engine top choice: Rxe2+"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.85 -> +3.85 | Engine top choice: Rxe2+"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "25. Mikenas, Vladas — Keres, Paul (1949)"
+    },
+    {
+      "id": "g100_p65",
+      "event": "Candidats Tournament",
+      "site": "Budapest",
+      "year": "1950",
+      "round": "Round 12",
+      "eco": "E26",
+      "result": "0-1",
+      "white": "Szabo, Laszlo",
+      "black": "Keres, Paul",
+      "fen": "3q1r1r/pk1b1p2/1p3Rpp/2pPp3/2P1P3/P1P1N3/4BQPP/6K1 b - - 7 33",
+      "prevFen": "3q1r1r/pk1b1p2/1p3Rpp/2pPp3/2P1P2Q/P1P1N3/4B1PP/6K1 w - - 6 33",
+      "setupMove": [
+        "h4",
+        "f2"
+      ],
+      "setupMoveSan": "Qf2",
+      "turn": "b",
+      "moves": [
+        "Bf5",
+        "Rc6",
+        "Bxe4"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "h5",
+            "eval": "+1.66"
+          }
+        ]
+      },
+      "comment": "Eval: +1.96 -> +1.96 | Engine top choice: Bf5",
+      "comments": [
+        "Eval: +1.96 -> +1.96 | Engine top choice: Bf5"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.96 -> +1.96 | Engine top choice: Bf5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "26. Szabo, Laszlo — Keres, Paul (1950)"
+    },
+    {
+      "id": "g106_p29",
+      "event": "Szcawno Zdroj",
+      "site": "Szcawno Zdroj",
+      "year": "1950",
+      "round": "",
+      "eco": "A43",
+      "result": "0-1",
+      "white": "Gruenfeld, Ernst",
+      "black": "Keres, Paul",
+      "fen": "r1b1k2r/4pp1p/p2p1q1b/2nP4/Pp2PPpN/6P1/1PQN3P/2R1KB1R b Kkq f3 0 15",
+      "prevFen": "r1b1k2r/4pp1p/p2p1q1b/2nP4/Pp2P1pN/6P1/1PQN1P1P/2R1KB1R w Kkq - 4 15",
+      "setupMove": [
+        "f2",
+        "f4"
+      ],
+      "setupMoveSan": "f4",
+      "turn": "b",
+      "moves": [
+        "Bxf4",
+        "gxf4",
+        "Qxh4+"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "gxf3",
+            "eval": "+3.35"
+          }
+        ]
+      },
+      "comment": "Eval: +4.07 -> +4.07 | Engine top choice: Bxf4",
+      "comments": [
+        "Eval: +4.07 -> +4.07 | Engine top choice: Bxf4"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.07 -> +4.07 | Engine top choice: Bxf4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "27. Gruenfeld, Ernst — Keres, Paul (1950)"
+    },
+    {
+      "id": "g106_p47",
+      "event": "Szcawno Zdroj",
+      "site": "Szcawno Zdroj",
+      "year": "1950",
+      "round": "",
+      "eco": "A43",
+      "result": "0-1",
+      "white": "Gruenfeld, Ernst",
+      "black": "Keres, Paul",
+      "fen": "r4rk1/7p/p2P4/2nP1p2/Pp2P1b1/4KNq1/1PQ3BR/7R b - - 0 24",
+      "prevFen": "r4rk1/7p/p2p4/2nPPp2/Pp2P1b1/4KNq1/1PQ3BR/7R w - f6 0 24",
+      "setupMove": [
+        "e5",
+        "d6"
+      ],
+      "setupMoveSan": "exd6",
+      "turn": "b",
+      "moves": [
+        "fxe4",
+        "Kd4",
+        "Bxf3",
+        "Bxf3",
+        "Nb3+"
+      ],
+      "sacrificeType": "mixed",
+      "sacrificeOffsets": [
+        0,
+        4
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Bxf3",
+            "eval": "+3.70"
+          }
+        ],
+        "2": [
+          {
+            "san": "Rac8",
+            "eval": "+6.06"
+          },
+          {
+            "san": "Ne6+",
+            "eval": "+6.01"
+          },
+          {
+            "san": "b3",
+            "eval": "+4.41"
+          }
+        ],
+        "4": [
+          {
+            "san": "Rxf3",
+            "eval": "+5.32"
+          },
+          {
+            "san": "Qg7+",
+            "eval": "+4.73"
+          }
+        ]
+      },
+      "comment": "Eval: +3.70 -> +3.53 | Engine top choice: Bxf3 • Eval: +5.32 -> +5.30 | Engine top choice: Rxf3",
+      "comments": [
+        "Eval: +3.70 -> +3.53 | Engine top choice: Bxf3",
+        "Eval: +5.32 -> +5.30 | Engine top choice: Rxf3"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.70 -> +3.53 | Engine top choice: Bxf3",
+        "4": "Eval: +5.32 -> +5.30 | Engine top choice: Rxf3"
+      },
+      "sourcePuzzlesCount": 2,
+      "title": "28. Gruenfeld, Ernst — Keres, Paul (1950) [2-Part Combo]"
+    },
+    {
+      "id": "g111_p69",
+      "event": "Szcawno Zdroj",
+      "site": "Szcawno Zdroj",
+      "year": "1950",
+      "round": "",
+      "eco": "E33",
+      "result": "0-1",
+      "white": "Shapi, L.",
+      "black": "Keres, Paul",
+      "fen": "1r4k1/5pp1/3bp2p/3n4/p2P4/P2N3P/1BR2PP1/6K1 b - - 0 35",
+      "prevFen": "1r4k1/5pp1/3bp2p/3nN3/p2P4/P2q3P/1BR2PP1/6K1 w - - 0 35",
+      "setupMove": [
+        "e5",
+        "d3"
+      ],
+      "setupMoveSan": "Nxd3",
+      "turn": "b",
+      "moves": [
+        "Bxa3",
+        "Bxa3",
+        "Rb3"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.57 -> +1.57 | Engine top choice: Bxa3",
+      "comments": [
+        "Eval: +1.57 -> +1.57 | Engine top choice: Bxa3"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.57 -> +1.57 | Engine top choice: Bxa3"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "29. Shapi, L. — Keres, Paul (1950)"
+    },
+    {
+      "id": "g112_p43",
+      "event": "URS-ch19",
+      "site": "Moscow",
+      "year": "1951",
+      "round": "",
+      "eco": "C99",
+      "result": "0-1",
+      "white": "Geller, Efim P",
+      "black": "Keres, Paul",
+      "fen": "2r2rk1/1b3p2/p2q2pp/np1n4/3p4/5N1P/PP1Q1PP1/RB2RNK1 b - - 1 22",
+      "prevFen": "2r2rk1/1b3p2/p2q2pp/np1n4/3p4/3Q1N1P/PP3PP1/RB2RNK1 w - - 0 22",
+      "setupMove": [
+        "d3",
+        "d2"
+      ],
+      "setupMoveSan": "Qd2",
+      "turn": "b",
+      "moves": [
+        "Nf4",
+        "Qxa5",
+        "Bxf3"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Rfe8",
+            "eval": "+0.66"
+          },
+          {
+            "san": "Nb4",
+            "eval": "+0.46"
+          }
+        ]
+      },
+      "comment": "Eval: +1.14 -> +1.14 | Engine top choice: Nf4",
+      "comments": [
+        "Eval: +1.14 -> +1.14 | Engine top choice: Nf4"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.14 -> +1.14 | Engine top choice: Nf4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "30. Geller, Efim P — Keres, Paul (1951)"
+    },
+    {
+      "id": "g116_p55",
+      "event": "Budapest",
+      "site": "Budapest",
+      "year": "1952",
+      "round": "Round 11",
+      "eco": "C99",
+      "result": "0-1",
+      "white": "Szily, Jozsef",
+      "black": "Keres, Paul",
+      "fen": "1q2rbk1/1b5p/p3nnp1/1p2B3/4P3/1P1Q1N1P/P4PP1/1BR3K1 b - - 0 28",
+      "prevFen": "1q2rbk1/1b5p/p3nnp1/1p2p3/4P3/1P1Q1N1P/PB3PP1/1BR3K1 w - - 0 28",
+      "setupMove": [
+        "b2",
+        "e5"
+      ],
+      "setupMoveSan": "Bxe5",
+      "turn": "b",
+      "moves": [
+        "Nf4",
+        "Qd2",
+        "Nxh3+",
+        "gxh3",
+        "Rxe5",
+        "Qf4",
+        "Nd7",
+        "Nxe5",
+        "Nxe5"
+      ],
+      "sacrificeType": "mixed",
+      "sacrificeOffsets": [
+        0,
+        2,
+        6
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.43 -> +1.43 | Engine top choice: Nf4 • Eval: +1.48 -> +1.48 | Engine top choice: Nxh3+ • Eval: +1.47 -> +1.47 | Engine top choice: Nd7",
+      "comments": [
+        "Eval: +1.43 -> +1.43 | Engine top choice: Nf4",
+        "Eval: +1.48 -> +1.48 | Engine top choice: Nxh3+",
+        "Eval: +1.47 -> +1.47 | Engine top choice: Nd7"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.43 -> +1.43 | Engine top choice: Nf4",
+        "2": "Eval: +1.48 -> +1.48 | Engine top choice: Nxh3+",
+        "6": "Eval: +1.47 -> +1.47 | Engine top choice: Nd7"
+      },
+      "sourcePuzzlesCount": 3,
+      "title": "31. Szily, Jozsef — Keres, Paul (1952) [3-Part Combo]"
+    },
+    {
+      "id": "g124_p41",
+      "event": "Candidats Tournament",
+      "site": "Zuerich",
+      "year": "1953",
+      "round": "Round 23",
+      "eco": "D41",
+      "result": "0-1",
+      "white": "Geller, Efim P",
+      "black": "Keres, Paul",
+      "fen": "2r3k1/pp3pp1/2n2b1p/1B6/6b1/2PR1NB1/P4PPP/6K1 b - - 2 21",
+      "prevFen": "2r3k1/pp3pp1/2n2b1p/1B1R4/6b1/2P2NB1/P4PPP/6K1 w - - 1 21",
+      "setupMove": [
+        "d5",
+        "d3"
+      ],
+      "setupMoveSan": "Rd3",
+      "turn": "b",
+      "moves": [
+        "Nb4"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Bf5",
+            "eval": "+2.17"
+          }
+        ]
+      },
+      "comment": "Eval: +2.81 -> +2.81 | Engine top choice: Nb4",
+      "comments": [
+        "Eval: +2.81 -> +2.81 | Engine top choice: Nb4"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.81 -> +2.81 | Engine top choice: Nb4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "32. Geller, Efim P — Keres, Paul (1953)"
+    },
+    {
+      "id": "g128_p97",
+      "event": "Amsterdam olm",
+      "site": "Amsterdam",
+      "year": "1954",
+      "round": "",
+      "eco": "C90",
+      "result": "0-1",
+      "white": "Pilnik, Herman",
+      "black": "Keres, Paul",
+      "fen": "6k1/6p1/7p/3P1b2/1p3P2/3rNp1q/1Q3P1P/R6K b - - 11 49",
+      "prevFen": "6k1/6p1/7p/3P1b2/1p3P2/3rNp1q/1Q3P1P/R5K1 w - - 10 49",
+      "setupMove": [
+        "g1",
+        "h1"
+      ],
+      "setupMoveSan": "Kh1",
+      "turn": "b",
+      "moves": [
+        "Rxe3",
+        "fxe3",
+        "Be4",
+        "Qf2",
+        "b3"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +3.67 -> +3.67 | Engine top choice: Rxe3",
+      "comments": [
+        "Eval: +3.67 -> +3.67 | Engine top choice: Rxe3"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.67 -> +3.67 | Engine top choice: Rxe3"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "33. Pilnik, Herman — Keres, Paul (1954)"
+    },
+    {
+      "id": "g131_p55",
+      "event": "Hastings5455",
+      "site": "Hastings",
+      "year": "1954",
+      "round": "Round 7",
+      "eco": "A63",
+      "result": "0-1",
+      "white": "Donner, Jan Hein",
+      "black": "Keres, Paul",
+      "fen": "4r1k1/1p4b1/p2p3p/PnpPN1p1/4rP2/3QP1Pq/1P3R2/2BR2K1 b - - 1 28",
+      "prevFen": "4r1k1/1p4b1/p2p3p/PnpP2p1/2N1rP2/3QP1Pq/1P3R2/2BR2K1 w - - 0 28",
+      "setupMove": [
+        "c4",
+        "e5"
+      ],
+      "setupMoveSan": "Ne5",
+      "turn": "b",
+      "moves": [
+        "R8xe5"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Qf5",
+            "eval": "+0.65"
+          },
+          {
+            "san": "R4xe5",
+            "eval": "+0.58"
+          }
+        ]
+      },
+      "comment": "Eval: +1.01 -> +1.01 | Engine top choice: R8xe5",
+      "comments": [
+        "Eval: +1.01 -> +1.01 | Engine top choice: R8xe5"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.01 -> +1.01 | Engine top choice: R8xe5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "34. Donner, Jan Hein — Keres, Paul (1954)"
+    },
+    {
+      "id": "g132_p85",
+      "event": "Hastings5455",
+      "site": "Hastings",
+      "year": "1954",
+      "round": "Round 9",
+      "eco": "E45",
+      "result": "0-1",
+      "white": "Fairhurst, William Albert",
+      "black": "Keres, Paul",
+      "fen": "6k1/8/8/p2p2pp/Pp1P4/1P3PP1/1BnK4/8 b - - 1 43",
+      "prevFen": "6k1/8/8/p2p2pp/Pp1P4/1P3PP1/1Bn1K3/8 w - - 0 43",
+      "setupMove": [
+        "e2",
+        "d2"
+      ],
+      "setupMoveSan": "Kd2",
+      "turn": "b",
+      "moves": [
+        "h4",
+        "gxh4",
+        "gxh4"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0,
+        2
+      ],
+      "altMoves": {},
+      "comment": "Eval: +3.67 -> +3.67 | Engine top choice: h4 • Eval: +4.73 -> +4.73 | Engine top choice: gxh4",
+      "comments": [
+        "Eval: +3.67 -> +3.67 | Engine top choice: h4",
+        "Eval: +4.73 -> +4.73 | Engine top choice: gxh4"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.67 -> +3.67 | Engine top choice: h4",
+        "2": "Eval: +4.73 -> +4.73 | Engine top choice: gxh4"
+      },
+      "sourcePuzzlesCount": 2,
+      "title": "35. Fairhurst, William Albert — Keres, Paul (1954) [2-Part Combo]"
+    },
+    {
+      "id": "g133_p41",
+      "event": "ENG-URS",
+      "site": "London",
+      "year": "1954",
+      "round": "Round 1",
+      "eco": "E39",
+      "result": "0-1",
+      "white": "Wade, Robert Graham",
+      "black": "Keres, Paul",
+      "fen": "2r2rk1/p3qppp/1p1Bp3/3n4/2N5/Pn4P1/1P2PPKP/2RRQ3 b - - 4 21",
+      "prevFen": "2r2rk1/p3qppp/1p2p3/3n4/2N2B2/Pn4P1/1P2PPKP/2RRQ3 w - - 3 21",
+      "setupMove": [
+        "f4",
+        "d6"
+      ],
+      "setupMoveSan": "Bd6",
+      "turn": "b",
+      "moves": [
+        "Qb7"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.19 -> +1.19 | Engine top choice: Qb7",
+      "comments": [
+        "Eval: +1.19 -> +1.19 | Engine top choice: Qb7"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.19 -> +1.19 | Engine top choice: Qb7"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "36. Wade, Robert Graham — Keres, Paul (1954)"
+    },
+    {
+      "id": "g134_p85",
+      "event": "USA-URS",
+      "site": "New York",
+      "year": "1954",
+      "round": "Round 2",
+      "eco": "E38",
+      "result": "0-1",
+      "white": "Pavey, Max",
+      "black": "Keres, Paul",
+      "fen": "8/5pk1/2b3p1/3q4/pP1p1b1p/P2B1P2/2Q2NPP/6K1 b - - 3 43",
+      "prevFen": "8/5pk1/2b3p1/3q4/pP1p1b1p/P4P2/2Q2NPP/5BK1 w - - 2 43",
+      "setupMove": [
+        "f1",
+        "d3"
+      ],
+      "setupMoveSan": "Bd3",
+      "turn": "b",
+      "moves": [
+        "Qe5"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Qe6",
+            "eval": "+1.97"
+          },
+          {
+            "san": "Bd7",
+            "eval": "+1.80"
+          },
+          {
+            "san": "Be8",
+            "eval": "+1.65"
+          }
+        ]
+      },
+      "comment": "Eval: +2.06 -> +2.06 | Engine top choice: Qe5",
+      "comments": [
+        "Eval: +2.06 -> +2.06 | Engine top choice: Qe5"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.06 -> +2.06 | Engine top choice: Qe5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "37. Pavey, Max — Keres, Paul (1954)"
+    },
+    {
+      "id": "g136_p85",
+      "event": "SWE-URS",
+      "site": "Stockholm",
+      "year": "1954",
+      "round": "Round 1",
+      "eco": "C91",
+      "result": "0-1",
+      "white": "Stoltz, Goesta",
+      "black": "Keres, Paul",
+      "fen": "8/6pk/5b2/2r4p/5PPP/1R5K/2p1r3/2R1N3 b - - 0 43",
+      "prevFen": "8/6pk/5b2/2r4p/5P1P/1R4PK/2p1r3/2R1N3 w - - 0 43",
+      "setupMove": [
+        "g3",
+        "g4"
+      ],
+      "setupMoveSan": "g4",
+      "turn": "b",
+      "moves": [
+        "Rxe1"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "hxg4+",
+            "eval": "+4.30"
+          },
+          {
+            "san": "Bb2",
+            "eval": "+3.99"
+          },
+          {
+            "san": "Rc4",
+            "eval": "+3.50"
+          }
+        ]
+      },
+      "comment": "Eval: +4.44 -> +4.44 | Engine top choice: Rxe1",
+      "comments": [
+        "Eval: +4.44 -> +4.44 | Engine top choice: Rxe1"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.44 -> +4.44 | Engine top choice: Rxe1"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "38. Stoltz, Goesta — Keres, Paul (1954)"
+    },
+    {
+      "id": "g139_p47",
+      "event": "Gothenburg Interzonal",
+      "site": "Gothenburg",
+      "year": "1955",
+      "round": "Round 15",
+      "eco": "A57",
+      "result": "0-1",
+      "white": "Guimard, Carlos E",
+      "black": "Keres, Paul",
+      "fen": "r5k1/pb1q2b1/2npp1B1/2pP2Q1/1p4N1/8/PP3PP1/5RK1 b - - 0 24",
+      "prevFen": "r5k1/pb1q2b1/2npp1B1/2pp2Q1/1pP3N1/8/PP3PP1/5RK1 w - - 1 24",
+      "setupMove": [
+        "c4",
+        "d5"
+      ],
+      "setupMoveSan": "cxd5",
+      "turn": "b",
+      "moves": [
+        "Qe7",
+        "Qh5",
+        "Ne5"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +2.34 -> +2.34 | Engine top choice: Qe7",
+      "comments": [
+        "Eval: +2.34 -> +2.34 | Engine top choice: Qe7"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.34 -> +2.34 | Engine top choice: Qe7"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "39. Guimard, Carlos E — Keres, Paul (1955)"
+    },
+    {
+      "id": "g142_p37",
+      "event": "URS-ch22",
+      "site": "Moscow",
+      "year": "1955",
+      "round": "",
+      "eco": "C46",
+      "result": "0-1",
+      "white": "Simagin, Vladimir",
+      "black": "Keres, Paul",
+      "fen": "r3r3/pp3pk1/1n2bq1p/1Bp1N1p1/3p4/8/PPP1QPPP/R3R1K1 b - - 5 19",
+      "prevFen": "r3r3/pp3pk1/1n2bq1p/2p1N1p1/3p4/3B4/PPP1QPPP/R3R1K1 w - - 4 19",
+      "setupMove": [
+        "d3",
+        "b5"
+      ],
+      "setupMoveSan": "Bb5",
+      "turn": "b",
+      "moves": [
+        "Bc4",
+        "Bxc4",
+        "Nxc4",
+        "Qxc4",
+        "Rxe5"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Re7",
+            "eval": "+3.09"
+          },
+          {
+            "san": "Bd7",
+            "eval": "+2.33"
+          },
+          {
+            "san": "Red8",
+            "eval": "+2.28"
+          }
+        ]
+      },
+      "comment": "Eval: +3.09 -> +3.06 | Engine top choice: Re7",
+      "comments": [
+        "Eval: +3.09 -> +3.06 | Engine top choice: Re7"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.09 -> +3.06 | Engine top choice: Re7"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "40. Simagin, Vladimir — Keres, Paul (1955)"
+    },
+    {
+      "id": "g145_p125",
+      "event": "URS-USA telex",
+      "site": "Moscow",
+      "year": "1955",
+      "round": "Round 1",
+      "eco": "C39",
+      "result": "0-1",
+      "white": "Byrne, Robert E",
+      "black": "Keres, Paul",
+      "fen": "8/1k6/8/1P6/P2b4/2pK4/8/8 b - - 0 63",
+      "prevFen": "8/1k6/8/1P6/P2b4/2pb4/4K3/8 w - - 0 63",
+      "setupMove": [
+        "e2",
+        "d3"
+      ],
+      "setupMoveSan": "Kxd3",
+      "turn": "b",
+      "moves": [
+        "Kb6"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +4.94 -> +4.94 | Engine top choice: Kb6",
+      "comments": [
+        "Eval: +4.94 -> +4.94 | Engine top choice: Kb6"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.94 -> +4.94 | Engine top choice: Kb6"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "41. Byrne, Robert E — Keres, Paul (1955)"
+    },
+    {
+      "id": "g148_p45",
+      "event": "Parnu",
+      "site": "Parnu",
+      "year": "1955",
+      "round": "",
+      "eco": "E05",
+      "result": "0-1",
+      "white": "Tolush, Alexander V",
+      "black": "Keres, Paul",
+      "fen": "r1q1r2k/5pbp/p3pN2/1p2P3/2pp3Q/3n2P1/PP2RPKP/3R4 b - - 3 23",
+      "prevFen": "r1q1r2k/5pbp/p3pN2/1p2P3/2pp2Q1/3n2P1/PP2RPKP/3R4 w - - 2 23",
+      "setupMove": [
+        "g4",
+        "h4"
+      ],
+      "setupMoveSan": "Qh4",
+      "turn": "b",
+      "moves": [
+        "h6",
+        "Re4",
+        "Nxe5",
+        "Qh5",
+        "Ng6"
+      ],
+      "sacrificeType": "mixed",
+      "sacrificeOffsets": [
+        0,
+        2,
+        4
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Qb7+",
+            "eval": "+3.67"
+          },
+          {
+            "san": "Qc6+",
+            "eval": "+3.29"
+          }
+        ],
+        "2": [
+          {
+            "san": "Qb7",
+            "eval": "+4.56"
+          }
+        ],
+        "4": [
+          {
+            "san": "Nd7",
+            "eval": "+6.65"
+          },
+          {
+            "san": "Nd3",
+            "eval": "+5.90"
+          },
+          {
+            "san": "Qb7",
+            "eval": "+5.39"
+          }
+        ]
+      },
+      "comment": "Eval: +4.39 -> +4.39 | Engine top choice: h6 • Eval: +6.63 -> +6.63 | Engine top choice: Nxe5 • Eval: +6.65 -> +6.05 | Engine top choice: Nd7",
+      "comments": [
+        "Eval: +4.39 -> +4.39 | Engine top choice: h6",
+        "Eval: +6.63 -> +6.63 | Engine top choice: Nxe5",
+        "Eval: +6.65 -> +6.05 | Engine top choice: Nd7"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.39 -> +4.39 | Engine top choice: h6",
+        "2": "Eval: +6.63 -> +6.63 | Engine top choice: Nxe5",
+        "4": "Eval: +6.65 -> +6.05 | Engine top choice: Nd7"
+      },
+      "sourcePuzzlesCount": 3,
+      "title": "42. Tolush, Alexander V — Keres, Paul (1955) [3-Part Combo]"
+    },
+    {
+      "id": "g152_p57",
+      "event": "Hamburg m",
+      "site": "Hamburg",
+      "year": "1956",
+      "round": "Round 7",
+      "eco": "C75",
+      "result": "0-1",
+      "white": "Unzicker, Wolfgang",
+      "black": "Keres, Paul",
+      "fen": "6k1/1p3pp1/p1pQ3p/8/3P2b1/1qP3BP/1P3RPK/4r3 b - - 1 29",
+      "prevFen": "6k1/1p3pp1/p1pQ3p/8/3P2b1/1qP3BP/1P3RP1/4r1K1 w - - 0 29",
+      "setupMove": [
+        "g1",
+        "h2"
+      ],
+      "setupMoveSan": "Kh2",
+      "turn": "b",
+      "moves": [
+        "Qd1"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +4.79 -> +4.79 | Engine top choice: Qd1",
+      "comments": [
+        "Eval: +4.79 -> +4.79 | Engine top choice: Qd1"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.79 -> +4.79 | Engine top choice: Qd1"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "43. Unzicker, Wolfgang — Keres, Paul (1956)"
+    },
+    {
+      "id": "g158_p31",
+      "event": "Moscow olm prel",
+      "site": "Moscow",
+      "year": "1956",
+      "round": "Round 5",
+      "eco": "E43",
+      "result": "0-1",
+      "white": "Barda, Olaf",
+      "black": "Keres, Paul",
+      "fen": "2rr2k1/pb2qppp/1pn1pn2/8/2BP4/P1NQBP2/1P4PP/3RR1K1 b - - 4 16",
+      "prevFen": "2rr2k1/pb2qppp/1pn1pn2/8/2BP4/P1NQBP2/1P4PP/3R1RK1 w - - 3 16",
+      "setupMove": [
+        "f1",
+        "e1"
+      ],
+      "setupMoveSan": "Rfe1",
+      "turn": "b",
+      "moves": [
+        "Ne5",
+        "dxe5",
+        "Rxd3",
+        "exf6",
+        "Rxd1",
+        "fxe7",
+        "Rxe1+",
+        "Kf2",
+        "Rxe3",
+        "Kxe3",
+        "Re8"
+      ],
+      "sacrificeType": "mixed",
+      "sacrificeOffsets": [
+        0,
+        4,
+        8
+      ],
+      "altMoves": {
+        "10": [
+          {
+            "san": "a6",
+            "eval": "+3.90"
+          },
+          {
+            "san": "Bc6",
+            "eval": "+3.79"
+          }
+        ]
+      },
+      "comment": "Eval: +2.34 -> +2.34 | Engine top choice: Ne5 • Eval: +3.63 -> +3.63 | Engine top choice: Rxd1 • Eval: +3.18 -> +3.18 | Engine top choice: Rxe3",
+      "comments": [
+        "Eval: +2.34 -> +2.34 | Engine top choice: Ne5",
+        "Eval: +3.63 -> +3.63 | Engine top choice: Rxd1",
+        "Eval: +3.18 -> +3.18 | Engine top choice: Rxe3"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.34 -> +2.34 | Engine top choice: Ne5",
+        "4": "Eval: +3.63 -> +3.63 | Engine top choice: Rxd1",
+        "8": "Eval: +3.18 -> +3.18 | Engine top choice: Rxe3"
+      },
+      "sourcePuzzlesCount": 3,
+      "title": "44. Barda, Olaf — Keres, Paul (1956) [3-Part Combo]"
+    },
+    {
+      "id": "g159_p81",
+      "event": "Moscow olm fin-A",
+      "site": "Moscow",
+      "year": "1956",
+      "round": "Round 7",
+      "eco": "A23",
+      "result": "0-1",
+      "white": "Rejfir, Josef",
+      "black": "Keres, Paul",
+      "fen": "6rk/5p2/p1p4P/2p1q1N1/2P4P/3Q4/PP1p1PK1/8 b - - 3 41",
+      "prevFen": "6rk/5p2/p1p4P/2p1q1N1/2P4P/5Q2/PP1p1PK1/8 w - - 2 41",
+      "setupMove": [
+        "f3",
+        "d3"
+      ],
+      "setupMoveSan": "Qd3",
+      "turn": "b",
+      "moves": [
+        "Rxg5+",
+        "hxg5",
+        "Qd4"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Rg6",
+            "eval": "+1.18"
+          }
+        ]
+      },
+      "comment": "Eval: +1.34 -> +1.34 | Engine top choice: Rxg5+",
+      "comments": [
+        "Eval: +1.34 -> +1.34 | Engine top choice: Rxg5+"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.34 -> +1.34 | Engine top choice: Rxg5+"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "45. Rejfir, Josef — Keres, Paul (1956)"
+    },
+    {
+      "id": "g167_p39",
+      "event": "Mar del Plata",
+      "site": "Mar del Plata",
+      "year": "1957",
+      "round": "Round 13",
+      "eco": "A23",
+      "result": "0-1",
+      "white": "Panno, Oscar",
+      "black": "Keres, Paul",
+      "fen": "r3r1k1/p4ppp/2p2b2/3pn3/Q3P1b1/2N3P1/Pq3PBP/1R1RB1K1 b - - 6 20",
+      "prevFen": "r3r1k1/p4ppp/2p2b2/3pn3/Q3P1b1/2N3P1/Pq3PBP/2RRB1K1 w - - 5 20",
+      "setupMove": [
+        "c1",
+        "b1"
+      ],
+      "setupMoveSan": "Rb1",
+      "turn": "b",
+      "moves": [
+        "Bxd1",
+        "Qxd1",
+        "Qa3"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +3.20 -> +3.20 | Engine top choice: Bxd1",
+      "comments": [
+        "Eval: +3.20 -> +3.20 | Engine top choice: Bxd1"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.20 -> +3.20 | Engine top choice: Bxd1"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "46. Panno, Oscar — Keres, Paul (1957)"
+    },
+    {
+      "id": "g169_p81",
+      "event": "URS-ch24",
+      "site": "Moscow",
+      "year": "1957",
+      "round": "Round 4",
+      "eco": "D28",
+      "result": "0-1",
+      "white": "Furman, Semen Abramovich",
+      "black": "Keres, Paul",
+      "fen": "8/5pkp/4p1p1/1N2P3/p7/4nP1P/1P3qPK/6Q1 b - - 4 41",
+      "prevFen": "8/5pkp/4p1p1/1N2P3/p7/4nP1P/1P3qPK/2Q5 w - - 3 41",
+      "setupMove": [
+        "c1",
+        "g1"
+      ],
+      "setupMoveSan": "Qg1",
+      "turn": "b",
+      "moves": [
+        "Qxb2",
+        "Qxe3",
+        "Qxb5"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Nf1+",
+            "eval": "+4.34"
+          },
+          {
+            "san": "Qxg1+",
+            "eval": "+4.14"
+          }
+        ]
+      },
+      "comment": "Eval: +4.34 -> +4.29 | Engine top choice: Nf1+",
+      "comments": [
+        "Eval: +4.34 -> +4.29 | Engine top choice: Nf1+"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.34 -> +4.29 | Engine top choice: Nf1+"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "47. Furman, Semen Abramovich — Keres, Paul (1957)"
+    },
+    {
+      "id": "g176_p43",
+      "event": "Munich olm prel",
+      "site": "Munich",
+      "year": "1958",
+      "round": "Round 4",
+      "eco": "A23",
+      "result": "0-1",
+      "white": "Norcia, Federico",
+      "black": "Keres, Paul",
+      "fen": "r5k1/b3qppp/2p5/p1P1r3/3B4/2Q2BPb/PP3R1P/R5K1 b - - 4 22",
+      "prevFen": "r5k1/b3qppp/2p5/p1P1r3/8/2Q1BBPb/PP3R1P/R5K1 w - - 3 22",
+      "setupMove": [
+        "e3",
+        "d4"
+      ],
+      "setupMoveSan": "Bd4",
+      "turn": "b",
+      "moves": [
+        "Rxc5"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Re6",
+            "eval": "+0.64"
+          }
+        ]
+      },
+      "comment": "Eval: +1.14 -> +1.14 | Engine top choice: Rxc5",
+      "comments": [
+        "Eval: +1.14 -> +1.14 | Engine top choice: Rxc5"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.14 -> +1.14 | Engine top choice: Rxc5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "48. Norcia, Federico — Keres, Paul (1958)"
+    },
+    {
+      "id": "g179_p71",
+      "event": "Candidats Tournament",
+      "site": "Bled/Zagreb/Belgrade",
+      "year": "1959",
+      "round": "Round 2",
+      "eco": "C99",
+      "result": "0-1",
+      "white": "Smyslov, Vassily",
+      "black": "Keres, Paul",
+      "fen": "4r1k1/8/p2p2p1/1p1P1p1p/8/1PBn3P/P1N2bP1/3R1K2 b - - 3 36",
+      "prevFen": "4r1k1/8/p2p2p1/1p1P1p1p/8/1PBn3P/P1N2bP1/1R3K2 w - - 2 36",
+      "setupMove": [
+        "b1",
+        "d1"
+      ],
+      "setupMoveSan": "Rd1",
+      "turn": "b",
+      "moves": [
+        "Nc5",
+        "Bd4",
+        "Bxd4"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +2.28 -> +2.28 | Engine top choice: Nc5",
+      "comments": [
+        "Eval: +2.28 -> +2.28 | Engine top choice: Nc5"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.28 -> +2.28 | Engine top choice: Nc5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "49. Smyslov, Vassily — Keres, Paul (1959)"
+    },
+    {
+      "id": "g181_p75",
+      "event": "Candidats Tournament",
+      "site": "Bled/Zagreb/Belgrade",
+      "year": "1959",
+      "round": "Round 7",
+      "eco": "A09",
+      "result": "0-1",
+      "white": "Olafsson, Fridrik",
+      "black": "Keres, Paul",
+      "fen": "6rk/p6p/2r2p2/4pP2/2Pb2q1/P4RP1/4Q3/2B2K1R b - - 0 38",
+      "prevFen": "6rk/p6p/2r2p2/4pP2/2pb2q1/PP3RP1/4Q3/2B2K1R w - - 0 38",
+      "setupMove": [
+        "b3",
+        "c4"
+      ],
+      "setupMoveSan": "bxc4",
+      "turn": "b",
+      "moves": [
+        "Rxc4"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +4.09 -> +4.09 | Engine top choice: Rxc4",
+      "comments": [
+        "Eval: +4.09 -> +4.09 | Engine top choice: Rxc4"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.09 -> +4.09 | Engine top choice: Rxc4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "50. Olafsson, Fridrik — Keres, Paul (1959)"
+    },
+    {
+      "id": "g183_p43",
+      "event": "Candidats Tournament",
+      "site": "Bled/Zagreb/Belgrade",
+      "year": "1959",
+      "round": "Round 10",
+      "eco": "E20",
+      "result": "0-1",
+      "white": "Tal, Mihail",
+      "black": "Keres, Paul",
+      "fen": "4k2r/1p3pp1/1rpq1n1p/p2PP3/2Pp2b1/P2Q4/1P4PP/R4RK1 b k - 0 22",
+      "prevFen": "4k2r/1p3pp1/1rpq1n1p/p2P4/2PpP1b1/P2Q4/1P4PP/R4RK1 w k - 0 22",
+      "setupMove": [
+        "e4",
+        "e5"
+      ],
+      "setupMoveSan": "e5",
+      "turn": "b",
+      "moves": [
+        "Qe7"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Qd7",
+            "eval": "+3.06"
+          }
+        ]
+      },
+      "comment": "Eval: +3.94 -> +3.94 | Engine top choice: Qe7",
+      "comments": [
+        "Eval: +3.94 -> +3.94 | Engine top choice: Qe7"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.94 -> +3.94 | Engine top choice: Qe7"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "51. Tal, Mihail — Keres, Paul (1959)"
+    },
+    {
+      "id": "g191_p41",
+      "event": "URS-chT",
+      "site": "Moscow",
+      "year": "1959",
+      "round": "",
+      "eco": "A63",
+      "result": "0-1",
+      "white": "Barenboim",
+      "black": "Keres, Paul",
+      "fen": "1rb1r1k1/3q1pb1/1n1B1np1/1NpP2p1/8/1P4PP/2Q1PPB1/3R1RK1 b - - 0 21",
+      "prevFen": "1rb1r1k1/3q1pb1/1n1p1np1/1NpP2p1/5B2/1P4PP/2Q1PPB1/3R1RK1 w - - 1 21",
+      "setupMove": [
+        "f4",
+        "d6"
+      ],
+      "setupMoveSan": "Bxd6",
+      "turn": "b",
+      "moves": [
+        "Qxb5"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Ba6",
+            "eval": "+4.38"
+          },
+          {
+            "san": "g4",
+            "eval": "+3.51"
+          }
+        ]
+      },
+      "comment": "Eval: +4.38 -> +4.31 | Engine top choice: Ba6",
+      "comments": [
+        "Eval: +4.38 -> +4.31 | Engine top choice: Ba6"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.38 -> +4.31 | Engine top choice: Ba6"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "52. Barenboim — Keres, Paul (1959)"
+    },
+    {
+      "id": "g192_p135",
+      "event": "URS-ch26",
+      "site": "Tbilisi",
+      "year": "1959",
+      "round": "Round 7",
+      "eco": "C96",
+      "result": "0-1",
+      "white": "Nezhmetdinov, Rashid",
+      "black": "Keres, Paul",
+      "fen": "8/8/8/5k2/1p4p1/1P2P2p/b2N3K/8 b - - 3 68",
+      "prevFen": "8/8/8/5k2/1p4p1/1P2P1Kp/b2N4/8 w - - 2 68",
+      "setupMove": [
+        "g3",
+        "h2"
+      ],
+      "setupMoveSan": "Kh2",
+      "turn": "b",
+      "moves": [
+        "Bxb3",
+        "Nxb3",
+        "Ke4"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Ke5",
+            "eval": "+4.79"
+          },
+          {
+            "san": "Ke6",
+            "eval": "+4.47"
+          },
+          {
+            "san": "Kf6",
+            "eval": "+3.32"
+          }
+        ]
+      },
+      "comment": "Eval: +4.79 -> +4.29 | Engine top choice: Ke5",
+      "comments": [
+        "Eval: +4.79 -> +4.29 | Engine top choice: Ke5"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.79 -> +4.29 | Engine top choice: Ke5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "53. Nezhmetdinov, Rashid — Keres, Paul (1959)"
+    },
+    {
+      "id": "g197_p69",
+      "event": "URS-BRD",
+      "site": "Hamburg",
+      "year": "1960",
+      "round": "Round 6",
+      "eco": "E94",
+      "result": "0-1",
+      "white": "Teschner, Rudolf",
+      "black": "Keres, Paul",
+      "fen": "2r3k1/p3qp2/1p4p1/3Pb3/5P2/1N5P/PP3Q1K/3R4 b - - 0 35",
+      "prevFen": "2r3k1/p3qp2/1p4p1/3Pb3/5n2/1N4PP/PP3Q1K/3R4 w - - 0 35",
+      "setupMove": [
+        "g3",
+        "f4"
+      ],
+      "setupMoveSan": "gxf4",
+      "turn": "b",
+      "moves": [
+        "Bxf4+"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Bd6",
+            "eval": "+2.76"
+          }
+        ]
+      },
+      "comment": "Eval: +3.78 -> +3.78 | Engine top choice: Bxf4+",
+      "comments": [
+        "Eval: +3.78 -> +3.78 | Engine top choice: Bxf4+"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.78 -> +3.78 | Engine top choice: Bxf4+"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "54. Teschner, Rudolf — Keres, Paul (1960)"
+    },
+    {
+      "id": "g198_p47",
+      "event": "URS-BRD",
+      "site": "Hamburg",
+      "year": "1960",
+      "round": "Round 8",
+      "eco": "A36",
+      "result": "0-1",
+      "white": "Mohrlok, Dieter",
+      "black": "Keres, Paul",
+      "fen": "r3q2b/pp1b3k/3pn3/4pp1N/2Pp2rP/P2P1PP1/1P1B2BK/1R1Q1R2 b - - 0 24",
+      "prevFen": "r3q2b/pp1b3k/3pn3/4pp1N/2Pp2rP/P2P2P1/1P1B1PBK/1R1Q1R2 w - - 7 24",
+      "setupMove": [
+        "f2",
+        "f3"
+      ],
+      "setupMoveSan": "f3",
+      "turn": "b",
+      "moves": [
+        "Rxh4+",
+        "gxh4",
+        "Qxh5",
+        "f4",
+        "Qxh4+"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +2.22 -> +2.22 | Engine top choice: Rxh4+",
+      "comments": [
+        "Eval: +2.22 -> +2.22 | Engine top choice: Rxh4+"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.22 -> +2.22 | Engine top choice: Rxh4+"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "55. Mohrlok, Dieter — Keres, Paul (1960)"
+    },
+    {
+      "id": "g199_p47",
+      "event": "Leipzig olm prel",
+      "site": "Leipzig",
+      "year": "1960",
+      "round": "Round 1",
+      "eco": "D04",
+      "result": "0-1",
+      "white": "Fauconnier",
+      "black": "Keres, Paul",
+      "fen": "r5k1/pp3p2/4Rp1p/q2p4/b4b2/PPP5/2Q3PP/3R1NK1 b - - 0 24",
+      "prevFen": "r5k1/pp3p2/4Rp1p/q2p4/b4b2/P1P5/1PQ3PP/3R1NK1 w - - 1 24",
+      "setupMove": [
+        "b2",
+        "b3"
+      ],
+      "setupMoveSan": "b3",
+      "turn": "b",
+      "moves": [
+        "Bxb3",
+        "Re8+",
+        "Rxe8"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.89 -> +1.89 | Engine top choice: Bxb3",
+      "comments": [
+        "Eval: +1.89 -> +1.89 | Engine top choice: Bxb3"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.89 -> +1.89 | Engine top choice: Bxb3"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "56. Fauconnier — Keres, Paul (1960)"
+    },
+    {
+      "id": "g202_p61",
+      "event": "Baltic tourn",
+      "site": "Parnu",
+      "year": "1960",
+      "round": "",
+      "eco": "C71",
+      "result": "0-1",
+      "white": "Kliavinsh, Janis",
+      "black": "Keres, Paul",
+      "fen": "6k1/2p2pp1/2qp3p/8/r1P1P3/3Q1P2/1b1B2PP/1R5K b - - 5 31",
+      "prevFen": "6k1/2p2pp1/2qp3p/8/r1P1P3/3Q1P2/1b1B2PP/2R4K w - - 4 31",
+      "setupMove": [
+        "c1",
+        "b1"
+      ],
+      "setupMoveSan": "Rb1",
+      "turn": "b",
+      "moves": [
+        "Rxc4",
+        "Be3",
+        "Rc3"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0,
+        2
+      ],
+      "altMoves": {
+        "2": [
+          {
+            "san": "Be5",
+            "eval": "+2.56"
+          },
+          {
+            "san": "Rc2",
+            "eval": "+2.15"
+          }
+        ]
+      },
+      "comment": "Eval: +2.59 -> +2.59 | Engine top choice: Rxc4 • Eval: +2.56 -> +2.25 | Engine top choice: Be5",
+      "comments": [
+        "Eval: +2.59 -> +2.59 | Engine top choice: Rxc4",
+        "Eval: +2.56 -> +2.25 | Engine top choice: Be5"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.59 -> +2.59 | Engine top choice: Rxc4",
+        "2": "Eval: +2.56 -> +2.25 | Engine top choice: Be5"
+      },
+      "sourcePuzzlesCount": 2,
+      "title": "57. Kliavinsh, Janis — Keres, Paul (1960) [2-Part Combo]"
+    },
+    {
+      "id": "g213_p43",
+      "event": "Zuerich",
+      "site": "Zuerich",
+      "year": "1961",
+      "round": "Round 2",
+      "eco": "E12",
+      "result": "0-1",
+      "white": "Petrosian, Tigran V",
+      "black": "Keres, Paul",
+      "fen": "r4rk1/p1n1B1pp/bp1p4/2p1pP2/2PnP1PQ/Pq1B3N/1P5P/3R1RK1 b - - 9 22",
+      "prevFen": "r4rk1/p1n1B1pp/bp1p4/2p1pP2/2PnP1PQ/Pq1B3N/1P5P/R4RK1 w - - 8 22",
+      "setupMove": [
+        "a1",
+        "d1"
+      ],
+      "setupMoveSan": "Rad1",
+      "turn": "b",
+      "moves": [
+        "Qxd1",
+        "Rxd1",
+        "Nf3+",
+        "Kg2",
+        "Nxh4+"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.16 -> +1.16 | Engine top choice: Qxd1",
+      "comments": [
+        "Eval: +1.16 -> +1.16 | Engine top choice: Qxd1"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.16 -> +1.16 | Engine top choice: Qxd1"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "58. Petrosian, Tigran V — Keres, Paul (1961)"
+    },
+    {
+      "id": "g219_p69",
+      "event": "Candidats Tournament",
+      "site": "Curacao",
+      "year": "1962",
+      "round": "Round 13",
+      "eco": "C26",
+      "result": "0-1",
+      "white": "Benko, Pal C",
+      "black": "Keres, Paul",
+      "fen": "8/p3k1pp/2p2p2/n7/4PP2/1B1N2P1/Pr1n3P/2R3K1 b - - 4 35",
+      "prevFen": "8/p3k1pp/2p2p2/n1N5/4PP2/1B4P1/Pr1n3P/2R3K1 w - - 3 35",
+      "setupMove": [
+        "c5",
+        "d3"
+      ],
+      "setupMoveSan": "Nd3",
+      "turn": "b",
+      "moves": [
+        "Naxb3",
+        "axb3",
+        "Rxb3"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Nf3+",
+            "eval": "+2.07"
+          }
+        ]
+      },
+      "comment": "Eval: +2.85 -> +2.85 | Engine top choice: Naxb3",
+      "comments": [
+        "Eval: +2.85 -> +2.85 | Engine top choice: Naxb3"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.85 -> +2.85 | Engine top choice: Naxb3"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "59. Benko, Pal C — Keres, Paul (1962)"
+    },
+    {
+      "id": "g222_p35",
+      "event": "Varna olm",
+      "site": "Varna",
+      "year": "1962",
+      "round": "Round 8",
+      "eco": "B00",
+      "result": "0-1",
+      "white": "Boey, Josef",
+      "black": "Keres, Paul",
+      "fen": "r1b2rk1/4np1p/2qp1p2/1pb2P2/4P3/1pN4R/PPP1Q1PP/2KR4 b - - 1 18",
+      "prevFen": "r1b2rk1/4np1p/2qp1p2/1pb2P2/4P3/1pN2R2/PPP1Q1PP/2KR4 w - - 0 18",
+      "setupMove": [
+        "f3",
+        "h3"
+      ],
+      "setupMoveSan": "Rh3",
+      "turn": "b",
+      "moves": [
+        "Nxf5",
+        "exf5",
+        "Bxf5"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "bxa2",
+            "eval": "+4.68"
+          },
+          {
+            "san": "Bxf5",
+            "eval": "+4.42"
+          },
+          {
+            "san": "Re8",
+            "eval": "+3.98"
+          }
+        ]
+      },
+      "comment": "Eval: +4.87 -> +4.87 | Engine top choice: Nxf5",
+      "comments": [
+        "Eval: +4.87 -> +4.87 | Engine top choice: Nxf5"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.87 -> +4.87 | Engine top choice: Nxf5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "60. Boey, Josef — Keres, Paul (1962)"
+    },
+    {
+      "id": "g223_p119",
+      "event": "Varna olm",
+      "site": "Varna",
+      "year": "1962",
+      "round": "Round 8",
+      "eco": "A07",
+      "result": "0-1",
+      "white": "Bouwmeester, Hans",
+      "black": "Keres, Paul",
+      "fen": "8/8/2p2p1p/1b2p1pP/4P1P1/2P2P2/1kBK4/8 b - - 8 60",
+      "prevFen": "8/8/2p2p1p/1b2p1pP/4P1P1/2P2P2/1k1K4/3B4 w - - 7 60",
+      "setupMove": [
+        "d1",
+        "c2"
+      ],
+      "setupMoveSan": "Bc2",
+      "turn": "b",
+      "moves": [
+        "Be2"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Ka2",
+            "eval": "+3.33"
+          },
+          {
+            "san": "Ka3",
+            "eval": "+3.18"
+          },
+          {
+            "san": "Bf1",
+            "eval": "+2.98"
+          }
+        ]
+      },
+      "comment": "Eval: +3.33 -> +3.33 | Engine top choice: Be2",
+      "comments": [
+        "Eval: +3.33 -> +3.33 | Engine top choice: Be2"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.33 -> +3.33 | Engine top choice: Be2"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "61. Bouwmeester, Hans — Keres, Paul (1962)"
+    },
+    {
+      "id": "g225_p169",
+      "event": "Piatigorsky Cup",
+      "site": "Los Angeles",
+      "year": "1963",
+      "round": "Round 4",
+      "eco": "A11",
+      "result": "0-1",
+      "white": "Olafsson, Fridrik",
+      "black": "Keres, Paul",
+      "fen": "8/8/3n4/1pkBp3/p2pPp1K/P2P3P/1P6/8 b - - 0 85",
+      "prevFen": "8/8/3n4/1pkBp3/p2pPpKp/P2P3P/1P6/8 w - - 18 85",
+      "setupMove": [
+        "g4",
+        "h4"
+      ],
+      "setupMoveSan": "Kxh4",
+      "turn": "b",
+      "moves": [
+        "Nc4"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Nf5+",
+            "eval": "+2.75"
+          }
+        ]
+      },
+      "comment": "Eval: +2.75 -> +2.57 | Engine top choice: Nf5+",
+      "comments": [
+        "Eval: +2.75 -> +2.57 | Engine top choice: Nf5+"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.75 -> +2.57 | Engine top choice: Nf5+"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "62. Olafsson, Fridrik — Keres, Paul (1963)"
+    },
+    {
+      "id": "g227_p47",
+      "event": "Piatigorsky Cup",
+      "site": "Los Angeles",
+      "year": "1963",
+      "round": "Round 14",
+      "eco": "E55",
+      "result": "0-1",
+      "white": "Gligoric, Svetozar",
+      "black": "Keres, Paul",
+      "fen": "r5k1/5ppp/1p6/3rn3/Pp1NB1P1/4P3/1P3PPq/R1B1RK2 b - - 0 24",
+      "prevFen": "r5k1/5ppp/1p6/3rn3/Pp1Np1P1/4P3/1PB2PPq/R1B1RK2 w - - 0 24",
+      "setupMove": [
+        "c2",
+        "e4"
+      ],
+      "setupMoveSan": "Bxe4",
+      "turn": "b",
+      "moves": [
+        "Rad8"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Rda5",
+            "eval": "+4.07"
+          },
+          {
+            "san": "Rdd8",
+            "eval": "+3.48"
+          },
+          {
+            "san": "Raa5",
+            "eval": "+3.10"
+          }
+        ]
+      },
+      "comment": "Eval: +4.40 -> +4.40 | Engine top choice: Rad8",
+      "comments": [
+        "Eval: +4.40 -> +4.40 | Engine top choice: Rad8"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.40 -> +4.40 | Engine top choice: Rad8"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "63. Gligoric, Svetozar — Keres, Paul (1963)"
+    },
+    {
+      "id": "g242_p35",
+      "event": "Hastings6465",
+      "site": "Hastings",
+      "year": "1964",
+      "round": "Round 1",
+      "eco": "C72",
+      "result": "0-1",
+      "white": "Lee, Peter N",
+      "black": "Keres, Paul",
+      "fen": "r1q2rk1/2p2ppp/p4b2/1bQ1p3/4Pn2/1NP2N1P/PP3PP1/R1BR2K1 b - - 6 18",
+      "prevFen": "r1q2rk1/2p2ppp/p4b2/1b2p3/2Q1Pn2/1NP2N1P/PP3PP1/R1BR2K1 w - - 5 18",
+      "setupMove": [
+        "c4",
+        "c5"
+      ],
+      "setupMoveSan": "Qc5",
+      "turn": "b",
+      "moves": [
+        "Nxh3+",
+        "gxh3",
+        "Be2",
+        "Re1",
+        "Bxf3"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.31 -> +1.31 | Engine top choice: Nxh3+",
+      "comments": [
+        "Eval: +1.31 -> +1.31 | Engine top choice: Nxh3+"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.31 -> +1.31 | Engine top choice: Nxh3+"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "64. Lee, Peter N — Keres, Paul (1964)"
+    },
+    {
+      "id": "g242_p45",
+      "event": "Hastings6465",
+      "site": "Hastings",
+      "year": "1964",
+      "round": "Round 1",
+      "eco": "C72",
+      "result": "0-1",
+      "white": "Lee, Peter N",
+      "black": "Keres, Paul",
+      "fen": "r1q3k1/2p2ppp/p4b2/2Q1p3/4P3/2PrRb1P/PP1N1P1K/R1B5 b - - 5 23",
+      "prevFen": "r1q3k1/2p2ppp/p4b2/2Q1p3/4P3/2Pr1b1P/PP1N1P1K/R1B1R3 w - - 4 23",
+      "setupMove": [
+        "e1",
+        "e3"
+      ],
+      "setupMoveSan": "Re3",
+      "turn": "b",
+      "moves": [
+        "Be2",
+        "Rxd3",
+        "Bxd3"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Rxe3",
+            "eval": "+1.15"
+          }
+        ]
+      },
+      "comment": "Eval: +1.66 -> +1.66 | Engine top choice: Be2",
+      "comments": [
+        "Eval: +1.66 -> +1.66 | Engine top choice: Be2"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.66 -> +1.66 | Engine top choice: Be2"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "65. Lee, Peter N — Keres, Paul (1964)"
+    },
+    {
+      "id": "g243_p47",
+      "event": "Hastings6465",
+      "site": "Hastings",
+      "year": "1964",
+      "round": "Round 4",
+      "eco": "D87",
+      "result": "0-1",
+      "white": "Rocha, Antonio",
+      "black": "Keres, Paul",
+      "fen": "1r4k1/p1q2p1p/6p1/4p3/2b1P3/bBP1P3/P1Q1N1PP/1R4K1 b - - 4 24",
+      "prevFen": "1r4k1/p1q2p1p/6p1/4p3/2b1P3/bBP1P3/P1Q1N1PP/5RK1 w - - 3 24",
+      "setupMove": [
+        "f1",
+        "b1"
+      ],
+      "setupMoveSan": "Rb1",
+      "turn": "b",
+      "moves": [
+        "Qb6",
+        "Kh1",
+        "a5"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0,
+        2
+      ],
+      "altMoves": {
+        "2": [
+          {
+            "san": "Kg7",
+            "eval": "+1.42"
+          },
+          {
+            "san": "h5",
+            "eval": "+1.21"
+          },
+          {
+            "san": "Kf8",
+            "eval": "+1.04"
+          }
+        ]
+      },
+      "comment": "Eval: +1.58 -> +1.58 | Engine top choice: Qb6 • Eval: +1.59 -> +1.59 | Engine top choice: a5",
+      "comments": [
+        "Eval: +1.58 -> +1.58 | Engine top choice: Qb6",
+        "Eval: +1.59 -> +1.59 | Engine top choice: a5"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.58 -> +1.58 | Engine top choice: Qb6",
+        "2": "Eval: +1.59 -> +1.59 | Engine top choice: a5"
+      },
+      "sourcePuzzlesCount": 2,
+      "title": "66. Rocha, Antonio — Keres, Paul (1964) [2-Part Combo]"
+    },
+    {
+      "id": "g249_p71",
+      "event": "Tel Aviv olm fin-A",
+      "site": "Tel Aviv",
+      "year": "1964",
+      "round": "Round 11",
+      "eco": "E13",
+      "result": "0-1",
+      "white": "Schweber, Samuel",
+      "black": "Keres, Paul",
+      "fen": "8/6p1/5k1p/5p1P/8/1r2BKP1/5P2/8 b - - 0 36",
+      "prevFen": "8/6p1/5k1p/5p1P/8/1r2BK2/5PP1/8 w - - 1 36",
+      "setupMove": [
+        "g2",
+        "g3"
+      ],
+      "setupMoveSan": "g3",
+      "turn": "b",
+      "moves": [
+        "Rxe3+",
+        "Kxe3",
+        "Kg5",
+        "Kf3",
+        "Kxh5"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +3.85 -> +3.85 | Engine top choice: Rxe3+",
+      "comments": [
+        "Eval: +3.85 -> +3.85 | Engine top choice: Rxe3+"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.85 -> +3.85 | Engine top choice: Rxe3+"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "67. Schweber, Samuel — Keres, Paul (1964)"
+    },
+    {
+      "id": "g250_p29",
+      "event": "Marianske Lazne",
+      "site": "Marianske Lazne",
+      "year": "1965",
+      "round": "Round 2",
+      "eco": "A37",
+      "result": "0-1",
+      "white": "Pirc, Vasja",
+      "black": "Keres, Paul",
+      "fen": "1r1q1rk1/4np1p/2np2pb/1pp1pb2/8/1P1PPNPP/PB2NPB1/R1QR2K1 b - - 0 15",
+      "prevFen": "1r1q1rk1/4np1p/2np2pb/1pp1pb2/8/1P1PPNP1/PB2NPBP/R1QR2K1 w - - 5 15",
+      "setupMove": [
+        "h2",
+        "h3"
+      ],
+      "setupMoveSan": "h3",
+      "turn": "b",
+      "moves": [
+        "Nd4",
+        "Nexd4",
+        "cxd4",
+        "g4",
+        "dxe3"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Qb6",
+            "eval": "+1.08"
+          },
+          {
+            "san": "Be6",
+            "eval": "+1.08"
+          }
+        ]
+      },
+      "comment": "Eval: +1.72 -> +1.72 | Engine top choice: Nd4",
+      "comments": [
+        "Eval: +1.72 -> +1.72 | Engine top choice: Nd4"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.72 -> +1.72 | Engine top choice: Nd4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "68. Pirc, Vasja — Keres, Paul (1965)"
+    },
+    {
+      "id": "g250_p35",
+      "event": "Marianske Lazne",
+      "site": "Marianske Lazne",
+      "year": "1965",
+      "round": "Round 2",
+      "eco": "A37",
+      "result": "0-1",
+      "white": "Pirc, Vasja",
+      "black": "Keres, Paul",
+      "fen": "1r1q1rk1/4np1p/3p2pb/1p2pb2/6P1/1P1PPN1P/PB4B1/R1QR2K1 b - - 0 18",
+      "prevFen": "1r1q1rk1/4np1p/3p2pb/1p2pb2/6P1/1P1PpN1P/PB3PB1/R1QR2K1 w - - 0 18",
+      "setupMove": [
+        "f2",
+        "e3"
+      ],
+      "setupMoveSan": "fxe3",
+      "turn": "b",
+      "moves": [
+        "Nd5"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +3.47 -> +3.47 | Engine top choice: Nd5",
+      "comments": [
+        "Eval: +3.47 -> +3.47 | Engine top choice: Nd5"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.47 -> +3.47 | Engine top choice: Nd5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "69. Pirc, Vasja — Keres, Paul (1965)"
+    },
+    {
+      "id": "g261_p53",
+      "event": "Bamberg",
+      "site": "Bamberg",
+      "year": "1968",
+      "round": "Round 9",
+      "eco": "C73",
+      "result": "0-1",
+      "white": "Klundt, Klaus",
+      "black": "Keres, Paul",
+      "fen": "1r3rk1/2p3pp/2pnb3/2N5/2Pp2P1/1P3P2/3BK2P/5R1R b - - 0 27",
+      "prevFen": "1r3rk1/2p3pp/2pnb3/2N5/2Pp2P1/1p3P2/P2BK2P/5R1R w - - 0 27",
+      "setupMove": [
+        "a2",
+        "b3"
+      ],
+      "setupMoveSan": "axb3",
+      "turn": "b",
+      "moves": [
+        "Rxb3",
+        "Nxb3",
+        "Bxc4+",
+        "Kf2",
+        "Bxb3"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.03 -> +1.03 | Engine top choice: Rxb3",
+      "comments": [
+        "Eval: +1.03 -> +1.03 | Engine top choice: Rxb3"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.03 -> +1.03 | Engine top choice: Rxb3"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "70. Klundt, Klaus — Keres, Paul (1968)"
+    },
+    {
+      "id": "g264_p47",
+      "event": "Zuerich training",
+      "site": "Zuerich",
+      "year": "1968",
+      "round": "",
+      "eco": "E88",
+      "result": "0-1",
+      "white": "Walther, Edgar",
+      "black": "Keres, Paul",
+      "fen": "5rk1/p5bp/7q/1b1P1p1n/1p2p3/7Q/PP2N1PP/1R1NR2K b - - 1 24",
+      "prevFen": "5rk1/p5bp/7q/1b1P1p1n/1p2p3/5Q2/PP2N1PP/1R1NR2K w - - 0 24",
+      "setupMove": [
+        "f3",
+        "h3"
+      ],
+      "setupMoveSan": "Qh3",
+      "turn": "b",
+      "moves": [
+        "Qd2"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +3.77 -> +3.77 | Engine top choice: Qd2",
+      "comments": [
+        "Eval: +3.77 -> +3.77 | Engine top choice: Qd2"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.77 -> +3.77 | Engine top choice: Qd2"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "71. Walther, Edgar — Keres, Paul (1968)"
+    },
+    {
+      "id": "g267_p47",
+      "event": "Luhacovice",
+      "site": "Luhacovice",
+      "year": "1969",
+      "round": "Round 1",
+      "eco": "C79",
+      "result": "0-1",
+      "white": "Jansa, Vlastimil",
+      "black": "Keres, Paul",
+      "fen": "2k1r3/1pp1q2p/pn5b/1P6/4pp2/2P5/P3QPPP/2BRN1K1 b - - 2 24",
+      "prevFen": "2k1r3/1pp1q2p/pn5b/1P6/2Q1pp2/2P5/P4PPP/2BRN1K1 w - - 1 24",
+      "setupMove": [
+        "c4",
+        "e2"
+      ],
+      "setupMoveSan": "Qe2",
+      "turn": "b",
+      "moves": [
+        "f3",
+        "Nxf3",
+        "Bxc1"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +2.77 -> +2.77 | Engine top choice: f3",
+      "comments": [
+        "Eval: +2.77 -> +2.77 | Engine top choice: f3"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.77 -> +2.77 | Engine top choice: f3"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "72. Jansa, Vlastimil — Keres, Paul (1969)"
+    },
+    {
+      "id": "g269_p53",
+      "event": "Luhacovice",
+      "site": "Luhacovice",
+      "year": "1969",
+      "round": "Round 8",
+      "eco": "A23",
+      "result": "0-1",
+      "white": "Plachetka, Jan",
+      "black": "Keres, Paul",
+      "fen": "6k1/1p1rbp1p/1Bp3p1/p2rPq2/2Q2P2/P2n1NP1/1P1R3P/5RK1 b - - 3 27",
+      "prevFen": "6k1/1p1rbp1p/1Bp3p1/p2rPq2/5P2/P2n1NP1/1PQR3P/5RK1 w - - 2 27",
+      "setupMove": [
+        "c2",
+        "c4"
+      ],
+      "setupMoveSan": "Qc4",
+      "turn": "b",
+      "moves": [
+        "Nxf4",
+        "Qxf4",
+        "Qxf4",
+        "gxf4",
+        "Rxd2"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +1.86 -> +1.86 | Engine top choice: Nxf4",
+      "comments": [
+        "Eval: +1.86 -> +1.86 | Engine top choice: Nxf4"
+      ],
+      "moveComments": {
+        "0": "Eval: +1.86 -> +1.86 | Engine top choice: Nxf4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "73. Plachetka, Jan — Keres, Paul (1969)"
+    },
+    {
+      "id": "g270_p67",
+      "event": "Luhacovice",
+      "site": "Luhacovice",
+      "year": "1969",
+      "round": "Round 10",
+      "eco": "A49",
+      "result": "0-1",
+      "white": "Kolarov, Atanas S",
+      "black": "Keres, Paul",
+      "fen": "6k1/4p2p/3pp1pb/1q6/4N3/2n1PQP1/1r3P1P/4BRK1 b - - 2 34",
+      "prevFen": "6k1/4p2p/3pp1pb/1q6/8/2n1PQP1/1r1N1P1P/4BRK1 w - - 1 34",
+      "setupMove": [
+        "d2",
+        "e4"
+      ],
+      "setupMoveSan": "Ne4",
+      "turn": "b",
+      "moves": [
+        "Qf5",
+        "Qxf5",
+        "Ne2+"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +3.44 -> +3.44 | Engine top choice: Qf5",
+      "comments": [
+        "Eval: +3.44 -> +3.44 | Engine top choice: Qf5"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.44 -> +3.44 | Engine top choice: Qf5"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "74. Kolarov, Atanas S — Keres, Paul (1969)"
+    },
+    {
+      "id": "g271_p77",
+      "event": "Tallinn",
+      "site": "Tallinn",
+      "year": "1969",
+      "round": "",
+      "eco": "A19",
+      "result": "0-1",
+      "white": "Etruk, Rein T",
+      "black": "Keres, Paul",
+      "fen": "2k5/pp3P2/6b1/3p2Np/2pP4/B1P3K1/P3r3/8 b - - 2 39",
+      "prevFen": "2k5/pp3P2/6b1/3p2Np/2pP4/B1P5/P3r2K/8 w - - 1 39",
+      "setupMove": [
+        "h2",
+        "g3"
+      ],
+      "setupMoveSan": "Kg3",
+      "turn": "b",
+      "moves": [
+        "Bxf7"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "h4+",
+            "eval": "+3.98"
+          }
+        ]
+      },
+      "comment": "Eval: +4.61 -> +4.61 | Engine top choice: Bxf7",
+      "comments": [
+        "Eval: +4.61 -> +4.61 | Engine top choice: Bxf7"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.61 -> +4.61 | Engine top choice: Bxf7"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "75. Etruk, Rein T — Keres, Paul (1969)"
+    },
+    {
+      "id": "g275_p73",
+      "event": "Budapest",
+      "site": "Budapest",
+      "year": "1970",
+      "round": "Round 2",
+      "eco": "C71",
+      "result": "0-1",
+      "white": "Suetin, Alexey S",
+      "black": "Keres, Paul",
+      "fen": "4R3/6p1/2pp1k2/3n3p/rPr2P2/2P2KPP/2R5/2B5 b - - 0 37",
+      "prevFen": "4R3/6p1/2pp1k2/3n3p/rpr2P2/P1P2KPP/2R5/2B5 w - - 0 37",
+      "setupMove": [
+        "a3",
+        "b4"
+      ],
+      "setupMoveSan": "axb4",
+      "turn": "b",
+      "moves": [
+        "Nxb4",
+        "Rce2",
+        "Rxc3+",
+        "R2e3",
+        "Rxc1"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +3.11 -> +3.11 | Engine top choice: Nxb4",
+      "comments": [
+        "Eval: +3.11 -> +3.11 | Engine top choice: Nxb4"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.11 -> +3.11 | Engine top choice: Nxb4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "76. Suetin, Alexey S — Keres, Paul (1970)"
+    },
+    {
+      "id": "g280_p43",
+      "event": "IBM",
+      "site": "Amsterdam",
+      "year": "1971",
+      "round": "Round 5",
+      "eco": "E50",
+      "result": "0-1",
+      "white": "Timman, Jan H",
+      "black": "Keres, Paul",
+      "fen": "r1r4k/pbqp1Bp1/4pn2/6P1/1BnQ4/P3P1P1/7P/R4RK1 b - - 0 22",
+      "prevFen": "r1r4k/pbqp1Bp1/4pn2/6p1/1BnQ1P2/P3P1P1/7P/R4RK1 w - - 0 22",
+      "setupMove": [
+        "f4",
+        "g5"
+      ],
+      "setupMoveSan": "fxg5",
+      "turn": "b",
+      "moves": [
+        "Qc6",
+        "Ra2",
+        "Ne5",
+        "gxf6",
+        "Qh1+"
+      ],
+      "sacrificeType": "mixed",
+      "sacrificeOffsets": [
+        0,
+        2
+      ],
+      "altMoves": {
+        "2": [
+          {
+            "san": "Ng4",
+            "eval": "+6.30"
+          },
+          {
+            "san": "Qh1+",
+            "eval": "+6.01"
+          },
+          {
+            "san": "Nh7",
+            "eval": "+5.86"
+          }
+        ]
+      },
+      "comment": "Eval: +4.07 -> +4.07 | Engine top choice: Qc6 • Eval: +6.30 -> +6.23 | Engine top choice: Ng4",
+      "comments": [
+        "Eval: +4.07 -> +4.07 | Engine top choice: Qc6",
+        "Eval: +6.30 -> +6.23 | Engine top choice: Ng4"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.07 -> +4.07 | Engine top choice: Qc6",
+        "2": "Eval: +6.30 -> +6.23 | Engine top choice: Ng4"
+      },
+      "sourcePuzzlesCount": 2,
+      "title": "77. Timman, Jan H — Keres, Paul (1971) [2-Part Combo]"
+    },
+    {
+      "id": "g287_p47",
+      "event": "Tallinn",
+      "site": "Tallinn",
+      "year": "1971",
+      "round": "Round 8",
+      "eco": "B02",
+      "result": "0-1",
+      "white": "Bisguier, Arthur Bernard",
+      "black": "Keres, Paul",
+      "fen": "2rr2k1/pbq2p1p/1p2p1p1/8/2P2R2/1N1BQ3/PP4PP/2R3K1 b - - 0 24",
+      "prevFen": "2rr2k1/pbq2p1p/1p2p1p1/8/2P2n2/1N1BQ3/PP4PP/2R2RK1 w - - 0 24",
+      "setupMove": [
+        "f1",
+        "f4"
+      ],
+      "setupMoveSan": "Rxf4",
+      "turn": "b",
+      "moves": [
+        "Rxd3",
+        "Qxd3",
+        "Qxf4"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {},
+      "comment": "Eval: +3.74 -> +3.74 | Engine top choice: Rxd3",
+      "comments": [
+        "Eval: +3.74 -> +3.74 | Engine top choice: Rxd3"
+      ],
+      "moveComments": {
+        "0": "Eval: +3.74 -> +3.74 | Engine top choice: Rxd3"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "78. Bisguier, Arthur Bernard — Keres, Paul (1971)"
+    },
+    {
+      "id": "g288_p51",
+      "event": "Tallinn",
+      "site": "Tallinn",
+      "year": "1971",
+      "round": "Round 12",
+      "eco": "D02",
+      "result": "0-1",
+      "white": "Vooremaa, Andres",
+      "black": "Keres, Paul",
+      "fen": "r2r2k1/5pp1/2p1p3/P4b1p/2QP1P2/4p3/Rq2N1PP/5RK1 b - - 1 26",
+      "prevFen": "r2r2k1/5pp1/2p1p3/P4b1p/2QP1P2/4p3/1q2N1PP/R4RK1 w - - 0 26",
+      "setupMove": [
+        "a1",
+        "a2"
+      ],
+      "setupMoveSan": "Ra2",
+      "turn": "b",
+      "moves": [
+        "Bd3",
+        "Qa4",
+        "Qb5",
+        "Qxb5",
+        "cxb5"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Qb5",
+            "eval": "+2.61"
+          }
+        ],
+        "2": [
+          {
+            "san": "Qb7",
+            "eval": "+3.96"
+          },
+          {
+            "san": "Qb8",
+            "eval": "+3.75"
+          }
+        ]
+      },
+      "comment": "Eval: +2.98 -> +2.98 | Engine top choice: Bd3",
+      "comments": [
+        "Eval: +2.98 -> +2.98 | Engine top choice: Bd3"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.98 -> +2.98 | Engine top choice: Bd3"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "79. Vooremaa, Andres — Keres, Paul (1971)"
+    },
+    {
+      "id": "g298_p67",
+      "event": "FRG-ch International",
+      "site": "Dortmund",
+      "year": "1973",
+      "round": "Round 12",
+      "eco": "A08",
+      "result": "0-1",
+      "white": "Kestler, Hans Guenther",
+      "black": "Keres, Paul",
+      "fen": "3r4/6p1/p3p1k1/1p4P1/1P3PN1/2Pn2K1/P7/5B2 b - - 0 34",
+      "prevFen": "3r4/6p1/p3p1k1/1p4P1/1P4N1/2Pn2K1/P4P2/5B2 w - - 1 34",
+      "setupMove": [
+        "f2",
+        "f4"
+      ],
+      "setupMoveSan": "f4",
+      "turn": "b",
+      "moves": [
+        "Nxf4",
+        "Ne5+",
+        "Kf5"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Kf5",
+            "eval": "+4.07"
+          }
+        ]
+      },
+      "comment": "Eval: +4.83 -> +4.83 | Engine top choice: Nxf4",
+      "comments": [
+        "Eval: +4.83 -> +4.83 | Engine top choice: Nxf4"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.83 -> +4.83 | Engine top choice: Nxf4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "80. Kestler, Hans Guenther — Keres, Paul (1973)"
+    },
+    {
+      "id": "g302_p47",
+      "event": "Tallinn",
+      "site": "Tallinn",
+      "year": "1973",
+      "round": "",
+      "eco": "C45",
+      "result": "0-1",
+      "white": "Pfleger, Helmut",
+      "black": "Keres, Paul",
+      "fen": "4r1k1/1pp3pp/p2p4/3P1p1q/P2b1P2/1R2B1P1/1PP3KP/4Q3 b - - 4 24",
+      "prevFen": "4r1k1/1pp3pp/p2p4/3P1p1q/P2b1P2/1R4P1/1PP3KP/2B1Q3 w - - 3 24",
+      "setupMove": [
+        "c1",
+        "e3"
+      ],
+      "setupMoveSan": "Be3",
+      "turn": "b",
+      "moves": [
+        "Qf7"
+      ],
+      "sacrificeType": "passive",
+      "sacrificeOffsets": [
+        0
+      ],
+      "altMoves": {
+        "0": [
+          {
+            "san": "Re4",
+            "eval": "+2.03"
+          },
+          {
+            "san": "Re7",
+            "eval": "+1.62"
+          },
+          {
+            "san": "h6",
+            "eval": "+1.57"
+          }
+        ]
+      },
+      "comment": "Eval: +2.03 -> +1.82 | Engine top choice: Re4",
+      "comments": [
+        "Eval: +2.03 -> +1.82 | Engine top choice: Re4"
+      ],
+      "moveComments": {
+        "0": "Eval: +2.03 -> +1.82 | Engine top choice: Re4"
+      },
+      "sourcePuzzlesCount": 1,
+      "title": "81. Pfleger, Helmut — Keres, Paul (1973)"
+    },
+    {
+      "id": "g307_p67",
+      "event": "Vancouver op",
+      "site": "Vancouver",
+      "year": "1975",
+      "round": "",
+      "eco": "D23",
+      "result": "0-1",
+      "white": "Harper, Bruce",
+      "black": "Keres, Paul",
+      "fen": "3r4/5ppk/p2qp2p/1pNb4/3n4/P4P1P/1P4P1/2R1QBK1 b - - 3 34",
+      "prevFen": "3r4/5ppk/p2qp2p/QpNb4/3n4/P4P1P/1P4P1/2R2BK1 w - - 2 34",
+      "setupMove": [
+        "a5",
+        "e1"
+      ],
+      "setupMoveSan": "Qe1",
+      "turn": "b",
+      "moves": [
+        "Bxf3",
+        "Qf2",
+        "Ba8",
+        "Qxf7",
+        "Nf3+",
+        "gxf3",
+        "Qg3+",
+        "Bg2",
+        "Rd2"
+      ],
+      "sacrificeType": "active",
+      "sacrificeOffsets": [
+        0,
+        4
+      ],
+      "altMoves": {
+        "2": [
+          {
+            "san": "Bc6",
+            "eval": "+3.44"
+          },
+          {
+            "san": "Rc8",
+            "eval": "+3.28"
+          }
+        ]
+      },
+      "comment": "Eval: +4.90 -> +4.90 | Engine top choice: Bxf3 • Eval: +7.92 -> +7.92 | Engine top choice: Nf3+",
+      "comments": [
+        "Eval: +4.90 -> +4.90 | Engine top choice: Bxf3",
+        "Eval: +7.92 -> +7.92 | Engine top choice: Nf3+"
+      ],
+      "moveComments": {
+        "0": "Eval: +4.90 -> +4.90 | Engine top choice: Bxf3",
+        "4": "Eval: +7.92 -> +7.92 | Engine top choice: Nf3+"
+      },
+      "sourcePuzzlesCount": 2,
+      "title": "82. Harper, Bruce — Keres, Paul (1975) [2-Part Combo]"
+    }
+  ]
+}
