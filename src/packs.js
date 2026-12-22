@@ -27,9 +27,21 @@ function openPacksDb() {
           db.createObjectStore(STORE_NAME, { keyPath: 'id' });
         }
       };
-      req.onsuccess = () => resolve(req.result);
-      req.onerror = () => resolve(null);
+      req.onsuccess = () => {
+        const db = req.result;
+        db.onclose = () => { dbPromise = null; };
+        db.onversionchange = () => {
+          try { db.close(); } catch {}
+          dbPromise = null;
+        };
+        resolve(db);
+      };
+      req.onerror = () => {
+        dbPromise = null;
+        resolve(null);
+      };
     } catch {
+      dbPromise = null;
       resolve(null);
     }
   });
@@ -258,6 +270,9 @@ export async function listInstalledPacks() {
 
 export function hasPackUpdate(installedMeta, catalogEntry) {
   if (!installedMeta || !catalogEntry) return false;
+  if (catalogEntry.updatedAt && !installedMeta.updatedAt) {
+    return true;
+  }
   if (catalogEntry.updatedAt && installedMeta.updatedAt && catalogEntry.updatedAt !== installedMeta.updatedAt) {
     return true;
   }

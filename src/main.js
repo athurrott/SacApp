@@ -6,6 +6,7 @@ import {
   computePackStats,
   formatPct,
   loadPackProgress,
+  applySavedPackProgress,
   savePackProgress,
   clearPackProgress,
   loadLastPackId,
@@ -55,6 +56,9 @@ const state = {
   replyTimer: null,
   wrongMoveTimer: null,
   pendingPromotion: null,
+  activeHint: null,
+  invalidCurrentPuzzle: false,
+  packLoadSeq: 0,
   analysisUnlockedAt: 0,
   filter: 'all'
 };
@@ -162,23 +166,18 @@ const dom = {
 // =========================================================================
 // 2. CHESSGROUND BOARD & ENGINE SETUP
 // =========================================================================
-const SQUARES = [
-  'a8','b8','c8','d8','e8','f8','g8','h8',
-  'a7','b7','c7','d7','e7','f7','g7','h7',
-  'a6','b6','c6','d6','e6','f6','g6','h6',
-  'a5','b5','c5','d5','e5','f5','g5','h5',
-  'a4','b4','c4','d4','e4','f4','g4','h4',
-  'a3','b3','c3','d3','e3','f3','g3','h3',
-  'a2','b2','c2','d2','e2','f2','g2','h2',
-  'a1','b1','c1','d1','e1','f1','g1','h1'
-];
-
-function computeDests(fen) {
-  const chess = new Chess(fen);
+function computeDests(chessOrFen) {
+  const chess = typeof chessOrFen === 'string' ? new Chess(chessOrFen) : chessOrFen;
   const dests = new Map();
-  for (const s of SQUARES) {
-    const ms = chess.moves({ square: s, verbose: true });
-    if (ms.length) dests.set(s, ms.map(m => m.to));
+  for (const m of chess.moves({ verbose: true })) {
+    let list = dests.get(m.from);
+    if (!list) {
+      list = [];
+      dests.set(m.from, list);
+    }
+    if (!list.includes(m.to)) {
+      list.push(m.to);
+    }
   }
   return dests;
 }
@@ -246,7 +245,11 @@ function normalizePuzzles(puzzles) {
   return puzzles.map((p, idx) => ({
     ...p,
     turn: p.turn || (p.fen.split(' ')[1] === 'b' ? 'b' : 'w'),
+    legacyId: p.legacyId || null,
     moves: [...(p.moves || [])],
+    movesUci: Array.isArray(p.movesUci)
+      ? [...p.movesUci]
+      : (Array.isArray(p.moves_uci) ? [...p.moves_uci] : []),
     altMoves: p.altMoves || {},
     comments: [...(p.comments || [])],
     moveComments: p.moveComments || {},
@@ -265,6 +268,8 @@ function getSolverColor(puzzle) {
   return puzzle && puzzle.turn === 'b' ? 'black' : 'white';
 }
 
+const NAME_SUFFIX_RE = /^(?:jr\.?|sr\.?|ii|iii|iv)$/i;
+
 function extractLastName(rawName) {
   const cleaned = String(rawName || '').trim();
   if (!cleaned || /^[?.\-]+$/i.test(cleaned) || /^nn$/i.test(cleaned)) return '';
@@ -272,6 +277,9 @@ function extractLastName(rawName) {
     return cleaned.split(',')[0].trim();
   }
   const parts = cleaned.split(/\s+/).filter(Boolean);
+  while (parts.length > 1 && NAME_SUFFIX_RE.test(parts[parts.length - 1])) {
+    parts.pop();
+  }
   return parts.length > 0 ? parts[parts.length - 1] : '';
 }
 
@@ -407,28 +415,57 @@ function updatePuzzleNavButtons() {
 }
 
 function updatePuzzleActionButtons() {
-  const canSolve = state.status === 'solving' && !state.replyTimer;
+  const canSolve =
+    state.status === 'solving' &&
+    !state.invalidCurrentPuzzle &&
+    !state.replyTimer &&
+    !state.setupAnimTimer &&
+    !state.wrongMoveTimer;
   dom.btnHint.disabled = !canSolve;
   dom.btnSolution.disabled = !canSolve;
 }
 
 function buildTimelineForPuzzle(puzzle) {
-  const chess = new Chess(puzzle.fen);
+  let chess;
+  try {
+    chess = new Chess(puzzle.fen);
+  } catch {
+    return [];
+  }
   const setupLastMove = Array.isArray(puzzle.setupMove) && puzzle.setupMove.length === 2
     ? [...puzzle.setupMove]
     : null;
   const timeline = [{ fen: puzzle.fen, san: null, lastMove: setupLastMove }];
-  for (const san of puzzle.moves) {
-    try {
-      const m = chess.move(san);
-      if (m) {
-        timeline.push({
-          fen: chess.fen(),
-          san: m.san,
-          lastMove: [m.from, m.to]
-        });
+  const uciList = Array.isArray(puzzle.movesUci) ? puzzle.movesUci : [];
+  for (let i = 0; i < puzzle.moves.length; i++) {
+    const rawSan = String(puzzle.moves[i] || '').trim();
+    const cleanSan = rawSan.replace(/[!?]+$/g, '');
+    let m = null;
+    if (cleanSan) {
+      try {
+        m = chess.move(cleanSan);
+      } catch {
+        m = null;
       }
-    } catch { break; }
+    }
+    if (!m && typeof uciList[i] === 'string' && uciList[i].length >= 4) {
+      const uci = uciList[i].trim();
+      try {
+        m = chess.move({
+          from: uci.slice(0, 2),
+          to: uci.slice(2, 4),
+          promotion: uci[4] || undefined
+        });
+      } catch {
+        m = null;
+      }
+    }
+    if (!m) break;
+    timeline.push({
+      fen: chess.fen(),
+      san: m.san,
+      lastMove: [m.from, m.to]
+    });
   }
   return timeline;
 }
@@ -446,11 +483,13 @@ function persistProgress() {
 async function loadPack(packId) {
   const packMeta = state.packs.find(p => p.id === packId) || state.packs[0];
   if (!packMeta) return;
+  const loadSeq = ++state.packLoadSeq;
 
   let data;
   try {
     data = await loadInstalledPackData(packMeta);
   } catch (err) {
+    if (loadSeq !== state.packLoadSeq) return;
     console.error(`Failed to load puzzle pack "${packMeta.file}":`, err);
     setFeedback(
       'error',
@@ -462,27 +501,18 @@ async function loadPack(packId) {
     );
     return;
   }
+  if (loadSeq !== state.packLoadSeq) return;
 
   state.currentPackId = packMeta.id;
   saveLastPackId(packMeta.id);
   state.filter = 'all';
   state.puzzles = normalizePuzzles(data.puzzles || []);
 
-  // Restore persisted pack progress & statistics
+  // Restore persisted pack progress & statistics (with legacy g*_p* ID migration)
   const saved = loadPackProgress(packMeta.id);
-  state.streak = saved?.streak || 0;
-  state.longestStreak = Math.max(saved?.longestStreak || 0, state.streak);
-  if (saved?.puzzles) {
-    for (const p of state.puzzles) {
-      const entry = saved.puzzles[p.id];
-      if (entry) {
-        if (['unsolved', 'clean', 'yellow', 'red'].includes(entry.resultStatus)) {
-          p.resultStatus = entry.resultStatus;
-        }
-        p.failed = Boolean(entry.failed);
-      }
-    }
-  }
+  const restored = applySavedPackProgress(saved, state.puzzles);
+  state.streak = restored.streak;
+  state.longestStreak = restored.longestStreak;
 
   const title = data.title || packMeta.title || 'Sacrifice Puzzle Trainer';
   const description = data.description || packMeta.description || '';
@@ -499,12 +529,10 @@ async function loadPack(packId) {
   updateStatsDisplay();
 
   if (state.puzzles.length > 0) {
-    let startIndex = 0;
-    if (saved?.lastPuzzleId) {
-      const found = state.puzzles.findIndex(p => p.id === saved.lastPuzzleId);
-      if (found !== -1) startIndex = found;
+    loadPuzzle(restored.startIndex);
+    if (restored.migrated) {
+      persistProgress();
     }
-    loadPuzzle(startIndex);
   } else {
     setFeedback('info', '📭', 'This pack has no puzzles yet', 'Run export_sacrifices.py to populate it.');
   }
@@ -529,10 +557,11 @@ function loadPuzzle(index) {
   state.exploreIndex = 0;
   state.failedCurrent = false;
   state.usedHintCurrent = false;
+  state.activeHint = null;
+  state.invalidCurrentPuzzle = state.timeline.length < 2;
 
   setBoardOrientation(solverColor);
   updateAnalysisAvailability();
-  updatePuzzleActionButtons();
 
   dom.metaEvent.textContent = puzzle.event || 'Sacrifice Puzzle';
   dom.metaDate.textContent = puzzle.year || 'Archive';
@@ -573,8 +602,41 @@ function loadPuzzle(index) {
   syncAnalysisPanelsVisibility();
   dom.exploreBtnLabel.textContent = 'Explore';
 
+  if (state.invalidCurrentPuzzle) {
+    setFeedback(
+      'error',
+      '⚠️',
+      'Invalid puzzle data',
+      'This puzzle has no playable moves. Click Next Puzzle to continue.'
+    );
+    cg.set({
+      orientation: solverColor,
+      animation: { enabled: false },
+      movable: { color: undefined, dests: new Map() }
+    });
+    if (state.timeline[0]) {
+      syncBoard();
+    } else {
+      cg.setAutoShapes([]);
+      updateNavButtons();
+      updatePuzzleActionButtons();
+    }
+    renderBrowserList();
+    if (dom.controlsScrollArea) dom.controlsScrollArea.scrollTop = 0;
+    persistProgress();
+    return;
+  }
+
+  let prevChess = null;
   if (puzzle.prevFen && Array.isArray(puzzle.setupMove) && puzzle.setupMove.length === 2) {
-    const prevChess = new Chess(puzzle.prevFen);
+    try {
+      prevChess = new Chess(puzzle.prevFen);
+    } catch {
+      prevChess = null;
+    }
+  }
+
+  if (prevChess) {
     const prevTurnColor = prevChess.turn() === 'w' ? 'white' : 'black';
     cg.set({
       orientation: solverColor,
@@ -593,6 +655,7 @@ function loadPuzzle(index) {
       cg.set({ animation: { enabled: true, duration: 240 } });
       syncBoard();
     }, 220);
+    updatePuzzleActionButtons();
   } else {
     cg.set({ orientation: solverColor, animation: { enabled: true, duration: 180 } });
     syncBoard();
@@ -681,7 +744,14 @@ function syncBoard() {
   let movableColor;
   if (state.status === 'exploring') {
     movableColor = 'both';
-  } else if (state.status !== 'solving' || state.replyTimer || state.moveIndex < state.progressIndex) {
+  } else if (
+    state.status !== 'solving' ||
+    state.invalidCurrentPuzzle ||
+    state.replyTimer ||
+    state.setupAnimTimer ||
+    state.wrongMoveTimer ||
+    state.moveIndex < state.progressIndex
+  ) {
     movableColor = undefined;
   } else {
     movableColor = solverColor;
@@ -694,11 +764,15 @@ function syncBoard() {
     check: chess.inCheck() ? turnColor : undefined,
     movable: {
       color: movableColor,
-      dests: movableColor ? computeDests(activeFen) : new Map()
+      dests: movableColor ? computeDests(chess) : new Map()
     }
   });
 
-  cg.setAutoShapes([]);
+  if (state.status === 'solving' && state.activeHint && state.activeHint.ply === state.moveIndex) {
+    cg.setAutoShapes([{ orig: state.activeHint.orig, brush: 'yellow' }]);
+  } else {
+    cg.setAutoShapes([]);
+  }
 
   engine.setPosition(activeFen);
   if (engine.enabled && isAnalysisAvailable()) {
@@ -736,6 +810,31 @@ function handleUserMove(orig, dest) {
   }
 
   executeUserMove(orig, dest, undefined);
+}
+
+function findMatchingAltMove(currentFen, alts, attemptedMove) {
+  if (!Array.isArray(alts) || alts.length === 0 || !attemptedMove) return null;
+  const attemptedUci = attemptedMove.from + attemptedMove.to + (attemptedMove.promotion || '');
+  for (const alt of alts) {
+    if (alt && typeof alt === 'object' && typeof alt.uci === 'string' && alt.uci === attemptedUci) {
+      return alt;
+    }
+    const rawSan = typeof alt === 'string' ? alt : alt?.san;
+    if (!rawSan) continue;
+    if (rawSan === attemptedMove.san) return alt;
+    const cleanSan = String(rawSan).trim().replace(/[!?]+$/g, '');
+    if (!cleanSan) continue;
+    try {
+      const c = new Chess(currentFen);
+      const parsed = c.move(cleanSan);
+      if (parsed && (parsed.from + parsed.to + (parsed.promotion || '')) === attemptedUci) {
+        return alt;
+      }
+    } catch {
+      // Ignore unparseable alt SAN
+    }
+  }
+  return null;
 }
 
 function executeUserMove(orig, dest, promotion) {
@@ -792,6 +891,7 @@ function executeUserMove(orig, dest, promotion) {
       clearTimeout(state.wrongMoveTimer);
       state.wrongMoveTimer = null;
     }
+    state.activeHint = null;
     state.moveIndex++;
     state.progressIndex = Math.max(state.progressIndex, state.moveIndex);
 
@@ -818,7 +918,7 @@ function executeUserMove(orig, dest, promotion) {
   } else {
     const puzzle = getCurrentPuzzle();
     const alts = (puzzle && puzzle.altMoves && puzzle.altMoves[String(state.moveIndex)]) || [];
-    const matchedAlt = alts.find(a => (typeof a === 'string' ? a : a.san) === attemptedMove.san);
+    const matchedAlt = findMatchingAltMove(currentStep.fen, alts, attemptedMove);
 
     if (state.wrongMoveTimer) {
       clearTimeout(state.wrongMoveTimer);
@@ -828,21 +928,27 @@ function executeUserMove(orig, dest, promotion) {
     if (matchedAlt) {
       const evalSuffix = typeof matchedAlt === 'object' && matchedAlt.eval ? ` (${matchedAlt.eval})` : '';
       setFeedback('alt', '👍', `${attemptedMove.san} is also strong${evalSuffix}!`, 'Good move — try finding the move played in the game.');
+      cg.set({ movable: { color: undefined, dests: new Map() } });
       state.wrongMoveTimer = setTimeout(() => {
         state.wrongMoveTimer = null;
         syncBoard();
       }, 450);
+      updatePuzzleActionButtons();
     } else {
       state.failedCurrent = true;
-      if (puzzle) puzzle.failed = true;
-      state.streak = 0;
-      persistProgress();
-      updateStatsDisplay();
+      if (!puzzle || puzzle.resultStatus !== 'clean') {
+        if (puzzle) puzzle.failed = true;
+        state.streak = 0;
+        persistProgress();
+        updateStatsDisplay();
+      }
       setFeedback('error', '❌', `${attemptedMove.san} is not the game move`, 'Try again or click Hint for a nudge.');
+      cg.set({ movable: { color: undefined, dests: new Map() } });
       state.wrongMoveTimer = setTimeout(() => {
         state.wrongMoveTimer = null;
         syncBoard();
       }, 350);
+      updatePuzzleActionButtons();
     }
   }
 }
@@ -898,6 +1004,7 @@ function updateAnalysisAvailability() {
 function completePuzzleSolved() {
   const puzzle = getCurrentPuzzle();
   state.status = 'solved';
+  state.activeHint = null;
   if (!state.failedCurrent && !state.usedHintCurrent) {
     if (puzzle.resultStatus !== 'clean' && !puzzle.failed) {
       state.streak++;
@@ -906,6 +1013,7 @@ function completePuzzleSolved() {
       }
     }
     puzzle.resultStatus = 'clean';
+    puzzle.failed = false;
   } else if (puzzle.resultStatus !== 'clean') {
     puzzle.resultStatus = state.usedHintCurrent ? 'red' : 'yellow';
   }
@@ -920,12 +1028,16 @@ function completePuzzleSolved() {
 }
 
 function showHint() {
-  if (state.status !== 'solving' || state.replyTimer) return;
-  cancelPendingPromotion(false);
-  if (state.wrongMoveTimer) {
-    clearTimeout(state.wrongMoveTimer);
-    state.wrongMoveTimer = null;
+  if (
+    state.status !== 'solving' ||
+    state.invalidCurrentPuzzle ||
+    state.replyTimer ||
+    state.setupAnimTimer ||
+    state.wrongMoveTimer
+  ) {
+    return;
   }
+  cancelPendingPromotion(false);
   if (state.moveIndex < state.progressIndex) {
     state.moveIndex = state.progressIndex;
     syncBoard();
@@ -934,11 +1046,14 @@ function showHint() {
   if (!nextStep || !nextStep.lastMove) return;
   const puzzle = getCurrentPuzzle();
   state.usedHintCurrent = true;
-  if (puzzle) puzzle.failed = true;
-  state.streak = 0;
-  persistProgress();
-  updateStatsDisplay();
+  if (!puzzle || puzzle.resultStatus !== 'clean') {
+    if (puzzle) puzzle.failed = true;
+    state.streak = 0;
+    persistProgress();
+    updateStatsDisplay();
+  }
   const [fromSq] = nextStep.lastMove;
+  state.activeHint = { ply: state.moveIndex, orig: fromSq };
   cg.setAutoShapes([{ orig: fromSq, brush: 'yellow' }]);
   setFeedback('info', '💡', `Hint: Move the piece on ${fromSq.toUpperCase()}`, 'Look for forcing checks, captures, or sacrifices.');
 }
@@ -948,16 +1063,17 @@ function revealSolution() {
   const focusWasInSolving = dom.solvingActions.contains(document.activeElement);
   clearPendingTimers();
   cancelPendingPromotion(false);
+  state.activeHint = null;
   const puzzle = getCurrentPuzzle();
-  if (puzzle) {
-    puzzle.failed = true;
-    if (puzzle.resultStatus !== 'clean') {
+  if (!puzzle || puzzle.resultStatus !== 'clean') {
+    if (puzzle) {
+      puzzle.failed = true;
       puzzle.resultStatus = 'red';
     }
+    state.streak = 0;
   }
   state.failedCurrent = true;
   state.status = 'revealed';
-  state.streak = 0;
   persistProgress();
   updateAnalysisAvailability();
   updatePuzzleActionButtons();
@@ -1239,16 +1355,23 @@ function resetFilterButtons() {
   });
 }
 
-function renderBrowserList() {
-  dom.puzzleBrowserList.innerHTML = '';
-  let activeRow = null;
-  const dotColors = {
-    clean: 'bg-accentGreen',
-    yellow: 'bg-amber-400',
-    red: 'bg-red-500',
-    unsolved: 'bg-gray-600'
-  };
+const BROWSER_DOT_COLORS = {
+  clean: 'bg-accentGreen',
+  yellow: 'bg-amber-400',
+  red: 'bg-red-500',
+  unsolved: 'bg-gray-600'
+};
 
+const browserListCache = {
+  packId: null,
+  puzzlesRef: null,
+  filter: null,
+  indicesKey: '',
+  activeIndex: -1,
+  rowsByIndex: new Map()
+};
+
+function renderBrowserList() {
   const filteredIndices = getFilteredPuzzleIndices();
   if (dom.browserCount) {
     dom.browserCount.textContent = state.filter === 'all'
@@ -1257,6 +1380,13 @@ function renderBrowserList() {
   }
 
   if (filteredIndices.length === 0) {
+    browserListCache.packId = state.currentPackId;
+    browserListCache.puzzlesRef = state.puzzles;
+    browserListCache.filter = state.filter;
+    browserListCache.indicesKey = '';
+    browserListCache.activeIndex = -1;
+    browserListCache.rowsByIndex.clear();
+
     const emptyWrap = document.createElement('div');
     emptyWrap.className = 'flex flex-col items-center justify-center text-center py-8 px-4 rounded-lg border border-dashed border-borderSubtle bg-[#1a1815]/60';
 
@@ -1278,23 +1408,62 @@ function renderBrowserList() {
 
     emptyWrap.appendChild(title);
     emptyWrap.appendChild(sub);
-    dom.puzzleBrowserList.appendChild(emptyWrap);
+    dom.puzzleBrowserList.replaceChildren(emptyWrap);
     updatePuzzleNavButtons();
     return;
   }
+
+  const indicesKey = filteredIndices.join(',');
+  const canUpdateInPlace = (
+    browserListCache.packId === state.currentPackId &&
+    browserListCache.puzzlesRef === state.puzzles &&
+    browserListCache.indicesKey === indicesKey &&
+    browserListCache.rowsByIndex.size === filteredIndices.length
+  );
+
+  if (canUpdateInPlace) {
+    if (browserListCache.activeIndex !== state.currentIndex) {
+      const prevEntry = browserListCache.rowsByIndex.get(browserListCache.activeIndex);
+      if (prevEntry) prevEntry.row.classList.remove('active');
+      const nextEntry = browserListCache.rowsByIndex.get(state.currentIndex);
+      if (nextEntry) nextEntry.row.classList.add('active');
+      browserListCache.activeIndex = state.currentIndex;
+    }
+
+    for (const [idx, entry] of browserListCache.rowsByIndex) {
+      const nextStatus = state.puzzles[idx]?.resultStatus || 'unsolved';
+      if (nextStatus !== entry.status) {
+        entry.statusDot.className = `w-2.5 h-2.5 rounded-full shrink-0 ${BROWSER_DOT_COLORS[nextStatus] || BROWSER_DOT_COLORS.unsolved}`;
+        entry.status = nextStatus;
+      }
+    }
+
+    const activeRow = browserListCache.rowsByIndex.get(state.currentIndex)?.row || null;
+    if (activeRow && (isSplitLayout() || isPuzzleDrawerOpen())) {
+      scrollListRowIntoView(dom.puzzleBrowserList, activeRow);
+    }
+    updatePuzzleNavButtons();
+    return;
+  }
+
+  const fragment = document.createDocumentFragment();
+  const nextRowsByIndex = new Map();
+  let activeRow = null;
 
   filteredIndices.forEach((idx) => {
     const p = state.puzzles[idx];
     const row = document.createElement('div');
     const isActive = idx === state.currentIndex;
+    row.dataset.puzzleIndex = String(idx);
     row.className = `puzzle-item flex items-center justify-between gap-2 px-3 py-2.5 sm:py-2 rounded-lg border border-borderSubtle bg-[#1a1815] hover:bg-panelHover cursor-pointer ${isActive ? 'active' : ''}`;
     if (isActive) activeRow = row;
 
     const left = document.createElement('div');
     left.className = 'min-w-0 flex items-center gap-2';
 
+    const status = p.resultStatus || 'unsolved';
     const statusDot = document.createElement('span');
-    statusDot.className = `w-2.5 h-2.5 rounded-full shrink-0 ${dotColors[p.resultStatus] || dotColors.unsolved}`;
+    statusDot.className = `w-2.5 h-2.5 rounded-full shrink-0 ${BROWSER_DOT_COLORS[status] || BROWSER_DOT_COLORS.unsolved}`;
 
     const titleSpan = document.createElement('span');
     titleSpan.className = 'text-xs font-medium text-gray-200 truncate';
@@ -1318,12 +1487,17 @@ function renderBrowserList() {
       row.appendChild(left);
     }
 
-    row.addEventListener('click', () => {
-      loadPuzzle(idx);
-      closePuzzleDrawer();
-    });
-    dom.puzzleBrowserList.appendChild(row);
+    nextRowsByIndex.set(idx, { row, statusDot, status });
+    fragment.appendChild(row);
   });
+
+  dom.puzzleBrowserList.replaceChildren(fragment);
+  browserListCache.packId = state.currentPackId;
+  browserListCache.puzzlesRef = state.puzzles;
+  browserListCache.filter = state.filter;
+  browserListCache.indicesKey = indicesKey;
+  browserListCache.activeIndex = state.currentIndex;
+  browserListCache.rowsByIndex = nextRowsByIndex;
 
   if (activeRow && (isSplitLayout() || isPuzzleDrawerOpen())) {
     scrollListRowIntoView(dom.puzzleBrowserList, activeRow);
@@ -1401,14 +1575,19 @@ dom.btnLast.addEventListener('click', () => {
   syncBoard();
 });
 
+let copyFenTimer = null;
 dom.btnCopyFen.addEventListener('click', async () => {
   const fen = getActiveFen();
   if (!fen) return;
 
   const copied = await copyTextToClipboard(fen);
   if (copied) {
+    if (copyFenTimer) clearTimeout(copyFenTimer);
     dom.copyFenLabel.textContent = 'Copied!';
-    setTimeout(() => { dom.copyFenLabel.textContent = 'FEN'; }, 1500);
+    copyFenTimer = setTimeout(() => {
+      dom.copyFenLabel.textContent = 'FEN';
+      copyFenTimer = null;
+    }, 1500);
   }
 });
 
@@ -1426,6 +1605,15 @@ dom.btnPrevPuzzle.addEventListener('click', () => {
 dom.btnNextPuzzle.addEventListener('click', () => {
   const nextIdx = getAdjacentFilteredIndex(1);
   if (nextIdx !== -1) loadPuzzle(nextIdx);
+});
+
+dom.puzzleBrowserList.addEventListener('click', (e) => {
+  const row = e.target.closest('.puzzle-item');
+  if (!row || !dom.puzzleBrowserList.contains(row)) return;
+  const idx = Number(row.dataset.puzzleIndex);
+  if (!Number.isInteger(idx) || idx < 0 || idx >= state.puzzles.length) return;
+  loadPuzzle(idx);
+  closePuzzleDrawer();
 });
 
 document.querySelectorAll('.filter-btn').forEach(btn => {
@@ -1457,31 +1645,39 @@ window.addEventListener('resize', () => {
   cg.redrawAll();
 });
 
+let engineToggling = false;
 dom.engineToggleBtn.addEventListener('click', async () => {
-  if (!isAnalysisAvailable() || isAnalysisClickGuarded()) return;
+  if (!isAnalysisAvailable() || isAnalysisClickGuarded() || engineToggling) return;
+  engineToggling = true;
+  dom.engineToggleBtn.disabled = true;
   const activeFen = getActiveFen();
   dom.engineStatusLabel.textContent = '...';
   if (!engine.enabled) {
     resetEngineDisplay();
   }
-  const on = await engine.toggle(activeFen);
-  if (!isAnalysisAvailable()) {
-    turnOffEngine();
-    return;
-  }
-  if (on) {
-    dom.engineIndicator.classList.remove('bg-gray-500');
-    dom.engineIndicator.classList.add('bg-accentGreen');
-    dom.engineStatusLabel.textContent = 'ON';
-    dom.engineStatusLabel.classList.remove('text-gray-400');
-    dom.engineStatusLabel.classList.add('text-accentGreen');
-    dom.enginePanel.classList.remove('hidden');
-    syncAnalysisPanelsVisibility();
-    dom.evalBarContainer.classList.remove('hidden');
-    dom.boardStage.classList.add('has-eval-bar');
-    updateEvalBarOrientation();
-  } else {
-    turnOffEngine();
+  try {
+    const on = await engine.toggle(activeFen);
+    if (!isAnalysisAvailable()) {
+      turnOffEngine();
+      return;
+    }
+    if (on) {
+      dom.engineIndicator.classList.remove('bg-gray-500');
+      dom.engineIndicator.classList.add('bg-accentGreen');
+      dom.engineStatusLabel.textContent = 'ON';
+      dom.engineStatusLabel.classList.remove('text-gray-400');
+      dom.engineStatusLabel.classList.add('text-accentGreen');
+      dom.enginePanel.classList.remove('hidden');
+      syncAnalysisPanelsVisibility();
+      dom.evalBarContainer.classList.remove('hidden');
+      dom.boardStage.classList.add('has-eval-bar');
+      updateEvalBarOrientation();
+    } else {
+      turnOffEngine();
+    }
+  } finally {
+    engineToggling = false;
+    dom.engineToggleBtn.disabled = !isAnalysisAvailable();
   }
 });
 

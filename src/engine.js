@@ -11,7 +11,10 @@ export class ChessEngineController {
     this.usingFallback = false;
     this.currentFen = null;
     this.pendingFen = null;
-    this.waitingReady = false;
+    this.searchingFen = null;
+    this.sentReadyCount = 0;
+    this.ackedReadyCount = 0;
+    this.initPromise = null;
     this.searchToken = 0;
   }
 
@@ -35,7 +38,7 @@ export class ChessEngineController {
   disable() {
     this.enabled = false;
     this.pendingFen = null;
-    this.waitingReady = false;
+    this.searchingFen = null;
     this.stop();
   }
 
@@ -60,52 +63,88 @@ export class ChessEngineController {
 
   async initEngine() {
     if (this.worker || this.usingFallback) return;
+    if (this.initPromise) return this.initPromise;
 
-    // 1. Prefer bundled offline Stockfish worker (works offline in Web & Android APK)
-    try {
-      const localWorker = new Worker('./stockfish/stockfish.js');
-      await this.tryStartWorker(localWorker);
-      return;
-    } catch {
-      // Fall through to Blob-based fallback
-    }
-
-    const urls = [
-      './stockfish/stockfish.js',
-      'https://cdnjs.cloudflare.com/ajax/libs/stockfish.js/10.0.2/stockfish.js',
-      'https://cdn.jsdelivr.net/npm/stockfish.js@10.0.2/stockfish.js'
-    ];
-    for (const url of urls) {
+    this.initPromise = (async () => {
+      // 1. Prefer bundled offline Stockfish worker (works offline in Web & Android APK)
+      let localWorker = null;
       try {
-        const resp = await fetch(url);
-        if (!resp.ok) continue;
-        const code = await resp.text();
-        const blob = new Blob([code], { type: 'application/javascript' });
-        const w = new Worker(URL.createObjectURL(blob));
-        await this.tryStartWorker(w);
+        localWorker = new Worker('./stockfish/stockfish.js');
+        await this.tryStartWorker(localWorker);
         return;
       } catch {
-        // Try next Stockfish source before falling back
+        if (localWorker) {
+          try { localWorker.terminate(); } catch {}
+        }
       }
-    }
-    this.usingFallback = true;
+
+      const urls = [
+        './stockfish/stockfish.js',
+        'https://cdnjs.cloudflare.com/ajax/libs/stockfish.js/10.0.2/stockfish.js',
+        'https://cdn.jsdelivr.net/npm/stockfish.js@10.0.2/stockfish.js'
+      ];
+      for (const url of urls) {
+        let blobUrl = null;
+        let w = null;
+        try {
+          const resp = await fetch(url);
+          if (!resp.ok) continue;
+          const code = await resp.text();
+          const blob = new Blob([code], { type: 'application/javascript' });
+          blobUrl = URL.createObjectURL(blob);
+          w = new Worker(blobUrl);
+          await this.tryStartWorker(w);
+          URL.revokeObjectURL(blobUrl);
+          return;
+        } catch {
+          if (w) {
+            try { w.terminate(); } catch {}
+          }
+          if (blobUrl) {
+            try { URL.revokeObjectURL(blobUrl); } catch {}
+          }
+          // Try next Stockfish source before falling back
+        }
+      }
+      this.usingFallback = true;
+    })().finally(() => {
+      this.initPromise = null;
+    });
+
+    return this.initPromise;
   }
 
   handleMessage(line) {
     if (typeof line !== 'string') return;
     if (line.trim() === 'readyok') {
-      this.waitingReady = false;
-      if (this.enabled && this.worker && this.pendingFen) {
-        const targetFen = this.pendingFen;
-        this.pendingFen = null;
-        this.currentFen = targetFen;
-        this.worker.postMessage(`position fen ${targetFen}`);
-        this.worker.postMessage('go depth 15');
+      this.ackedReadyCount = Math.min(this.sentReadyCount, this.ackedReadyCount + 1);
+      if (this.ackedReadyCount >= this.sentReadyCount) {
+        this.ackedReadyCount = this.sentReadyCount;
+        if (
+          this.enabled &&
+          this.worker &&
+          this.pendingFen &&
+          this.pendingFen === this.currentFen
+        ) {
+          const targetFen = this.pendingFen;
+          this.pendingFen = null;
+          this.searchingFen = targetFen;
+          this.worker.postMessage(`position fen ${targetFen}`);
+          this.worker.postMessage('go depth 15');
+        }
       }
       return;
     }
 
-    if (!this.enabled || this.waitingReady) return;
+    if (
+      !this.enabled ||
+      this.ackedReadyCount < this.sentReadyCount ||
+      !this.searchingFen ||
+      this.searchingFen !== this.currentFen
+    ) {
+      return;
+    }
+
     if (line.startsWith('info') && line.includes(' score ') && line.includes(' pv ')) {
       const depthMatch = line.match(/\bdepth (\d+)/);
       const cpMatch = line.match(/\bscore cp (-?\d+)/);
@@ -113,7 +152,8 @@ export class ChessEngineController {
       const pvMatch = line.match(/\bpv (.+)$/);
       const depth = depthMatch ? parseInt(depthMatch[1], 10) : 1;
       const pvUci = pvMatch ? pvMatch[1].trim().split(/\s+/) : [];
-      const mult = (this.currentFen && this.currentFen.split(' ')[1] === 'b') ? -1 : 1;
+      const activeFen = this.searchingFen;
+      const mult = activeFen.split(' ')[1] === 'b' ? -1 : 1;
 
       let evalScore = 0;
       let evalText = '0.00';
@@ -138,7 +178,7 @@ export class ChessEngineController {
         evalText,
         isMate,
         pvUci,
-        fen: this.currentFen
+        fen: activeFen
       });
     }
   }
@@ -151,8 +191,12 @@ export class ChessEngineController {
     const chess = new Chess(fen);
     if (chess.isGameOver()) {
       this.pendingFen = null;
-      this.waitingReady = false;
-      if (this.worker) this.worker.postMessage('stop');
+      this.searchingFen = null;
+      if (this.worker) {
+        this.sentReadyCount++;
+        this.worker.postMessage('stop');
+        this.worker.postMessage('isready');
+      }
       const isMate = chess.isCheckmate();
       const winW = chess.turn() === 'b';
       this.onUpdate({
@@ -169,7 +213,8 @@ export class ChessEngineController {
 
     if (this.worker && !this.usingFallback) {
       this.pendingFen = fen;
-      this.waitingReady = true;
+      this.searchingFen = null;
+      this.sentReadyCount++;
       this.worker.postMessage('stop');
       this.worker.postMessage('isready');
     } else {
@@ -179,6 +224,7 @@ export class ChessEngineController {
 
   stop() {
     this.searchToken++;
+    this.searchingFen = null;
     if (this.worker) this.worker.postMessage('stop');
   }
 
@@ -208,7 +254,7 @@ export class ChessEngineController {
         evalScore: res.score,
         evalText: res.score > 0 ? `+${pawns}` : `${pawns}`,
         isMate: false,
-        pvUci: res.bestMove ? [res.bestMove.from + res.bestMove.to] : [],
+        pvUci: res.bestMove ? [res.bestMove.from + res.bestMove.to + (res.bestMove.promotion || '')] : [],
         fen
       });
     }, 15);
@@ -232,8 +278,11 @@ export class ChessEngineController {
   }
 
   alphaBeta(chess, depth, alpha, beta, maxW) {
-    if (depth === 0 || chess.isGameOver()) {
+    if (chess.isGameOver()) {
       if (chess.isCheckmate()) return chess.turn() === 'w' ? -9999 : 9999;
+      return 0;
+    }
+    if (depth === 0) {
       const vals = { p: 100, n: 320, b: 330, r: 500, q: 900, k: 0 };
       let sum = 0;
       for (const row of chess.board()) {

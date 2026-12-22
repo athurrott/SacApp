@@ -24,7 +24,7 @@ function sacAppAssetsPlugin() {
         if (cleanUrl.startsWith('/packs/')) {
           const rel = cleanUrl.slice('/packs/'.length);
           const target = path.resolve(packsDir, rel);
-          if (target.startsWith(packsDir) && fs.existsSync(target) && fs.statSync(target).isFile()) {
+          if (target.startsWith(packsDir + path.sep) && fs.existsSync(target) && fs.statSync(target).isFile()) {
             res.setHeader('Content-Type', 'application/json; charset=utf-8');
             res.setHeader('Cache-Control', 'no-store');
             fs.createReadStream(target).pipe(res);

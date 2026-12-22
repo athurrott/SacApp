@@ -5,32 +5,32 @@
       "title": "Mikhail Tal — White Sacrifices",
       "description": "Find Tal's Sacrificial Blows & Multi-Move Combos",
       "file": "./packs/tal_sacrifices_white.json",
-      "count": 233,
-      "updatedAt": "2026-12-01"
+      "count": 287,
+      "updatedAt": "2026-12-22T13:39:22Z"
     },
     {
       "id": "tal_sacrifices_black",
       "title": "Mikhail Tal — Black Sacrifices",
       "description": "Find Tal's Sacrificial Blows & Multi-Move Combos",
       "file": "./packs/tal_sacrifices_black.json",
-      "count": 125,
-      "updatedAt": "2026-12-01"
+      "count": 137,
+      "updatedAt": "2026-12-22T13:40:22Z"
     },
     {
       "id": "keres_sacrifices_white",
       "title": "Paul Keres — White Sacrifices",
       "description": "Find Keres's Sacrificial Blows & Multi-Move Combos",
       "file": "./packs/keres_sacrifices_white.json",
-      "count": 129,
-      "updatedAt": "2026-12-04"
+      "count": 141,
+      "updatedAt": "2026-12-22T13:49:09Z"
     },
     {
       "id": "keres_sacrifices_black",
       "title": "Paul Keres — Black Sacrifices",
       "description": "Find Keres's Sacrificial Blows & Multi-Move Combos",
       "file": "./packs/keres_sacrifices_black.json",
-      "count": 82,
-      "updatedAt": "2026-12-04"
+      "count": 83,
+      "updatedAt": "2026-12-22T13:50:13Z"
     }
   ]
 }

@@ -91,6 +91,40 @@ export function clearPackProgress(packId) {
   }
 }
 
+export function applySavedPackProgress(saved, puzzles) {
+  const streak = saved?.streak || 0;
+  const longestStreak = Math.max(saved?.longestStreak || 0, streak);
+  let migrated = false;
+
+  if (saved?.puzzles && typeof saved.puzzles === 'object') {
+    for (const p of puzzles) {
+      let entry = saved.puzzles[p.id];
+      if (!entry && p.legacyId && saved.puzzles[p.legacyId]) {
+        entry = saved.puzzles[p.legacyId];
+        migrated = true;
+      }
+      if (entry) {
+        if (['unsolved', 'clean', 'yellow', 'red'].includes(entry.resultStatus)) {
+          p.resultStatus = entry.resultStatus;
+        }
+        p.failed = Boolean(entry.failed);
+      }
+    }
+  }
+
+  let startIndex = 0;
+  if (saved?.lastPuzzleId && puzzles.length > 0) {
+    let found = puzzles.findIndex(p => p.id === saved.lastPuzzleId);
+    if (found === -1) {
+      found = puzzles.findIndex(p => p.legacyId && p.legacyId === saved.lastPuzzleId);
+      if (found !== -1) migrated = true;
+    }
+    if (found !== -1) startIndex = found;
+  }
+
+  return { streak, longestStreak, startIndex, migrated };
+}
+
 export function loadLastPackId() {
   try {
     const id = window.localStorage.getItem(LAST_PACK_KEY);
